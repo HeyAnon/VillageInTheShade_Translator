@@ -1,0 +1,164 @@
+# crops.dat: КЛЮЧ#смещение EN-пары<TAB>ru<TAB>оригинал EN
+@table crops
+@slot en
+CROPS_ID_ONION#24	Репчатый лук	Onion
+CROPS_ID_CABBAGE#24	Капуста	Cabbage
+CROPS_ID_TURNIP#24	Репа	Turnip
+CROPS_ID_POTATO#24	Картофель	Potato
+CROPS_ID_WHITE_ONION#24	Лук-батун	Scallion
+CROPS_ID_CHAMOMILE#24	Ромашка	Chamomile
+CROPS_ID_POPPY#24	Мак	Poppy
+CROPS_ID_CARNATION#24	Садовая гвоздика	Carnation
+CROPS_ID_PEA#24	Горох	Green Peas
+CROPS_ID_LETTUCE#24	Салат-латук	Lettuce
+CROPS_ID_CARROT#24	Морковь	Carrot
+CROPS_ID_STRAWBERRY#24	Клубника	Strawberry
+CROPS_ID_HYACINTH#24	Гиацинт	Hyacinth
+CROPS_ID_TULIP#24	Тюльпан	Tulip
+CROPS_ID_DIANTHUS#24	Гвоздика надэсико	Dianthus
+CROPS_ID_FORGET_ME_NOT#24	Незабудка	Forget-Me-Not
+CROPS_ID_ASPARAGUS#24	Спаржа	Asparagus
+CROPS_ID_RADISH#24	Редис	Radish
+CROPS_ID_IRIS#24	Ирис	Iris
+CROPS_ID_SKUNK_CABBAGE#24	Лизихитон	Swamp Lantern
+CROPS_ID_TOMATO#24	Помидор	Tomato
+CROPS_ID_EGGPLANT#24	Баклажан	Eggplant
+CROPS_ID_PEPPER#24	Сладкий перец	Bell Pepper
+CROPS_ID_CUCUMBER#24	Огурец	Cucumber
+CROPS_ID_CORN#24	Кукуруза	Corn
+CROPS_ID_WATERMELON#24	Арбуз	Watermelon
+CROPS_ID_WHEAT#24	Пшеница	Wheat
+CROPS_ID_SUGARCANE#24	Сахарный тростник	Sugarcane
+CROPS_ID_MORNING_GLORY#24	Ипомея	Morning Glory
+CROPS_ID_SUNFLOWER#24	Подсолнечник	Sunflower
+CROPS_ID_LAVENDER#24	Лаванда	Lavender
+CROPS_ID_PUMPKIN#24	Тыква	Pumpkin
+CROPS_ID_GINGER#24	Имбирь	Ginger
+CROPS_ID_EDAMAME#24	Эдамаме	Edamame
+CROPS_ID_BLUEBERRY#24	Голубика	Blueberries
+CROPS_ID_HOPS#24	Хмель	Hops
+CROPS_ID_GYPSOPHILA#24	Гипсофила	Baby's Breath
+CROPS_ID_MARIGOLD#24	Бархатцы	Marigold
+CROPS_ID_HIBISCUS#24	Гибискус	Hibiscus
+CROPS_ID_ROSE#24	Роза	Rose
+CROPS_ID_MELON#24	Дыня	Melon
+CROPS_ID_PINEAPPLE#24	Ананас	Pineapple
+CROPS_ID_GARLIC#24	Чеснок	Garlic
+CROPS_ID_LILY_OF_THE_VALLEY#24	Ландыш	Lily of the Valley
+CROPS_ID_BUCKWHEAT#24	Гречиха	Buckwheat
+CROPS_ID_TARO#24	Таро	Taro
+CROPS_ID_SWEET_POTATO#24	Батат	Sweet Potato
+CROPS_ID_OLIVE#24	Оливка	Olive
+CROPS_ID_COSMOS#24	Космея	Cosmos
+CROPS_ID_CHRYSANTHEMUM#24	Хризантема	Chrysanthemum
+CROPS_ID_SESAME#24	Кунжут	Sesame
+CROPS_ID_SHIMEJI#24	Симэдзи	Shimeji Mushroom
+CROPS_ID_DAHLIA#24	Георгин	Dahlia
+CROPS_ID_SHIITAKE_MUSHROOM#24	Шиитаке	Shiitake Mushroom
+CROPS_ID_KIKURAGE#24	Древесные грибы	Wood Ear Mushroom
+CROPS_ID_DAIKON#24	Дайкон	Daikon
+CROPS_ID_SPINACH#24	Шпинат	Spinach
+CROPS_ID_PANSY#24	Анютины глазки	Pansy
+CROPS_ID_ROSEMARY#24	Розмарин	Rosemary
+CROPS_ID_CHINESE_CABBAGE#24	Пекинская капуста	Napa Cabbage
+CROPS_ID_DAFFODIL#24	Нарцисс	Daffodil
+CROPS_ID_RICE#24	Рис	Rice
+CROPS_ID_TEA_TREE#24	Чай	Tea
+CROPS_ID_WASABI#24	Васаби	Wasabi
+CROPS_ID_LOTUS_ROOT#24	Корень лотоса	Lotus
+CROPS_ID_MULBERRY#24	Листья шелковицы	Mulberry Leaf
+CROPS_ID_APPLE_TREE#24	Яблоня	Apple Tree
+CROPS_ID_CHERRY_TREE#24	Черешневое дерево	Cherry Tree
+CROPS_ID_YUZU_TREE#24	Дерево юдзу	Yuzu Tree
+CROPS_ID_PERSIMMON_TREE#24	Дерево хурмы	Persimmon Tree
+CROPS_ID_MANDARIN_ORANGE_TREE#24	Мандариновое дерево	Orange Tree
+CROPS_ID_LEMON_TREE#24	Лимонное дерево	Lemon Tree
+CROPS_ID_PLUM_TREE#24	Дерево умэ	Plum Tree
+CROPS_ID_PEACH_TREE#24	Персиковое дерево	Peach Tree
+CROPS_ID_GRAPE_TREE#24	Виноградная лоза	Grapevine
+CROPS_ID_PEAR_TREE#24	Грушевое дерево	Nashi Pear Tree
+CROPS_ID_BANANA_TREE#24	Банановое растение	Banana Tree
+CROPS_ID_CACAO_TREE#24	Дерево какао	Cacao Tree
+CROPS_ID_MANGO_TREE#24	Дерево манго	Mango Tree
+CROPS_ID_OBJECT_MUD_SEEDS#24	Грязевые семена (объект)	Dorotabo Seed (Object)
+CROPS_ID_MUD_SEEDS#24	Грязевые семена	Dorotabo Seed
+CROPS_ID_HIDING_GRASS#24	Обережная нандина	Nandina
+CROPS_ID_OBJECT_UNKNOWN_LIVESTOCK_ITEM_01#24	Незнакомый скот: закопанный предмет	UnfamiliarLivestock_BuriedItem
+CROPS_ID_OBJECT_UNKNOWN_LIVESTOCK_ITEM_02#24	Незнакомый скот: закопанный предмет	UnfamiliarLivestock_BuriedItem
+CROPS_ID_OBJECT_UNKNOWN_LIVESTOCK_ITEM_03#24	Незнакомый скот: закопанный предмет	UnfamiliarLivestock_BuriedItem
+CROPS_ID_BIG_TURNIP#24	Гигантская репа	GiantCrop_turnip
+CROPS_ID_BIG_CORN#24	Гигантская кукуруза	GiantCrop_corn
+CROPS_ID_BIG_TARO#24	Гигантское таро	GiantCrop_taro
+CROPS_ID_BIG_CHINESE_CABBAGE#24	Гигантская пекинская капуста	GiantCrop_NapaCabbage
+CROPS_ID_OBJECT_TREE#24	Каштан	Chestnut
+CROPS_ID_OBJECT_TREE_CEDAR#24	Криптомерия	Cedar
+CROPS_ID_OBJECT_TREE_PINE#24	Сосна	Pine
+CROPS_ID_OBJECT_TREE_OAK#24	Дуб	Oak
+CROPS_ID_OBJECT_TREE_HINOKI#24	Кипарисовик	Cypress
+CROPS_ID_OBJECT_WEED_COLOR_1#24	Сорняки	Wild Grass
+CROPS_ID_OBJECT_WEED_COLOR_2#24	Сорняки	Wild Grass
+CROPS_ID_OBJECT_TWIG#24	Веточка	Twig
+CROPS_ID_OBJECT_FALLEN_TREE#24	Упавшее дерево	Fallen Tree
+CROPS_ID_OBJECT_STUMP#24	Пень	Stump
+CROPS_ID_OBJECT_STUMP_HARD#24	Твёрдый пень	Sturdy Stump
+CROPS_ID_OBJECT_STUMP_VERY_HARD#24	Очень твёрдый пень	Petrified Stump
+CROPS_ID_OBJECT_STONE#24	Камень	Rock
+CROPS_ID_OBJECT_STONE_TUNNEL_A1#24	Камень из каменоломни	Quarry Rock
+CROPS_ID_OBJECT_STONE_TUNNEL_A2#24	Камень из каменоломни	Quarry Rock
+CROPS_ID_OBJECT_STONE_TUNNEL_A3#24	Камень из каменоломни	Quarry Rock
+CROPS_ID_OBJECT_STONE_TUNNEL_B1#24	Камень из каменоломни	Quarry Rock
+CROPS_ID_OBJECT_STONE_TUNNEL_B2#24	Камень из каменоломни	Quarry Rock
+CROPS_ID_OBJECT_STONE_TUNNEL_B3#24	Камень из каменоломни	Quarry Rock
+CROPS_ID_OBJECT_STONE_COPPER#24	Камень из медной жилы	Copper Deposit Rock
+CROPS_ID_OBJECT_STONE_IRON#24	Камень из железной жилы	Iron Deposit Rock
+CROPS_ID_OBJECT_STONE_GOLD#24	Камень из золотой жилы	Gold Deposit Rock
+CROPS_ID_OBJECT_STONE_METEORIC_IRON#24	Камень из жилы метеоритного железа	Meteoric Iron Deposit Rock
+CROPS_ID_OBJECT_STONE_GEM#24	Камень из самоцветной жилы	Gemstone Deposit Rock
+CROPS_ID_OBJECT_ROCK#24	Валун	Boulder
+CROPS_ID_OBJECT_ROCK_TUNNEL_BIG_1#24	Валун из каменоломни	Quarry Boulder
+CROPS_ID_OBJECT_ROCK_TUNNEL_BIG_2#24	Валун из каменоломни	Quarry Boulder
+CROPS_ID_OBJECT_ROCK_TUNNEL_BIG_3#24	Валун из каменоломни	Quarry Boulder
+CROPS_ID_OBJECT_ROCK_COPPER_BIG#24	Валун из медной жилы	Copper Deposit Boulder
+CROPS_ID_OBJECT_ROCK_IRON_BIG#24	Валун из железной жилы	Iron Deposit Boulder
+CROPS_ID_OBJECT_ROCK_GOLD_BIG#24	Валун из золотой жилы	Gold Deposit Boulder
+CROPS_ID_OBJECT_ROCK_METEORIC_IRON_BIG#24	Валун из жилы метеоритного железа	Meteoric Iron Deposit Boulder
+CROPS_ID_OBJECT_ROCK_GEM_BIG#24	Валун из самоцветной жилы	Gemstone Deposit Boulder
+CROPS_ID_OBJECT_HUGE_ROCK#24	Огромный валун	Giant Boulder
+CROPS_ID_OBJECT_HUGE_ROCK_HARD#24	Твёрдый огромный валун	Giant Sturdy Boulder
+CROPS_ID_OBJECT_HUGE_ROCK_VERY_HARD#24	Очень твёрдый огромный валун	Giant Stalwart Boulder
+CROPS_ID_OBJECT_GRASS#24	Кормовая трава	Hay
+CROPS_ID_OBJECT_BANBOO#24	Бамбук	Bamboo
+CROPS_ID_OBJECT_RICEFIELD_WEED#24	Сорняки на рисовом поле	Paddy Weeds
+CROPS_ID_OBJECT_BRACKEN#24	Побеги орляка	Bracken
+CROPS_ID_OBJECT_DANDELION#24	Одуванчик	Dandelion
+CROPS_ID_OBJECT_JAPANESE_HONEYWORT#24	Мицуба	Honewort
+CROPS_ID_OBJECT_HORSETAIL#24	Побеги хвоща	Horsetail
+CROPS_ID_OBJECT_CLUSTER_AMARYLLIS#24	Ликорис	Red Spider Lily
+CROPS_ID_OBJECT_SASANOKO#24	Побеги сазы	Bamaboo Grass Shoot
+CROPS_ID_OBJECT_LILY#24	Лилия	Lily
+CROPS_ID_OBJECT_LILY_ROOT#24	Луковица лилии	Lily Bulb
+CROPS_ID_OBJECT_JAPANESE_PEPPER#24	Перец сансё	Prickly Ash
+CROPS_ID_OBJECT_BAMBOO_SHOOTS#24	Побеги бамбука	Bamboo Shoot
+CROPS_ID_OBJECT_BUTTERBUR_SCAPE#24	Бутоны белокопытника	Butterbur
+CROPS_ID_OBJECT_WATER_HYACINTH#24	Водяной гиацинт	Water Hyacinth
+CROPS_ID_OBJECT_BAYBERRY#24	Плоды восковницы	Red Bayberry
+CROPS_ID_OBJECT_RUBUS#24	Малина	Wild Raspberry
+CROPS_ID_OBJECT_ROQUAT#24	Мушмула	Loquat
+CROPS_ID_OBJECT_PINE_CONE#24	Сосновая шишка	Pine Cone
+CROPS_ID_OBJECT_AKEBI#24	Акебия	Akebi
+CROPS_ID_OBJECT_JAPANESE_YAM#24	Японский ямс	Wild Yam
+CROPS_ID_OBJECT_WALNUT#24	Грецкий орех	Walnut
+CROPS_ID_OBJECT_MATSUTAKE#24	Мацутакэ	Matsutake Mushroom
+CROPS_ID_OBJECT_WOLFBERRY#24	Ягоды годжи	Goji Berry
+CROPS_ID_OBJECT_FUYUICHIGO#24	Зимняя малина	Winter Raspberry
+CROPS_ID_OBJECT_GINKGO_NUT#24	Орехи гинкго	Ginkgo Nut
+CROPS_ID_OBJECT_BEETLE#24	Жук-носорог	Rhinoceros Beetle
+CROPS_ID_OBJECT_STAG_BEETLE#24	Жук-олень	Stag Beetle
+CROPS_ID_OBJECT_COD_BUD#24	Побеги аралии	Taranome
+CROPS_ID_OBJECT_COIN#24	Закопанная монета	Buried Token
+CROPS_ID_OBJECT_DONG_QUAI#24	Токи	Toki Plant
+CROPS_ID_OBJECT_PURPLE_FLOWER#24	Фиолетовый цветок	Purple Flowers
+CROPS_ID_OBJECT_CUTTING_SILVER_GRASS#24	Мискантус	Silver Grass
+CROPS_ID_OBJECT_KODAMA_ROCK_1#24	Камень древесного духа	Large Kodama Rock
+CROPS_ID_OBJECT_KODAMA_ROCK_2#24	Камень древесного духа	Large Kodama Rock
+CROPS_ID_OBJECT_KODAMA_ROCK_3#24	Камень древесного духа	Large Kodama Rock

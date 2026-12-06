@@ -1,0 +1,45 @@
+# character.dat: КЛЮЧ#смещение EN-пары<TAB>ru<TAB>оригинал EN
+@table character
+@slot en
+CHARA_ID_ORPHAN#24	Тобари	Tobari
+CHARA_ID_ORPHAN#280	Нелюдимая девушка, которая кажется холодной.	A girl who comes off as curt and unfriendly.<br>Doesn't fit in and is notable for her rebellious attitude.<br>Lives in the guest house on Rin's estate.
+CHARA_ID_ORPHAN#668	Буду благодарна	Thanks in advance.
+CHARA_ID_CARPENTER#24	Кисукэ	Kisuke
+CHARA_ID_CARPENTER#280	Плотник, который гордится своим ремеслом.	A carpenter by trade, he takes pride in his craft.<br>Free-spirited and rough, but has a caring side to him.<br>Lives in a house on the same grounds as Kiki Construction.
+CHARA_ID_CARPENTER#660	С меня награда	Reward Attached
+CHARA_ID_LUMBERJACK#24	Сиродзи	Shiroji
+CHARA_ID_LUMBERJACK#280	Молодой, рослый и молчаливый лесоруб.	A large, but soft-spoken young lumberjack.<br>Doesn't talk much, but when he does, he's surprisingly friendly.<br>He's constantly concerned about his younger sister, Komako.
+CHARA_ID_LUMBERJACK#660	Нужно срочно	Urgent Request
+CHARA_ID_VILLAGE_HEAD#24	Рин	Rin
+CHARA_ID_VILLAGE_HEAD#280	Юная староста деревни Кагацу.	A young woman who serves as the head of Kagatsu Village.<br>Very responsible, but can be overbearing at times.<br>Lives in a walled mansion at the back of the village.
+CHARA_ID_VILLAGE_HEAD#668	Непременно!<br>Безошибочно!<br>И как можно скорее!	Needed as soon as<br>physically possible!
+CHARA_ID_HUNTER#24	Комако	Komako
+CHARA_ID_HUNTER#280	Добрая и кроткая девушка, которая кажется робкой.	A quiet, kind young woman with a timid demeanor.<br>She lives in the house attached to the hunting lodge.<br>Shiroji is her older brother, though the two don't look alike.
+CHARA_ID_HUNTER#668	Кто-нибудь,<br>пожалуйста, помогите	Please lend me<br>a hand, someone.
+CHARA_ID_GENERAL_STORE_MANAGER#24	Сазанка	Sazanka
+CHARA_ID_GENERAL_STORE_MANAGER#280	Весёлая хозяйка лавки, живущая в своём ритме.	An easygoing woman who runs the general store.<br>Always positive, she's the type who acts before thinking.<br>Because of this, she sometimes causes unexpected trouble.
+CHARA_ID_GENERAL_STORE_MANAGER#660	По возможности<br>прямо сейчас!<br>Очень прошу~	The sooner the better.<br>Thaaanks!
+CHARA_ID_OLD_MAN#24	Роккаку	Rokkaku
+CHARA_ID_OLD_MAN#280	Спокойный и невозмутимый мужчина.	A laid-back, easygoing older man.<br>He has a lazy streak and tends to avoid strenuous activity.<br>Lives with Yoh on the second floor of the diner he runs.
+CHARA_ID_OLD_MAN#660	Награда будет,<br>не сомневайтесь.	Got the reward set<br>aside already.
+CHARA_ID_SECRETARY#24	Конно	Konno
+CHARA_ID_SECRETARY#280	Язвительный чудак с безвкусными замашками богача.	A snarky, eccentric man who has nouveau riche tastes.<br>Allegedly works as secretary to the village head.<br>He seems to live in Rin's estate.
+CHARA_ID_SECRETARY#660	Это задача<br>первостепенной важности	Consider this your<br>new top priority.
+CHARA_ID_CITY_HALL_STAFF#24	Наго	Nago
+CHARA_ID_CITY_HALL_STAFF#280	Служащий мэрии: приехал купить землю в деревне.	A city hall employee who came to the village to buy land.<br>Currently in charge of cleaning up the village library.<br>Squints without his glasses, leading people to think he's glaring.
+CHARA_ID_CITY_HALL_STAFF#660	Прошу вас<br>оказать содействие.	Thank you for your<br>assistance with this.
+CHARA_ID_GIRL#24	Йо	Yoh
+CHARA_ID_GIRL#280	Маленькая девочка, которая редко разговаривает.	A quiet girl who doesn't speak much.<br>Lonely due to the lack of kids her age in the village.<br>She lives with Rokkaku on the second floor of the diner.
+CHARA_ID_GIRL#668	Пожалуйста, помоги мне.<br>Спасибо!	Please help me.<br>Thank you!
+CHARA_ID_YOUNG_MAN#24	Юта	Yuta
+CHARA_ID_YOUNG_MAN#280	Доброжелательный юноша с мягким характером.	A friendly, easygoing man.<br>Moved to Kagatsu from the city and enjoys "rural living."<br>Is somehow both idle and busy every day.
+CHARA_ID_YOUNG_MAN#660	Пожалуйста, помогите!	Help a guy out, please!
+CHARA_ID_BOY#24	Сумирэ	Sumire
+CHARA_ID_BOY#280	Жизнерадостный, подвижный и заботливый мальчик.	A cheerful, active, and helpful young man.<br>Has a number of hobbies, such as fishing and exploring.<br>Lives with his older sister Hasumi.
+CHARA_ID_BOY#668	Кто-нибудь, помогите!	Someone give me a hand!
+CHARA_ID_FEMALE_DOCTOR#24	Хасуми	Hasumi
+CHARA_ID_FEMALE_DOCTOR#280	Сдержанная женщина, в которой чувствуется ум.	A quiet woman with an intellectual air.<br>Works as a physician and specializes in mixing medicine.<br>Lives with her younger brother Sumire.
+CHARA_ID_FEMALE_DOCTOR#660	Извините за хлопоты.<br>Буду признательна<br>за помощь.	Sorry for the trouble.<br>Thank you in advance.
+CHARA_ID_STREET_VENDOR#24	Тинана	Chinana
+CHARA_ID_STREET_VENDOR#280	Торговка вразнос с необычной внешностью.	A woman with eccentric fashion who works as a street vendor.<br>She's easy to talk to, yet has a somewhat elusive personality.<br>Apparently, she lives and sleeps in her truck.
+CHARA_ID_STREET_VENDOR#660	Ищу тех, кому<br>нечем заняться	Got nothing to do?<br>Here's something!

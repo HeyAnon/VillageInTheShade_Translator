@@ -1,0 +1,17 @@
+# action.dat: КЛЮЧ#смещение EN-пары<TAB>ru<TAB>оригинал EN
+@table action
+@slot en
+ACTION_ID_PLAYER_WATERING_CAN#52	Использовать	Use
+ACTION_ID_PLAYER_MULBERRY#52	Использовать	Use
+ACTION_ID_PLAYER_AXE#52	Использовать	Use
+ACTION_ID_PLAYER_PICKAXE#52	Использовать	Use
+ACTION_ID_PLAYER_SICKLE#52	Использовать	Use
+ACTION_ID_PLAYER_FISHING_ROD#52	Использовать	Use
+ACTION_ID_PLAYER_SOWING#52	Посадить	Plant
+ACTION_ID_PLAYER_FERTILIZER#52	Внести удобрение	Scatter
+ACTION_ID_PLAYER_LIGHT#52	Использовать	Use
+ACTION_ID_PLAYER_PLOW#52	Использовать	Use
+ACTION_ID_PLAYER_HATCHET#52	Использовать	Use
+ACTION_ID_PLAYER_USEITEM#52	Использовать	Use
+ACTION_ID_PLAYER_PLACEMENT#52	Поставить	Place
+ACTION_ID_PLAYER_BOW_SHOOT#52	Выстрелить	Shoot

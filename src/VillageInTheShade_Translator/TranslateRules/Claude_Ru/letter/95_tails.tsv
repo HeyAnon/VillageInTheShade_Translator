@@ -1,0 +1,5 @@
+# letter.dat: хвосты многострочных реплик (русский перенесён в предыдущую строку)
+@table letter
+@slot en
+LETTER_ID_HARVEST_NOTICE#428		need to bring your own. I'll see you there!
+LETTER_ID_HORROR_EVENT_INARI_SHRINE_REFUND#204		in the form of cash.

@@ -1,0 +1,4 @@
+# tips.dat: хвосты многострочных реплик (русский перенесён в предыдущую строку)
+@table tips
+@slot en
+TIPS_14_TOOL_SHORTCUT#188	<cmd CMD_REF_OK -offsetY -5>.	with <cmd CMD_REF_OK -offsetY -5>.

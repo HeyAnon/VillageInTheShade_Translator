@@ -1,0 +1,14 @@
+# Автогенерация из черновика; 3-я колонка — ожидаемый английский оригинал.
+@slot en
+STR_ID_SAVE_MSG_009	Сохранение «<value 1>» будет удалено.	<value 1>'s save data will be deleted.
+STR_ID_SAVE_MSG_012	Сохранение удалено.	The save data has been deleted.
+STR_ID_SAVE_SAVE_FAIL	Не удалось сохранить игру.	Save data failed to save.
+STR_ID_SAVE_LOAD_FAIL	Не удалось загрузить сохранение.	Save data failed to load.
+STR_ID_SAVE_DELETE_FAIL	Не удалось удалить сохранение.	Failed to delete save data.
+STR_ID_SAVE_SYSTEMSAVE_FAIL	Не удалось сохранить системные данные.	System save data failed to save.
+STR_ID_SAVE_SYSTEMLOAD_FAIL	Не удалось загрузить системные данные.	System save data failed to load.
+STR_ID_SAVE_RETRY_SAVE	Попробовать сохранить ещё раз?	Would you like to try saving again?
+STR_ID_SAVE_ERROR_BROKEN	Сохранение повреждено.	Save data corrupted.
+STR_ID_SAVE_ERROR_NO_SPACE	Недостаточно свободного места.	Insufficient space available.
+STR_ID_SAVE_ERROR_MOUNT_FAIL	Не удалось подключить данные сохранения.	Failed to mount save data.
+STR_ID_SAVE_FILE_LIST_DISP_NAME	Сохранение <value 1>	Save <value 1>

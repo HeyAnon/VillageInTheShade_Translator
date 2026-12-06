@@ -1,0 +1,16 @@
+# Автогенерация из черновика; 3-я колонка — ожидаемый английский оригинал.
+@slot en
+STR_ID_STRING_INPUT_DECIDE	Готово	Confirm
+STR_ID_STRING_INPUT_TITLE_PLAYER	Ваше имя	Your Name
+STR_ID_STRING_INPUT_TITLE_CHEST	Название сундука	Storage Chest Name
+STR_ID_STRING_INPUT_YES	Да	Yes
+STR_ID_STRING_INPUT_NO	Нет	No
+STR_ID_CHARACTER_MAKE_CATEGORY_1	Чёлка	Bangs
+STR_ID_CHARACTER_MAKE_CATEGORY_3	Цвет волос	Hair Color
+STR_ID_CHARACTER_MAKE_CATEGORY_4	Одежда	Outfit
+STR_ID_CHARACTER_MAKE_COLOR_HUE	Оттенок	Hue
+STR_ID_CHARACTER_MAKE_COLOR_SAT	Насыщенность	Saturation
+STR_ID_CHARACTER_MAKE_COLOR_VAL	Яркость	Brightness
+STR_ID_BIRTHDAY_SELECT	Установить день рождения: <strong><value 1> <value 2> (<value 3>)</strong>?	Set your birthday to <strong><value 1> <value 2> (<value 3>)</strong>?
+STR_ID_BIRTHDAY_SELECT_NOTICE_01	В этот день Тинаны не будет.	Chinana won't be here on this day.
+STR_ID_BIRTHDAY_SELECT_NOTICE_02	Вы уверены, что хотите именно этот день?	Are you sure this is the day you want?

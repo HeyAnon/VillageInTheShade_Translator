@@ -1,0 +1,21 @@
+# bundlegroup.dat: КЛЮЧ#смещение EN-пары<TAB>ru<TAB>оригинал EN
+@table bundlegroup
+@slot en
+BUNDLE_GROUP_ID_SPRING_01#28	Лисье святилище / весна	Fox Shrine / Spring
+BUNDLE_GROUP_ID_SUMMER_01#28	Лисье святилище / лето	Fox Shrine / Summer
+BUNDLE_GROUP_ID_AUTUMN_01#28	Лисье святилище / осень	Fox Shrine / Autumn
+BUNDLE_GROUP_ID_WINTER_01#28	Лисье святилище / зима	Fox Shrine / Winter
+BUNDLE_GROUP_ID_SHRINE_REPAIR_01#28	Восстановление святилища	Hokora Repair
+BUNDLE_GROUP_ID_SHRINE_REPAIR_02#28	Восстановление святилища	Hokora Repair
+BUNDLE_GROUP_ID_SHRINE_REPAIR_03#28	Восстановление святилища	Hokora Repair
+BUNDLE_GROUP_ID_SHRINE_REPAIR_04#28	Восстановление святилища	Hokora Repair
+BUNDLE_GROUP_ID_SHRINE_REPAIR_05#28	Восстановление святилища	Hokora Repair
+BUNDLE_GROUP_ID_VILLAGE_HEAD_01#28	Помощь Рин	Rin's Errand
+BUNDLE_GROUP_ID_VILLAGE_HEAD_02#28	Сдать овощи	Vegetable Delivery
+BUNDLE_GROUP_ID_VILLAGE_HEAD_03#28	Сдать фрукты	Fruit Delivery
+BUNDLE_GROUP_ID_VILLAGE_HEAD_04#28	Сдать цветы	Flower Delivery
+BUNDLE_GROUP_ID_VILLAGE_HEAD_05#28	Сдать продукты переработки	Processed Delivery
+BUNDLE_GROUP_ID_VILLAGE_HEAD_06#28	Сдать продукты животноводства	Ranching Delivery
+BUNDLE_GROUP_ID_VILLAGE_HEAD_07#28	Сдать охотничью добычу	Hunting Delivery
+BUNDLE_GROUP_ID_VILLAGE_HEAD_08#28	Сдать рыбу	Fish Delivery
+BUNDLE_GROUP_ID_VILLAGE_HEAD_09#28	Сдать ценные припасы	High-Quality Delivery

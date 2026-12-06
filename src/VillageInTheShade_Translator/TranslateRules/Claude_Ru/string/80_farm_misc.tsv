@@ -1,0 +1,15 @@
+# Автогенерация из черновика; 3-я колонка — ожидаемый английский оригинал.
+@slot en
+STR_ID_LIVESTOCK_SOLD	Продать	Sell
+STR_ID_LIVESTOCK_SALE	Продать	Sell
+STR_ID_LIVESTOCK_SALE_CANCEL	Отменить продажу	Cancel Sale
+STR_ID_LIVESTOCK_STABLE_NAME	Конюшня	Stable
+STR_ID_LIVESTOCK_NAME_SETTING	Имя животного	Animal Name
+STR_ID_LIVESTOCK_PIRO_NAME	Пиро	Piro
+STR_ID_LIVESTOCK_LIST_TITLE	Список животных	Livestock List
+STR_ID_CHEST_DEFAULT_NAME	Сундук	Chest
+STR_ID_SKILLTREE_RELEASE	Открыть	Unlock
+STR_ID_TABLEPUT_TITLE	Расстановка мебели	Furniture Placement
+STR_ID_ENCYCLOPEDIA_PRICE	Цена покупки	Purchase Price
+STR_ID_ENCYCLOPEDIA_HARVEST	Всего собрано	Total Harvested
+STR_ID_ENCYCLOPEDIA_FEATURE	Категория	Category

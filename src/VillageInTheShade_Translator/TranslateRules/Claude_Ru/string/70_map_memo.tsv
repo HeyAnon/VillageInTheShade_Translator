@@ -1,0 +1,20 @@
+# Автогенерация из черновика; 3-я колонка — ожидаемый английский оригинал.
+@slot en
+STR_ID_MINIMAP_CURRENT_LOCATION	Вы здесь	Current Location
+STR_ID_MINIMAP_EMPTY_HOUSE	Пустой дом	Empty House
+STR_ID_MINIMAP_VILLAGER	Жители	Residents
+STR_ID_MEMO_CRAFT	Верстак	Workbench
+STR_ID_MEMO_BLACKSMITH	Наковальня	Anvil
+STR_ID_MEMO_HUNTING	Охотничий домик	Hunting Lodge
+STR_ID_MEMO_LIBRARY	Библиотека	Library
+STR_ID_MEMO_VILLAGER_HOUSE	Дом жителя	Resident's Home
+STR_ID_MEMO_BUNDLE2	Лисье святилище	Fox Shrine
+STR_ID_MEMO_BOARD	Доска объявлений	Bulletin Board
+STR_ID_MEMO_CATALOG	Каталог мебели	Furniture Catalog
+STR_ID_CATALOG_TITLE	Каталог мебели	Furniture Catalog
+STR_ID_CATALOG_ORDER_HEADER	Мебель, заказанная сегодня	Furniture Ordered Today
+STR_ID_BOARD_TITLE	Доска объявлений	Bulletin Board
+STR_ID_BOARD_REWARD	<value 1> иен	<value 1> yen
+STR_ID_DUNGEON_FLOOR_ITEM_START	Вход в каменоломню	Quarry Entrance
+STR_ID_LOSTBOOK_EMPTY	Ещё не собрано	Not yet collected
+STR_ID_GHOST_FLOWER	Призрачный цветок	Ghost Flower

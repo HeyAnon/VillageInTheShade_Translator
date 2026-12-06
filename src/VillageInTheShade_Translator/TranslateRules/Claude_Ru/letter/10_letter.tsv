@@ -1,0 +1,1211 @@
+# letter.dat: КЛЮЧ#смещение EN-пары<TAB>ru<TAB>оригинал EN
+@table letter
+@slot en
+LETTER_ID_SELL_LIVESTOCK#28	Благодарность за продажу скота	Reward for Livestock Sale
+LETTER_ID_SELL_LIVESTOCK#84	Местный хозяйственный кооператив	Regional Business Cooperative
+LETTER_ID_SELL_LIVESTOCK#148	Добрый день, <player>.	Dear <player>,
+LETTER_ID_SELL_LIVESTOCK#204	Благодарим вас за продажу животного:	You have our sincerest gratitude for your sale of:
+LETTER_ID_SELL_LIVESTOCK#260	<value 1> по имени <value 2>.	<value 2> the <value 1>.
+LETTER_ID_SELL_LIVESTOCK#316	В знак искренней признательности	As a modest token of our appreciation, we are sending you a small gift.
+LETTER_ID_SELL_LIVESTOCK#372	отправляем небольшой подарок.	We look forward to future collaboration.
+LETTER_ID_FAIR_NOTICE#28	Объявление о выставке	Notice of Evaluation
+LETTER_ID_FAIR_NOTICE#84	Местный хозяйственный кооператив	Regional Business Cooperative
+LETTER_ID_FAIR_NOTICE#148	Сообщаем о проведении очередной выставки.	This is a notice in regard to our evaluation on the 27th of this month.
+LETTER_ID_FAIR_NOTICE#204	Она состоится 27-го числа этого месяца.	To ensure we have the correct equipment and personnel for the item you
+LETTER_ID_FAIR_NOTICE#260	Просим выбрать категорию,	would like evaluated, we would be grateful if you would select which
+LETTER_ID_FAIR_NOTICE#316	в которой вы желаете участвовать.	category you plan to participate in.
+LETTER_ID_FAIR_NOTICE#376	Выставка урожая	Crop Evaluation
+LETTER_ID_FAIR_NOTICE#440	Выставка скота	Livestock Evaluation
+LETTER_ID_FAIR_NOTICE#504	Выставка лошадей	Horse Evaluation
+LETTER_ID_FAIR_CANCEL#28	Мероприятие отменено	Notice of Event Cancellation
+LETTER_ID_FAIR_CANCEL#84	Конно	Konno
+LETTER_ID_FAIR_CANCEL#148	Добрый день, <player>.	Dear <player>,
+LETTER_ID_FAIR_CANCEL#204	Мероприятие, запланированное на сегодня,	The event originally scheduled for today has been canceled due to
+LETTER_ID_FAIR_CANCEL#260	отменено из-за непредвиденных обстоятельств.	unforeseen circumstances. I am truly sorry for the disappointment,
+LETTER_ID_FAIR_CANCEL#316	Отмена повлекла значительные убытки.	but I hope you'll be able to participate at the next opportunity.
+LETTER_ID_FAIR_CANCEL#372	К сожалению, вам придётся подождать следующего раза.	I will send notice of the next event at a later date.
+LETTER_ID_SAKURA_VIEWING_NOTICE#28	Приглашение на праздник цветения	Notice of Cherry Blossom Festival
+LETTER_ID_SAKURA_VIEWING_NOTICE#84	Рин	Rin
+LETTER_ID_SAKURA_VIEWING_NOTICE#148	Привет, <player>.	Hello, <player>.
+LETTER_ID_SAKURA_VIEWING_NOTICE#204	Праздник цветения состоится 12-го числа в 10:00.	The yearly Cherry Blossom Festival will take place on the morning
+LETTER_ID_SAKURA_VIEWING_NOTICE#260	Это отличная возможность пообщаться с жителями.	of the 12th, starting at 10 AM. It's a great chance to get to know
+LETTER_ID_SAKURA_VIEWING_NOTICE#316	Я лично постаралась всё подготовить как следует.	everyone in the village. I've put my heart and soul into preparing
+LETTER_ID_SAKURA_VIEWING_NOTICE#372	Обязательно приходи!	this event, so I certainly hope to see you there!
+LETTER_ID_FESTIVAL_NOTICE#28	Приглашение на ярмарку	Notice of Summer Festival
+LETTER_ID_FESTIVAL_NOTICE#84	Рин	Rin
+LETTER_ID_FESTIVAL_NOTICE#148	Привет, <player>.	Hello, <player>.
+LETTER_ID_FESTIVAL_NOTICE#204	Ярмарка состоится 15-го числа в 16:00.	The yearly Summer Festival will take place on the afternoon
+LETTER_ID_FESTIVAL_NOTICE#260	Мы готовили её всей деревней.	of the 15th, starting at 4 PM. Everyone in the village is
+LETTER_ID_FESTIVAL_NOTICE#316	Обязательно приходи!	helping to prepare for it, so I encourage you to join in!
+LETTER_ID_FESTIVAL_NOTICE#372	И раз уж придёшь, веселись как следует!	I look forward to seeing you there, and I hope you have
+LETTER_ID_FESTIVAL_NOTICE#428	На этом всё!	a fun time!
+LETTER_ID_HARVEST_NOTICE#28	Приглашение на праздник урожая	Notice of Harvest Festival
+LETTER_ID_HARVEST_NOTICE#84	Рин	Rin
+LETTER_ID_HARVEST_NOTICE#148	Привет, <player>.	Hello, <player>.
+LETTER_ID_HARVEST_NOTICE#204	Праздник урожая состоится 23-го числа в 10:00.	The yearly Harvest Festival will take place on the morning
+LETTER_ID_HARVEST_NOTICE#260	Мы будем просить о богатом урожае для деревни.	of the 23rd, starting at 10 AM. This is an important event we hold
+LETTER_ID_HARVEST_NOTICE#316	Прийти обязательно! Будем вместе печь батат.	to pray for an abundant harvest, so you especially will want to join.
+LETTER_ID_HARVEST_NOTICE#372	Учти: батат нужно принести с собой. На этом всё!	We'll also be roasting sweet potatoes, but do note that you'll
+LETTER_ID_NEW_YEARS_EVE_NOTICE#28	Приглашение на праздник конца года	Notice of New Year's Festival
+LETTER_ID_NEW_YEARS_EVE_NOTICE#84	Рин	Rin
+LETTER_ID_NEW_YEARS_EVE_NOTICE#148	Привет, <player>.	Hello, <player>.
+LETTER_ID_NEW_YEARS_EVE_NOTICE#204	Праздник конца года состоится 28-го числа в 20:00.	Our New Year's Festival will take place on the evening of the 28th,
+LETTER_ID_NEW_YEARS_EVE_NOTICE#260	Чтобы благополучно встретить новый год,	starting at 8 PM. In order to welcome in the new year, we first need
+LETTER_ID_NEW_YEARS_EVE_NOTICE#316	нужно сперва как следует проводить старый!	to properly wrap up the current one! This is a very important ceremony,
+LETTER_ID_NEW_YEARS_EVE_NOTICE#372	Это очень важный обряд. Обязательно приходи!	so I encourage you to participate! I’ll see you there!
+LETTER_ID_GENERAL_STORE_PURCHASE_00#28	Новые семена в продаже	New Seeds in Stock
+LETTER_ID_GENERAL_STORE_PURCHASE_00#84	Сазанка	Sazanka
+LETTER_ID_GENERAL_STORE_PURCHASE_00#148	Приве-ет, <player>!	Heya, <player>.
+LETTER_ID_GENERAL_STORE_PURCHASE_00#204	Рин говорит, ты уже отгружаешь урожай?	I heard from Rin that you're shipping crops now?
+LETTER_ID_GENERAL_STORE_PURCHASE_00#260	Вижу, работа на поле у тебя кипит!	Sounds like you're working hard out there. So, just for
+LETTER_ID_GENERAL_STORE_PURCHASE_00#316	Так что специально для тебя, <player>,	you, I've increased the types of seeds I have in stock.
+LETTER_ID_GENERAL_STORE_PURCHASE_00#372	я расширила выбор семян в лавке.	Come take a look the next time you can!
+LETTER_ID_GENERAL_STORE_PURCHASE_01#28	Раз уж у тебя есть плуг	In Commemoration of Obtaining a Spade
+LETTER_ID_GENERAL_STORE_PURCHASE_01#84	Сазанка	Sazanka
+LETTER_ID_GENERAL_STORE_PURCHASE_01#148	Приве-ет, <player>!	Heya, <player>.
+LETTER_ID_GENERAL_STORE_PURCHASE_01#204	Слышала, у тебя теперь есть плуг?	I heard you got your hands on a spade? Since you went
+LETTER_ID_GENERAL_STORE_PURCHASE_01#260	Раз есть такой хороший инструмент,	to the trouble of getting such a good tool, it'd be a
+LETTER_ID_GENERAL_STORE_PURCHASE_01#316	грех им не пользоваться, правда?	waste not to use it, right? So, I ordered some nice stuff
+LETTER_ID_GENERAL_STORE_PURCHASE_01#372	Поэтому я привезла кое-что подходящее.	to help you out. Come take a look the next time you
+LETTER_ID_GENERAL_STORE_PURCHASE_01#428	Будет время — заглядывай в лавку!	can!
+LETTER_ID_GENERAL_STORE_PURCHASE_02#28	Семена для летнего посева	Summer Seeds in Stock
+LETTER_ID_GENERAL_STORE_PURCHASE_02#84	Сазанка	Sazanka
+LETTER_ID_GENERAL_STORE_PURCHASE_02#148	Приве-ет, <player>!	Heya, <player>.
+LETTER_ID_GENERAL_STORE_PURCHASE_02#204	Становится жарко. Как ты, не болеешь?	It's gotten pretty hot lately, huh? You doing okay? Since
+LETTER_ID_GENERAL_STORE_PURCHASE_02#260	Некоторые растения тоже плохо переносят жару.	some crops hate the heat, it might be a good idea to
+LETTER_ID_GENERAL_STORE_PURCHASE_02#316	По-моему, лучше выращивать то, что подходит сезону.	grow ones that can handle it. I've just stocked up on
+LETTER_ID_GENERAL_STORE_PURCHASE_02#372	Вот я и привезла семена, которым самое время	some seeds that are perfect for the season. Come take
+LETTER_ID_GENERAL_STORE_PURCHASE_02#428	расти летом. Будет время — заглядывай в лавку!	a look the next time you can!
+LETTER_ID_GENERAL_STORE_PURCHASE_03#28	Теперь есть семена фруктов	Fruit Seeds in Stock
+LETTER_ID_GENERAL_STORE_PURCHASE_03#84	Сазанка	Sazanka
+LETTER_ID_GENERAL_STORE_PURCHASE_03#148	Приве-ет, <player>!	Heya, <player>.
+LETTER_ID_GENERAL_STORE_PURCHASE_03#204	Ты уже давно здесь живёшь.	It's been quite a while since you first came here. I bet
+LETTER_ID_GENERAL_STORE_PURCHASE_03#260	Наверняка и в земледелии уже неплохо разбираешься?	your farming skills have improved, huh? Believe it or
+LETTER_ID_GENERAL_STORE_PURCHASE_03#316	Представляешь, теперь я продаю и семена фруктов!	not, I got some fruit seeds in stock now. If you do a
+LETTER_ID_GENERAL_STORE_PURCHASE_03#372	Вырастишь вкусные — наверняка сможешь дорого	good job growing them, I bet they'd sell for a high
+LETTER_ID_GENERAL_STORE_PURCHASE_03#428	продать! Будет время — заглядывай в лавку!	price. Come take a look the next time you can!
+LETTER_ID_GENERAL_STORE_PURCHASE_04#28	Чайные кусты в продаже	Tea Plants in Stock
+LETTER_ID_GENERAL_STORE_PURCHASE_04#84	Сазанка	Sazanka
+LETTER_ID_GENERAL_STORE_PURCHASE_04#148	Приве-ет, <player>!	Heya, <player>.
+LETTER_ID_GENERAL_STORE_PURCHASE_04#204	Спасибо за участие в недавней выставке!	Congrats on the eval! I heard something from a
+LETTER_ID_GENERAL_STORE_PURCHASE_04#260	Вчера мне один человек из кооператива рассказал:	member of the cooperative. Apparently, tea comes
+LETTER_ID_GENERAL_STORE_PURCHASE_04#316	оказывается, чай делают из листьев чайного куста. А ты	from the leaves of specific plants. Did you know that?
+LETTER_ID_GENERAL_STORE_PURCHASE_04#372	знаешь? Любые другие листья не подойдут! Мне стало	You can't just use whatever leaf you want. It sounded
+LETTER_ID_GENERAL_STORE_PURCHASE_04#428	любопытно, и я привезла кусты. Попробуй вырастить!	interesting, so I got some in stock. Try growing some!
+LETTER_ID_GENERAL_STORE_PURCHASE_05#28	Больше фруктовых саженцев	Fruit Saplings in Stock
+LETTER_ID_GENERAL_STORE_PURCHASE_05#84	Сазанка	Sazanka
+LETTER_ID_GENERAL_STORE_PURCHASE_05#148	Приве-ет, <player>!	Heya, <player>.
+LETTER_ID_GENERAL_STORE_PURCHASE_05#204	С фруктами у тебя, кажется, уже хорошо получается?	You've really gotten used to growing fruit, huh? I got
+LETTER_ID_GENERAL_STORE_PURCHASE_05#260	Я привезла новые саженцы, чтобы	some saplings in stock so that you can try growing a
+LETTER_ID_GENERAL_STORE_PURCHASE_05#316	у тебя был выбор побольше.	larger variety. I know you'll do a good job raising them.
+LETTER_ID_GENERAL_STORE_PURCHASE_05#372	Думаю, у тебя они отлично вырастут.	Feel free to come buy some if you want.
+LETTER_ID_GENERAL_STORE_PURCHASE_05#428	Если понравятся, заходи за покупками! Ну, жду тебя!	I'll be waiting for you!
+LETTER_ID_GENERAL_STORE_PURCHASE_06#28	Кое-что интересное для поля	Interesting Crops Have Arrived
+LETTER_ID_GENERAL_STORE_PURCHASE_06#84	Сазанка	Sazanka
+LETTER_ID_GENERAL_STORE_PURCHASE_06#148	Приве-ет, <player>!	Heya, <player>.
+LETTER_ID_GENERAL_STORE_PURCHASE_06#204	Спасибо за участие в недавней выставке!	Congrats on the eval! One of the dudes running it gave me
+LETTER_ID_GENERAL_STORE_PURCHASE_06#260	Один дядька на выставке рассказал мне	the heads up on some interesting new crops I thought you
+LETTER_ID_GENERAL_STORE_PURCHASE_06#316	об интересном растении. Вот я его и привезла!	might like, so I went and stocked some for you.
+LETTER_ID_GENERAL_STORE_PURCHASE_06#372	Прилагаю одно на пробу.	Swing buy and pick some up if you're curious.
+LETTER_ID_GENERAL_STORE_PURCHASE_06#428	Понравится — приходи за добавкой! Ну, жду тебя!	I'll be waiting!
+LETTER_ID_GENERAL_STORE_PURCHASE_07#28	Саженцы для теплицы	Greenhouse Crops in Stock
+LETTER_ID_GENERAL_STORE_PURCHASE_07#84	Сазанка	Sazanka
+LETTER_ID_GENERAL_STORE_PURCHASE_07#148	Приве-ет, <player>!	Heya, <player>.
+LETTER_ID_GENERAL_STORE_PURCHASE_07#204	Кисукэ мне рассказал:	I heard from Kisuke that you were finally able to build
+LETTER_ID_GENERAL_STORE_PURCHASE_07#260	теперь у тебя наконец можно построить теплицу!	a greenhouse. Since you went to all that trouble, I
+LETTER_ID_GENERAL_STORE_PURCHASE_07#316	По такому случаю я привезла саженцы для неё.	stocked up on some seedlings that seemed like they'd
+LETTER_ID_GENERAL_STORE_PURCHASE_07#372	Будет время — приходи за покупками!	grow well in one. Come check them out when you can.
+LETTER_ID_GENERAL_STORE_PURCHASE_07#428	Ну, жду тебя!	I'll be waiting for you!
+LETTER_ID_GENERAL_STORE_PURCHASE_08#28	Литейные формы в продаже	Casting Dies Have Arrived
+LETTER_ID_GENERAL_STORE_PURCHASE_08#84	Сазанка	Sazanka
+LETTER_ID_GENERAL_STORE_PURCHASE_08#148	Приве-ет, <player>!	Heya, <player>.
+LETTER_ID_GENERAL_STORE_PURCHASE_08#204	Слышала, ты собираешься добывать руду	I heard you're mining rocks from the quarry. If you turn
+LETTER_ID_GENERAL_STORE_PURCHASE_08#260	в каменоломне? Переплавь руду в слитки в плавильной	ore into ingots in a blast furnace, you can use them
+LETTER_ID_GENERAL_STORE_PURCHASE_08#316	печи, и на наковальне во дворе можно будет улучшать	with the anvil on your farm to improve your tools.
+LETTER_ID_GENERAL_STORE_PURCHASE_08#372	инструменты. Для этого нужна литейная форма.	You'll need a casting die to do that, so I'll give you one
+LETTER_ID_GENERAL_STORE_PURCHASE_08#428	Одну я тебе дарю. Понадобятся ещё — приходи!	as a gift. If you need more, come get some from me!
+LETTER_ID_LIVESTOCK_PURCHASE_00#28	Куры новой окраски	New Chicken Color
+LETTER_ID_LIVESTOCK_PURCHASE_00#84	Тинана	Chinana
+LETTER_ID_LIVESTOCK_PURCHASE_00#148	Ну здравствуй, <player>!	Hidey-ho, <player>.
+LETTER_ID_LIVESTOCK_PURCHASE_00#204	Ну как, уже осваиваешься с разведением кур?	Are you already used to raising chickens? My supplier
+LETTER_ID_LIVESTOCK_PURCHASE_00#260	У поставщика нашлись куры другой окраски.	had some in a new color, so I ordered them as a test
+LETTER_ID_LIVESTOCK_PURCHASE_00#316	Я привезла их на пробу.	run. Having a greater variety of colors is a treat for
+LETTER_ID_LIVESTOCK_PURCHASE_00#372	Разнообразие окрасок и глаз радует.	the eyes, so if you'd like, come take a look.
+LETTER_ID_LIVESTOCK_PURCHASE_01#28	Коровы новой окраски	New Cow Color
+LETTER_ID_LIVESTOCK_PURCHASE_01#84	Тинана	Chinana
+LETTER_ID_LIVESTOCK_PURCHASE_01#148	Ну здравствуй, <player>!	Hidey-ho, <player>.
+LETTER_ID_LIVESTOCK_PURCHASE_01#204	Ну как, уже осваиваешься с разведением коров?	Are you already used to raising cows? My supplier had
+LETTER_ID_LIVESTOCK_PURCHASE_01#260	У поставщика нашлись коровы другой окраски.	some in a new color, so I ordered them as a test run.
+LETTER_ID_LIVESTOCK_PURCHASE_01#316	Я привезла их на пробу.	Having a greater variety of colors is a treat for the
+LETTER_ID_LIVESTOCK_PURCHASE_01#372	Разнообразие окрасок и глаз радует.	eyes, so if you'd like, come take a look.
+LETTER_ID_LIVESTOCK_PURCHASE_02#28	Овцы новой окраски	New Sheep Color
+LETTER_ID_LIVESTOCK_PURCHASE_02#84	Тинана	Chinana
+LETTER_ID_LIVESTOCK_PURCHASE_02#148	Ну здравствуй, <player>!	Hidey-ho, <player>.
+LETTER_ID_LIVESTOCK_PURCHASE_02#204	Ну как, уже осваиваешься с разведением овец?	Are you already used to raising sheep? My supplier had
+LETTER_ID_LIVESTOCK_PURCHASE_02#260	У поставщика нашлись овцы другой окраски.	some in a new color, so I ordered them as a test run.
+LETTER_ID_LIVESTOCK_PURCHASE_02#316	Я привезла их на пробу.	Having a greater variety of colors is a treat for the
+LETTER_ID_LIVESTOCK_PURCHASE_02#372	Разнообразие окрасок и глаз радует.	eyes, so if you'd like, come take a look.
+LETTER_ID_LIVESTOCK_PURCHASE_03#28	Не хочешь завести уток?	Any Interest in Ducks?
+LETTER_ID_LIVESTOCK_PURCHASE_03#84	Тинана	Chinana
+LETTER_ID_LIVESTOCK_PURCHASE_03#148	Ну здравствуй, <player>!	Hidey-ho, <player>.
+LETTER_ID_LIVESTOCK_PURCHASE_03#204	Становится жарко. Не забывай пить воду.	It's already gotten hot, so make sure to drink plenty of
+LETTER_ID_LIVESTOCK_PURCHASE_03#260	Кстати, тебе не интересны утки?	water. By the way, do you have any interest in ducks?
+LETTER_ID_LIVESTOCK_PURCHASE_03#316	Ты знаешь, что они тоже несут яйца?	Did you know you can get eggs from ducks, too?
+LETTER_ID_LIVESTOCK_PURCHASE_03#372	У тебя ведь уже есть курятник. Как тебе мысль?	You've got a coop, so what do you think? If you'd like,
+LETTER_ID_LIVESTOCK_PURCHASE_03#428	Если интересно, приходи посмотреть.	come take a look.
+LETTER_ID_LIVESTOCK_PURCHASE_04#28	Утки новой окраски	New Duck Color
+LETTER_ID_LIVESTOCK_PURCHASE_04#84	Тинана	Chinana
+LETTER_ID_LIVESTOCK_PURCHASE_04#148	Ну здравствуй, <player>!	Hidey-ho, <player>.
+LETTER_ID_LIVESTOCK_PURCHASE_04#204	Ну как, уже осваиваешься с разведением уток?	Are you already used to raising ducks? My supplier had
+LETTER_ID_LIVESTOCK_PURCHASE_04#260	У поставщика нашлись утки другой окраски.	some in a new color, so I ordered them as a test run.
+LETTER_ID_LIVESTOCK_PURCHASE_04#316	Я привезла их на пробу.	Having a greater variety of colors is a treat for the
+LETTER_ID_LIVESTOCK_PURCHASE_04#372	Разнообразие окрасок и глаз радует.	eyes, so if you'd like, come take a look.
+LETTER_ID_LIVESTOCK_PURCHASE_05#28	Я привезла коз	I've Stocked Some Goats
+LETTER_ID_LIVESTOCK_PURCHASE_05#84	Тинана	Chinana
+LETTER_ID_LIVESTOCK_PURCHASE_05#148	Ну здравствуй, <player>!	Hidey-ho, <player>.
+LETTER_ID_LIVESTOCK_PURCHASE_05#204	Слышала о твоём участии в выставке скота.	Did I hear right that you participated in the Livestock
+LETTER_ID_LIVESTOCK_PURCHASE_05#260	Кажется, ты очень любишь животных.	Evaluation? You seem to really love animals. So just for
+LETTER_ID_LIVESTOCK_PURCHASE_05#316	Поэтому я привезла для тебя новых животных.	you, I've got a new critter in stock now. Goats are
+LETTER_ID_LIVESTOCK_PURCHASE_05#372	Коз! Они умные и дают молоко. Очень советую.	smart, and also a good source of milk, so I recommend
+LETTER_ID_LIVESTOCK_PURCHASE_05#428	Не забывай заходить за покупками!	them. Here's to many future transactions!
+LETTER_ID_LIVESTOCK_PURCHASE_06#28	Козы новой окраски	New Goat Color
+LETTER_ID_LIVESTOCK_PURCHASE_06#84	Тинана	Chinana
+LETTER_ID_LIVESTOCK_PURCHASE_06#148	Ну здравствуй, <player>!	Hidey-ho, <player>.
+LETTER_ID_LIVESTOCK_PURCHASE_06#204	Ну как, уже осваиваешься с разведением коз?	Are you already used to raising goats? My supplier had
+LETTER_ID_LIVESTOCK_PURCHASE_06#260	У поставщика нашлись козы другой окраски.	some in a new color, so I ordered them as a test run.
+LETTER_ID_LIVESTOCK_PURCHASE_06#316	Я привезла их на пробу.	Having a greater variety of colors is a treat for the
+LETTER_ID_LIVESTOCK_PURCHASE_06#372	Разнообразие окрасок и глаз радует.	eyes, so if you like, come take a look.
+LETTER_ID_LIVESTOCK_PURCHASE_07#28	Не хочешь разводить свиней?	Why Not Give Pigs a Try?
+LETTER_ID_LIVESTOCK_PURCHASE_07#84	Тинана	Chinana
+LETTER_ID_LIVESTOCK_PURCHASE_07#148	Ну здравствуй, <player>!	Hidey-ho, <player>.
+LETTER_ID_LIVESTOCK_PURCHASE_07#204	На недавней выставке у тебя всё вышло отлично.	You did great in the evaluation the other day.
+LETTER_ID_LIVESTOCK_PURCHASE_07#260	Поздравляю! Для тебя, с твоей любовью к животным,	Congrats! I've got glad tidings for someone who adores
+LETTER_ID_LIVESTOCK_PURCHASE_07#316	есть хорошая новость. Тебе не интересны свиньи?	raising livestock as much as you do. Got any interest in
+LETTER_ID_LIVESTOCK_PURCHASE_07#372	Поросята милые. Говорят, если с ними подружиться, они	pigs? Piglets are adorable, and if you form a bond with
+LETTER_ID_LIVESTOCK_PURCHASE_07#428	будут искать для тебя трюфели. Не хочешь взглянуть?	them, they'll find truffles for you. Why not take a look?
+LETTER_ID_LIVESTOCK_PURCHASE_08#28	Свиньи новой окраски	New Pig Color
+LETTER_ID_LIVESTOCK_PURCHASE_08#84	Тинана	Chinana
+LETTER_ID_LIVESTOCK_PURCHASE_08#148	Ну здравствуй, <player>!	Hidey-ho, <player>.
+LETTER_ID_LIVESTOCK_PURCHASE_08#204	Ну как, уже осваиваешься с разведением свиней?	Are you already used to raising pigs? My supplier had
+LETTER_ID_LIVESTOCK_PURCHASE_08#260	У поставщика нашлись свиньи другой окраски.	some in a new color, so I ordered them as a test run.
+LETTER_ID_LIVESTOCK_PURCHASE_08#316	Я привезла их на пробу.	Having a greater variety of colors is a treat for the
+LETTER_ID_LIVESTOCK_PURCHASE_08#372	Разнообразие окрасок и глаз радует.	eyes, so if you like, come take a look.
+LETTER_ID_LIVESTOCK_PURCHASE_09#28	Не хочешь разводить индеек?	Why Not Give Turkeys a Try?
+LETTER_ID_LIVESTOCK_PURCHASE_09#84	Тинана	Chinana
+LETTER_ID_LIVESTOCK_PURCHASE_09#148	Ну здравствуй, <player>!	Hidey-ho, <player>.
+LETTER_ID_LIVESTOCK_PURCHASE_09#204	Поздравляю с высшей оценкой твоих кур!	Congrats on getting the highest chicken rank!
+LETTER_ID_LIVESTOCK_PURCHASE_09#260	Хочу кое-что тебе порекомендовать.	For someone like you, I'd like to recommend turkeys.
+LETTER_ID_LIVESTOCK_PURCHASE_09#316	Как насчёт индеек?	How about it? Apparently they're a bit challenging to
+LETTER_ID_LIVESTOCK_PURCHASE_09#372	Говорят, выращивать их непросто, но ты справишься!	raise, but I'm sure you'll be fine! If you're curious, I'd
+LETTER_ID_LIVESTOCK_PURCHASE_09#428	Если заинтересуешься, приходи посмотреть.	love for you to come take a look.
+LETTER_ID_LIVESTOCK_PURCHASE_10#28	Кашмирские козы в продаже	Got Some Cashmere Goats In
+LETTER_ID_LIVESTOCK_PURCHASE_10#84	Тинана	Chinana
+LETTER_ID_LIVESTOCK_PURCHASE_10#148	Ну здравствуй, <player>!	Hidey-ho, <player>.
+LETTER_ID_LIVESTOCK_PURCHASE_10#204	С молочным хозяйством у тебя уже всё отлично.	You've become quite the dairy farmer now. By the
+LETTER_ID_LIVESTOCK_PURCHASE_10#260	Мне тут удалось раздобыть редких животных.	way, I got my hands on some rare livestock—you
+LETTER_ID_LIVESTOCK_PURCHASE_10#316	Не хочешь завести таких? Это кашмирские козы.	interested? They're called cashmere goats, and you can
+LETTER_ID_LIVESTOCK_PURCHASE_10#372	У них можно получать дорогую длинную шерсть.	collect high-quality wool from them. If you're curious,
+LETTER_ID_LIVESTOCK_PURCHASE_10#428	Если заинтересуешься, приходи посмотреть.	swing by and take a look.
+LETTER_ID_LIVESTOCK_PURCHASE_11#28	Не хочешь завести лошадей?	Any Interest in Horses?
+LETTER_ID_LIVESTOCK_PURCHASE_11#84	Тинана	Chinana
+LETTER_ID_LIVESTOCK_PURCHASE_11#148	Ну здравствуй, <player>!	Hidey-ho, <player>.
+LETTER_ID_LIVESTOCK_PURCHASE_11#204	Слышала, хлев уже готов. Поздравляю!	I heard your barn was completed. Congrats! By the
+LETTER_ID_LIVESTOCK_PURCHASE_11#260	Кстати, как насчёт лошадей?	way, do you have any interest in horses? They require a
+LETTER_ID_LIVESTOCK_PURCHASE_11#316	Им нужно много места, так что понадобится конюшня.	lot of space, so you'll need a stable for them. I've
+LETTER_ID_LIVESTOCK_PURCHASE_11#372	Я уже поговорила с Кисукэ. Теперь её можно построить.	already talked to Kisuke, so you should be able to ask
+LETTER_ID_LIVESTOCK_PURCHASE_11#428	Заинтересует — скажи мне.	him to build one. If you're interested, let me know.
+LETTER_ID_LIVESTOCK_PURCHASE_12#28	Лошади новой масти	New Horse Color
+LETTER_ID_LIVESTOCK_PURCHASE_12#84	Тинана	Chinana
+LETTER_ID_LIVESTOCK_PURCHASE_12#148	Ну здравствуй, <player>!	Hidey-ho, <player>.
+LETTER_ID_LIVESTOCK_PURCHASE_12#204	Ну как, уже осваиваешься с разведением лошадей?	Are you already used to raising horses? My supplier had
+LETTER_ID_LIVESTOCK_PURCHASE_12#260	У поставщика нашлись лошади другой масти.	some in a new color, so I ordered them as a test run.
+LETTER_ID_LIVESTOCK_PURCHASE_12#316	Я привезла их на пробу.	Having a greater variety of colors is a treat for the
+LETTER_ID_LIVESTOCK_PURCHASE_12#372	Разнообразие окрасок и глаз радует.	eyes, so if you like, come take a look.
+LETTER_ID_CONSTRUCTION_UNLOCK_00#28	Не построить ли конюшню?	Why Not Build a Stable?
+LETTER_ID_CONSTRUCTION_UNLOCK_00#84	Кисукэ	Kisuke
+LETTER_ID_CONSTRUCTION_UNLOCK_00#148	Здорово, <player>.	Yo, <player>.
+LETTER_ID_CONSTRUCTION_UNLOCK_00#204	Может, Тинана тебе уже говорила:	You might've already heard this from Chinana, but I
+LETTER_ID_CONSTRUCTION_UNLOCK_00#260	теперь у меня можно заказать конюшню.	can build a stable for ya if you want. It'll require
+LETTER_ID_CONSTRUCTION_UNLOCK_00#316	Материалы и деньги с тебя.	materials and money, but you'll be able to keep up to
+LETTER_ID_CONSTRUCTION_UNLOCK_00#372	В конюшне поместятся три лошади.	three horses in it. Ya won't be disappointed! If you
+LETTER_ID_CONSTRUCTION_UNLOCK_00#428	Внакладе не останешься. Решишь строить — дай знать.	decide you want me to build one, just lemme know.
+LETTER_ID_SECRET_QUEST_AXE_00#28	Рубка деревьев: за усердие	For a Tree-Chopping Job Well Done
+LETTER_ID_SECRET_QUEST_AXE_00#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_AXE_00#148	Привет, <player>.	Hello, <player>.
+LETTER_ID_SECRET_QUEST_AXE_00#204	Похоже, благодаря тебе срублено уже 10 деревьев.	I see you've chopped down ten trees (and/or wood scraps).
+LETTER_ID_SECRET_QUEST_AXE_00#260	Вижу, ты стараешься. Вот твоя награда.	Since you seem to be working hard, I'll give you this reward. Please keep
+LETTER_ID_SECRET_QUEST_AXE_00#316	Продолжай в том же духе: руби деревья, которые мешают.	cutting down these intrusive trees just as you have been. When you've
+LETTER_ID_SECRET_QUEST_AXE_00#372	Срубишь ещё много — награда станет больше.	felled even more, I'll give you another reward.
+LETTER_ID_SECRET_QUEST_AXE_00#428	Так что старайся и дальше.	As always, keep giving it your all.
+LETTER_ID_SECRET_QUEST_AXE_01#28	Рубка деревьев: за успехи	For a Tree-Chopping Job Very Well Done
+LETTER_ID_SECRET_QUEST_AXE_01#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_AXE_01#148	Привет, <player>!	Hello, <player>!
+LETTER_ID_SECRET_QUEST_AXE_01#204	На твоём счету уже 50 срубленных деревьев!	You've chopped down fifty trees (and/or wood scraps) now!
+LETTER_ID_SECRET_QUEST_AXE_01#260	За твои старания отправляю обещанную награду.	For your efforts, I'll give you the reward I promised. Please keep cutting
+LETTER_ID_SECRET_QUEST_AXE_01#316	Руби и дальше деревья, которые мешают.	down more intrusive trees.
+LETTER_ID_SECRET_QUEST_AXE_01#372	Можешь рассчитывать и на хорошую награду.	You can expect another reward for it, too.
+LETTER_ID_SECRET_QUEST_AXE_01#428	Жду новых успехов!	I'm looking forward to seeing what you can do.
+LETTER_ID_SECRET_QUEST_AXE_02#28	Рубка деревьев: за отличные успехи	For a Tree-Chopping Job Extremely Well Done
+LETTER_ID_SECRET_QUEST_AXE_02#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_AXE_02#148	Привет, <player>!	Hello, <player>!
+LETTER_ID_SECRET_QUEST_AXE_02#204	На твоём счету уже 100 срубленных деревьев!	You've chopped down a hundred trees (and/or wood scraps) now!
+LETTER_ID_SECRET_QUEST_AXE_02#260	За твои старания отправляю обещанную награду.	For your efforts, I'll give you the reward I promised. Please keep cutting
+LETTER_ID_SECRET_QUEST_AXE_02#316	Руби и дальше деревья, которые мешают.	down more intrusive trees.
+LETTER_ID_SECRET_QUEST_AXE_02#372	Можешь рассчитывать и на хорошую награду.	Like before, you can expect another reward for it.
+LETTER_ID_SECRET_QUEST_AXE_02#428	Жду новых успехов!	I'm looking forward to seeing what you can do.
+LETTER_ID_SECRET_QUEST_AXE_03#28	Рубка деревьев: за выдающиеся успехи	For a Tree-Chopping Job Superbly Done
+LETTER_ID_SECRET_QUEST_AXE_03#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_AXE_03#148	Привет, <player>!	Hello, <player>!
+LETTER_ID_SECRET_QUEST_AXE_03#204	На твоём счету уже 500 срубленных деревьев!	You've chopped down five hundred trees (and/or wood scraps) now!
+LETTER_ID_SECRET_QUEST_AXE_03#260	За твои старания отправляю обещанную награду.	For your efforts, I'll give you the reward I promised. Please don't stop
+LETTER_ID_SECRET_QUEST_AXE_03#316	Руби и дальше деревья, которые мешают.	cutting down these intrusive trees. Once again, you can expect another
+LETTER_ID_SECRET_QUEST_AXE_03#372	Можешь рассчитывать и на хорошую награду.	reward in your future.
+LETTER_ID_SECRET_QUEST_AXE_03#428	Жду новых успехов!	I'm looking forward to seeing what you can do.
+LETTER_ID_SECRET_QUEST_AXE_04#28	Рубка деревьев: высшая награда	Excellence in Tree Chopping Award
+LETTER_ID_SECRET_QUEST_AXE_04#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_AXE_04#148	Доброго дня, <player>!	Good day, <player>!
+LETTER_ID_SECRET_QUEST_AXE_04#204	На твоём счету уже 1000 срубленных	You've chopped down a thousand trees (and/or wood scraps) now!
+LETTER_ID_SECRET_QUEST_AXE_04#260	деревьев в деревне! Я горжусь тем, что	I'm so proud that you came to this village. I hope your farm continues
+LETTER_ID_SECRET_QUEST_AXE_04#316	ты живёшь в нашей деревне, <player>.	to develop and grow more and more abundant.
+LETTER_ID_SECRET_QUEST_AXE_04#372	Надеюсь, твой сад и дальше будет цвести. До встречи!	Well then, I'll see you around.
+LETTER_ID_SECRET_QUEST_PICKAXE_00#28	Добыча камня: за усердие	For a Mining Job Well Done
+LETTER_ID_SECRET_QUEST_PICKAXE_00#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_PICKAXE_00#148	Привет, <player>.	Hello, <player>.
+LETTER_ID_SECRET_QUEST_PICKAXE_00#204	Благодаря тебе в деревне разбито уже 10 камней!	I see you've smashed ten boulders!
+LETTER_ID_SECRET_QUEST_PICKAXE_00#260	Вижу, ты стараешься. Вот твоя награда. Продолжай	Since you seem to be working hard, I'll give you a reward. Please keep
+LETTER_ID_SECRET_QUEST_PICKAXE_00#316	в том же духе: разбивай камни, которые мешают.	breaking those intrusive boulders just as you have been. When you've
+LETTER_ID_SECRET_QUEST_PICKAXE_00#372	Разобьёшь ещё много — награда станет больше.	broken even more, I'll give you another reward.
+LETTER_ID_SECRET_QUEST_PICKAXE_00#428	Так что старайся и дальше.	As always, keep giving it your all.
+LETTER_ID_SECRET_QUEST_PICKAXE_01#28	Добыча камня: за успехи	For a Mining Job Very Well Done
+LETTER_ID_SECRET_QUEST_PICKAXE_01#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_PICKAXE_01#148	Привет, <player>!	Hello, <player>!
+LETTER_ID_SECRET_QUEST_PICKAXE_01#204	Благодаря тебе в деревне разбито уже 50 камней!	You've smashed fifty boulders now!
+LETTER_ID_SECRET_QUEST_PICKAXE_01#260	За твои старания отправляю обещанную награду.	For your efforts, I'll give you the reward I promised. Please break even more
+LETTER_ID_SECRET_QUEST_PICKAXE_01#316	Разбивай и дальше камни, которые мешают.	of those intrusive boulders. You can expect another reward for it, too.
+LETTER_ID_SECRET_QUEST_PICKAXE_01#372	Можешь рассчитывать и на хорошую награду.	I'm looking forward to seeing what you can do.
+LETTER_ID_SECRET_QUEST_PICKAXE_02#28	Добыча камня: за отличные успехи	For a Mining Job Extremely Well Done
+LETTER_ID_SECRET_QUEST_PICKAXE_02#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_PICKAXE_02#148	Привет, <player>!	Hello, <player>!
+LETTER_ID_SECRET_QUEST_PICKAXE_02#204	Благодаря тебе в деревне разбито уже 100 камней!	You've smashed a hundred boulders now!
+LETTER_ID_SECRET_QUEST_PICKAXE_02#260	За твои старания отправляю обещанную награду.	For your efforts, I'll give you the reward I promised. Please continue
+LETTER_ID_SECRET_QUEST_PICKAXE_02#316	Разбивай и дальше камни, которые мешают.	breaking those intrusive boulders. Like before, you can expect another
+LETTER_ID_SECRET_QUEST_PICKAXE_02#372	Можешь рассчитывать и на хорошую награду.	reward for it.
+LETTER_ID_SECRET_QUEST_PICKAXE_02#428	Жду новых успехов!	I'm looking forward to seeing what you can do.
+LETTER_ID_SECRET_QUEST_PICKAXE_03#28	Добыча камня: за выдающиеся успехи	For a Mining Job Superbly Done
+LETTER_ID_SECRET_QUEST_PICKAXE_03#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_PICKAXE_03#148	Привет, <player>!	Hello, <player>!
+LETTER_ID_SECRET_QUEST_PICKAXE_03#204	Благодаря тебе в деревне разбито уже 500 камней!	You've smashed five hundred boulders now!
+LETTER_ID_SECRET_QUEST_PICKAXE_03#260	За твои старания отправляю обещанную награду.	For your efforts, I'll give you the reward I promised. Please don't stop
+LETTER_ID_SECRET_QUEST_PICKAXE_03#316	Разбивай и дальше камни, которые мешают.	breaking those intrusive boulders. Once again, you can expect another
+LETTER_ID_SECRET_QUEST_PICKAXE_03#372	Можешь рассчитывать и на хорошую награду.	reward for it.
+LETTER_ID_SECRET_QUEST_PICKAXE_03#428	Жду новых успехов!	I'm looking forward to seeing what you can do.
+LETTER_ID_SECRET_QUEST_PICKAXE_04#28	Добыча камня: высшая награда	Excellence in Mining Award
+LETTER_ID_SECRET_QUEST_PICKAXE_04#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_PICKAXE_04#148	Доброго дня, <player>!	Good day, <player>!
+LETTER_ID_SECRET_QUEST_PICKAXE_04#204	Благодаря тебе в деревне разбито уже 1000 камней!	You've smashed a thousand boulders now!
+LETTER_ID_SECRET_QUEST_PICKAXE_04#260	Я горжусь тем, что ты живёшь	I'm so proud that you came to this village. I hope your farm continues to
+LETTER_ID_SECRET_QUEST_PICKAXE_04#316	в нашей деревне, <player>.	develop and grow more and more abundant.
+LETTER_ID_SECRET_QUEST_PICKAXE_04#372	Надеюсь, твой сад и дальше будет цвести. До встречи!	Well then, I'll see you around.
+LETTER_ID_SECRET_QUEST_SICKLE_00#28	Покос: за усердие	For a Mowing Job Well Done
+LETTER_ID_SECRET_QUEST_SICKLE_00#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_SICKLE_00#148	Привет, <player>.	Hello, <player>.
+LETTER_ID_SECRET_QUEST_SICKLE_00#204	Похоже, на твоём счету уже 100 покосов.	I see you've cut a hundred pieces of grass and weeds.
+LETTER_ID_SECRET_QUEST_SICKLE_00#260	Вижу, ты стараешься. Вот твоя награда.	Since you seem to be working hard, I'll reward you. Please keep cutting those
+LETTER_ID_SECRET_QUEST_SICKLE_00#316	Продолжай в том же духе: выкашивай назойливую траву.	irksome sprouts just as you have been. When you've cut even more, I'll give
+LETTER_ID_SECRET_QUEST_SICKLE_00#372	Будешь много косить — награда станет больше.	you another reward.
+LETTER_ID_SECRET_QUEST_SICKLE_00#428	Так что старайся и дальше.	As always, keep giving it your all.
+LETTER_ID_SECRET_QUEST_SICKLE_01#28	Покос: за успехи	For a Mowing Job Very Well Done
+LETTER_ID_SECRET_QUEST_SICKLE_01#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_SICKLE_01#148	Привет, <player>!	Hello, <player>!
+LETTER_ID_SECRET_QUEST_SICKLE_01#204	Похоже, на твоём счету уже 500 покосов.	It seems you've cut five hundred pieces of grass and weeds.
+LETTER_ID_SECRET_QUEST_SICKLE_01#260	За твои старания отправляю обещанную награду.	For your efforts, I'll give you the reward I promised. Please cut more of
+LETTER_ID_SECRET_QUEST_SICKLE_01#316	Выкоси побольше назойливой травы.	those irksome sprouts. You can expect another reward for it, too.
+LETTER_ID_SECRET_QUEST_SICKLE_01#372	Можешь рассчитывать и на хорошую награду.	I'm looking forward to seeing what you can do.
+LETTER_ID_SECRET_QUEST_SICKLE_02#28	Покос: за отличные успехи	For a Mowing Job Extremely Well Done
+LETTER_ID_SECRET_QUEST_SICKLE_02#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_SICKLE_02#148	Привет, <player>!	Hello, <player>!
+LETTER_ID_SECRET_QUEST_SICKLE_02#204	Похоже, на твоём счету уже 1000 покосов.	It seems you've cut a thousand pieces of grass and weeds.
+LETTER_ID_SECRET_QUEST_SICKLE_02#260	За твои старания отправляю обещанную награду.	For your efforts, I'll give you the reward I promised. Please continue
+LETTER_ID_SECRET_QUEST_SICKLE_02#316	Выкоси побольше назойливой травы.	cutting those irksome sprouts. Like before, you can expect another
+LETTER_ID_SECRET_QUEST_SICKLE_02#372	Можешь рассчитывать и на хорошую награду.	reward for it.
+LETTER_ID_SECRET_QUEST_SICKLE_02#428	Жду новых успехов!	I'm looking forward to seeing what you can do.
+LETTER_ID_SECRET_QUEST_SICKLE_03#28	Покос: за выдающиеся успехи	For a Mowing Job Superbly Done
+LETTER_ID_SECRET_QUEST_SICKLE_03#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_SICKLE_03#148	Привет, <player>!	Hello, <player>!
+LETTER_ID_SECRET_QUEST_SICKLE_03#204	Похоже, на твоём счету уже 5000 покосов.	It seems you've cut five thousand pieces of grass and weeds.
+LETTER_ID_SECRET_QUEST_SICKLE_03#260	За твои старания отправляю обещанную награду.	For your efforts, I'll give you the reward I promised. Please don't stop
+LETTER_ID_SECRET_QUEST_SICKLE_03#316	Выкоси побольше назойливой травы.	cutting those irksome sprouts.Once again, you can expect another
+LETTER_ID_SECRET_QUEST_SICKLE_03#372	Можешь рассчитывать и на хорошую награду.	reward for it.
+LETTER_ID_SECRET_QUEST_SICKLE_03#428	Жду новых успехов!	I'm looking forward to seeing what you can do.
+LETTER_ID_SECRET_QUEST_SICKLE_04#28	Покос: высшая награда	Excellence in Mowing Award
+LETTER_ID_SECRET_QUEST_SICKLE_04#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_SICKLE_04#148	Доброго дня, <player>!	Good day, <player>!
+LETTER_ID_SECRET_QUEST_SICKLE_04#204	Похоже, на твоём счету уже 10000 покосов.	It seems you've cut ten thousand pieces of grass and weeds now.
+LETTER_ID_SECRET_QUEST_SICKLE_04#260	Я горжусь тем, что ты живёшь	I'm so proud that you came to this village. I hope your farm continues to
+LETTER_ID_SECRET_QUEST_SICKLE_04#316	в нашей деревне, <player>.	develop and grow more and more abundant.
+LETTER_ID_SECRET_QUEST_SICKLE_04#372	Надеюсь, твой сад и дальше будет цвести. До встречи!	Well then, I'll see you around.
+LETTER_ID_SECRET_QUEST_HOE_00#28	Обработка полей: за усердие	For a Tilling Job Well Done
+LETTER_ID_SECRET_QUEST_HOE_00#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_HOE_00#148	Привет, <player>.	Hello, <player>.
+LETTER_ID_SECRET_QUEST_HOE_00#204	Похоже, у тебя уже 10 клеток вспаханной земли.	I see you've tilled ten squares in your field.
+LETTER_ID_SECRET_QUEST_HOE_00#260	Вижу, ты стараешься. Вот твоя награда.	Since you seem to be working hard, I'll give you a reward. Please continue
+LETTER_ID_SECRET_QUEST_HOE_00#316	Продолжай в том же духе и дальше обрабатывай землю.	tilling the soil just like you have been. When you've tilled even more,
+LETTER_ID_SECRET_QUEST_HOE_00#372	Вспашешь ещё много — награда станет больше.	I'll send you another reward.
+LETTER_ID_SECRET_QUEST_HOE_00#428	Так что старайся и дальше.	As always, keep giving it your all.
+LETTER_ID_SECRET_QUEST_HOE_01#28	Обработка полей: за успехи	For a Tilling Job Very Well Done
+LETTER_ID_SECRET_QUEST_HOE_01#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_HOE_01#148	Привет, <player>!	Hello, <player>!
+LETTER_ID_SECRET_QUEST_HOE_01#204	Похоже, у тебя уже 50 клеток вспаханной земли.	It seems you've tilled fifty squares in your field.
+LETTER_ID_SECRET_QUEST_HOE_01#260	За твои старания отправляю обещанную награду.	For your efforts, I'll give you the reward I promised. Please continue
+LETTER_ID_SECRET_QUEST_HOE_01#316	Вспаши побольше земли.	tilling the soil. You can expect another reward for it, too.
+LETTER_ID_SECRET_QUEST_HOE_01#372	Можешь рассчитывать и на хорошую награду.	I'm looking forward to seeing what you can do.
+LETTER_ID_SECRET_QUEST_HOE_02#28	Обработка полей: за отличные успехи	For a Tilling Job Extremely Well Done
+LETTER_ID_SECRET_QUEST_HOE_02#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_HOE_02#148	Привет, <player>!	Hello, <player>!
+LETTER_ID_SECRET_QUEST_HOE_02#204	Похоже, у тебя уже 100 клеток вспаханной земли.	It seems you've tilled a hundred squares in your field.
+LETTER_ID_SECRET_QUEST_HOE_02#260	За твои старания отправляю обещанную награду.	For your efforts, I'll give you the reward I promised. Do continue your
+LETTER_ID_SECRET_QUEST_HOE_02#316	Вспаши побольше земли.	tilling. You can expect yet another reward for it, too.
+LETTER_ID_SECRET_QUEST_HOE_02#372	Можешь рассчитывать и на хорошую награду.	I'm looking forward to seeing how far you can go.
+LETTER_ID_SECRET_QUEST_HOE_03#28	Обработка полей: за выдающиеся успехи	For a Tilling Job Superbly Done
+LETTER_ID_SECRET_QUEST_HOE_03#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_HOE_03#148	Привет, <player>!	Hello, <player>!
+LETTER_ID_SECRET_QUEST_HOE_03#204	Похоже, у тебя уже 500 клеток вспаханной земли.	It seems you've tilled five hundred squares in your field.
+LETTER_ID_SECRET_QUEST_HOE_03#260	За твои старания отправляю обещанную награду.	For your efforts, I'll give you the reward I promised. Don't stop now.
+LETTER_ID_SECRET_QUEST_HOE_03#316	Вспаши побольше земли.	You can expect yet another reward in your future.
+LETTER_ID_SECRET_QUEST_HOE_03#372	Можешь рассчитывать и на хорошую награду.	I'm looking forward to seeing how far you can go.
+LETTER_ID_SECRET_QUEST_HOE_04#28	Обработка полей: высшая награда	Excellence in Tilling Award
+LETTER_ID_SECRET_QUEST_HOE_04#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_HOE_04#148	Доброго дня, <player>!	Good day, <player>!
+LETTER_ID_SECRET_QUEST_HOE_04#204	Похоже, у тебя уже 1000 клеток вспаханной земли.	It seems you've tilled a thousand squares in your field now.
+LETTER_ID_SECRET_QUEST_HOE_04#260	Я горжусь тем, что ты живёшь	I'm so proud to have you as part of the village. I hope your farm continues
+LETTER_ID_SECRET_QUEST_HOE_04#316	в нашей деревне, <player>.	to develop and grow more and more abundant.
+LETTER_ID_SECRET_QUEST_HOE_04#372	Надеюсь, твой сад и дальше будет цвести. До встречи!	Well then, I'll see you around.
+LETTER_ID_SECRET_QUEST_PLOW_00#28	Заливные поля: за усердие	For a Paddy-Digging Job Well Done
+LETTER_ID_SECRET_QUEST_PLOW_00#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_PLOW_00#148	Привет, <player>.	Hello, <player>.
+LETTER_ID_SECRET_QUEST_PLOW_00#204	Похоже, у тебя уже 10 клеток заливного поля.	I see you've dug ten paddy squares.
+LETTER_ID_SECRET_QUEST_PLOW_00#260	Вижу, ты стараешься. Вот твоя награда.	Since you seem to be working hard, I'll give you a reward. Please continue
+LETTER_ID_SECRET_QUEST_PLOW_00#316	Продолжай в том же духе и расширяй заливные поля.	expanding your paddies just like you have been. When you've dug even more,
+LETTER_ID_SECRET_QUEST_PLOW_00#372	Вспашешь ещё много — награда станет больше.	I'll send you another reward.
+LETTER_ID_SECRET_QUEST_PLOW_00#428	Так что старайся и дальше.	As always, keep giving it your all.
+LETTER_ID_SECRET_QUEST_PLOW_01#28	Заливные поля: за успехи	For a Paddy-Digging Job Very Well Done
+LETTER_ID_SECRET_QUEST_PLOW_01#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_PLOW_01#148	Привет, <player>!	Hello, <player>!
+LETTER_ID_SECRET_QUEST_PLOW_01#204	Похоже, у тебя уже 50 клеток заливного поля.	It seems you've dug fifty paddy squares.
+LETTER_ID_SECRET_QUEST_PLOW_01#260	За твои старания отправляю обещанную награду.	For your efforts, I'll give you the reward I promised. Please keep expanding
+LETTER_ID_SECRET_QUEST_PLOW_01#316	Устрой побольше заливных полей.	your paddies. You can expect another reward for it, too.
+LETTER_ID_SECRET_QUEST_PLOW_01#372	Можешь рассчитывать и на хорошую награду.	I'm looking forward to seeing what you can do.
+LETTER_ID_SECRET_QUEST_PLOW_02#28	Заливные поля: за отличные успехи	For a Paddy-Digging Job Extremely Well Done
+LETTER_ID_SECRET_QUEST_PLOW_02#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_PLOW_02#148	Привет, <player>!	Hello, <player>!
+LETTER_ID_SECRET_QUEST_PLOW_02#204	Похоже, у тебя уже 100 клеток заливного поля.	It seems you've dug a hundred paddy squares.
+LETTER_ID_SECRET_QUEST_PLOW_02#260	За твои старания отправляю обещанную награду.	For your efforts, I'll give you the reward I promised. Please keep expanding
+LETTER_ID_SECRET_QUEST_PLOW_02#316	Устрой побольше заливных полей.	your paddies. Like before, you can expect another reward for it.
+LETTER_ID_SECRET_QUEST_PLOW_02#372	Можешь рассчитывать и на хорошую награду.	I'm looking forward to seeing what you can do.
+LETTER_ID_SECRET_QUEST_PLOW_03#28	Заливные поля: за выдающиеся успехи	For a Paddy-Digging Job Superbly Done
+LETTER_ID_SECRET_QUEST_PLOW_03#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_PLOW_03#148	Привет, <player>!	Hello, <player>!
+LETTER_ID_SECRET_QUEST_PLOW_03#204	Похоже, у тебя уже 500 клеток заливного поля.	It seems you've dug five hundred paddy squares.
+LETTER_ID_SECRET_QUEST_PLOW_03#260	За твои старания отправляю обещанную награду.	For your efforts, I'll give you the reward I promised. Please don't stop
+LETTER_ID_SECRET_QUEST_PLOW_03#316	Устрой побольше заливных полей.	expanding your paddies. Once again, you can expect another reward for it.
+LETTER_ID_SECRET_QUEST_PLOW_03#372	Можешь рассчитывать и на хорошую награду.	I'm looking forward to seeing what you can do.
+LETTER_ID_SECRET_QUEST_PLOW_04#28	Заливные поля: высшая награда	Excellence in Paddy Digging Award
+LETTER_ID_SECRET_QUEST_PLOW_04#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_PLOW_04#148	Доброго дня, <player>!	Good day, <player>!
+LETTER_ID_SECRET_QUEST_PLOW_04#204	Похоже, у тебя уже 1000 клеток заливного поля.	It seems you've dug a thousand paddy squares.
+LETTER_ID_SECRET_QUEST_PLOW_04#260	Я горжусь тем, что ты живёшь	I'm so proud that you came to this village. I hope your farm continues to
+LETTER_ID_SECRET_QUEST_PLOW_04#316	в нашей деревне, <player>.	develop and grow more and more abundant.
+LETTER_ID_SECRET_QUEST_PLOW_04#372	Надеюсь, твой сад и дальше будет цвести. До встречи!	Well then, I'll see you around.
+LETTER_ID_SECRET_QUEST_FISHING_00#28	Рыбалка: за усердие	For a Fishing Job Well Done
+LETTER_ID_SECRET_QUEST_FISHING_00#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_FISHING_00#148	Привет, <player>.	Hello, <player>.
+LETTER_ID_SECRET_QUEST_FISHING_00#204	Слышала, тебе удалось поймать уже 10 рыб. Плачу	I see you've caught ten fish.
+LETTER_ID_SECRET_QUEST_FISHING_00#260	за пойманную рыбу и рассчитываю на новые успехи.	For your efforts, I'll give you a reward. I hope that you'll continue
+LETTER_ID_SECRET_QUEST_FISHING_00#316	Поймаешь ещё много — награда станет больше.	fishing going forward. The more people that are securing food, the better.
+LETTER_ID_SECRET_QUEST_FISHING_00#372	Чем больше людей умеет добывать еду, тем лучше.	When you've caught even more, I'll send you another reward.
+LETTER_ID_SECRET_QUEST_FISHING_00#428	Так что старайся и дальше.	As always, keep giving it your all.
+LETTER_ID_SECRET_QUEST_FISHING_01#28	Рыбалка: за успехи	For a Fishing Job Very Well Done
+LETTER_ID_SECRET_QUEST_FISHING_01#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_FISHING_01#148	Привет, <player>!	Hello, <player>!
+LETTER_ID_SECRET_QUEST_FISHING_01#204	Слышала, тебе удалось поймать уже 25 рыб.	It seems you've caught twenty-five fish.
+LETTER_ID_SECRET_QUEST_FISHING_01#260	За твои старания отправляю обещанную награду.	For your efforts, I'll give you the reward I promised. Please catch
+LETTER_ID_SECRET_QUEST_FISHING_01#316	Поймай ещё побольше рыбы.	even more fish. There might be some lurking in the water that you
+LETTER_ID_SECRET_QUEST_FISHING_01#372	Вдруг там водится рыба, которую можно дорого продать?	can sell at a high price.
+LETTER_ID_SECRET_QUEST_FISHING_01#428	Жду новых успехов!	I'm looking forward to seeing what you can do.
+LETTER_ID_SECRET_QUEST_FISHING_02#28	Рыбалка: за отличные успехи	For a Fishing Job Extremely Well Done
+LETTER_ID_SECRET_QUEST_FISHING_02#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_FISHING_02#148	Привет, <player>!	Hello, <player>!
+LETTER_ID_SECRET_QUEST_FISHING_02#204	Слышала, тебе удалось поймать уже 50 рыб.	It seems you've caught fifty fish.
+LETTER_ID_SECRET_QUEST_FISHING_02#260	За твои старания отправляю обещанную награду.	For your efforts, I'll give you the reward I promised. Please continue
+LETTER_ID_SECRET_QUEST_FISHING_02#316	Поймай ещё побольше рыбы.	catching even more fish, especially the ones that you can sell for
+LETTER_ID_SECRET_QUEST_FISHING_02#372	Вдруг там водится рыба, которую можно дорого продать?	a high price.
+LETTER_ID_SECRET_QUEST_FISHING_02#428	Жду новых успехов!	I'm looking forward to seeing what you can do.
+LETTER_ID_SECRET_QUEST_FISHING_03#28	Рыбалка: за выдающиеся успехи	For a Fishing Job Superbly Done
+LETTER_ID_SECRET_QUEST_FISHING_03#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_FISHING_03#148	Привет, <player>!	Hello, <player>!
+LETTER_ID_SECRET_QUEST_FISHING_03#204	Слышала, тебе удалось поймать уже 100 рыб.	It seems you've caught a hundred fish.
+LETTER_ID_SECRET_QUEST_FISHING_03#260	За твои старания отправляю обещанную награду.	For your efforts, I'll give you the reward I promised. Please don't stop
+LETTER_ID_SECRET_QUEST_FISHING_03#316	Поймай ещё побольше рыбы.	catching fish. With your skill, I'm sure you can easily catch plenty
+LETTER_ID_SECRET_QUEST_FISHING_03#372	Вдруг там водится рыба, которую можно дорого продать?	of valuable ones.
+LETTER_ID_SECRET_QUEST_FISHING_03#428	Жду новых успехов!	I'm looking forward to seeing what you can do.
+LETTER_ID_SECRET_QUEST_FISHING_04#28	Рыбалка: высшая награда	Excellence in Fishing Award
+LETTER_ID_SECRET_QUEST_FISHING_04#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_FISHING_04#148	Доброго дня, <player>! Слышала, тебе удалось	Good day, <player>!
+LETTER_ID_SECRET_QUEST_FISHING_04#204	поймать уже 300 рыб. Я горжусь тем, что ты живёшь	It seems you've caught three hundred fish now.
+LETTER_ID_SECRET_QUEST_FISHING_04#260	в нашей деревне, <player>. Ты и правда очень	I'm so proud that you came to this village. You really do like fishing,
+LETTER_ID_SECRET_QUEST_FISHING_04#316	любишь рыбалку. Благодаря тебе, <player>, я	don't you? Thanks to you, I've made a killing! I have great expectations
+LETTER_ID_SECRET_QUEST_FISHING_04#372	тоже в плюсе! Рассчитываю на тебя, мастер рыбалки!	of you going forward as well, Fishing Master of Kagatsu.
+LETTER_ID_SECRET_QUEST_HUNTING_00#28	Охота с луком: за усердие	For a Bow-Hunting Job Well Done
+LETTER_ID_SECRET_QUEST_HUNTING_00#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_HUNTING_00#148	Привет, <player>.	Hello, <player>.
+LETTER_ID_SECRET_QUEST_HUNTING_00#204	Слышала, с луком тебе удалось добыть уже 3 зверей.	I see you've hunted three animals with a bow.
+LETTER_ID_SECRET_QUEST_HUNTING_00#260	Вижу, ты стараешься. Вот твоя награда.	Since you seem to be working hard, I'll give you a reward. When you've
+LETTER_ID_SECRET_QUEST_HUNTING_00#316	Будет больше добычи — награда станет больше.	hunted even more, I'll send you another reward. I'm relieved that Komako
+LETTER_ID_SECRET_QUEST_HUNTING_00#372	Одна охотница на всю деревню — Комако —	is no longer our only hunter.
+LETTER_ID_SECRET_QUEST_HUNTING_00#428	это слишком мало. Так что старайся и дальше.	As always, keep giving it your all.
+LETTER_ID_SECRET_QUEST_HUNTING_01#28	Охота с луком: за успехи	For a Bow-Hunting Job Very Well Done
+LETTER_ID_SECRET_QUEST_HUNTING_01#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_HUNTING_01#148	Привет, <player>!	Hello, <player>!
+LETTER_ID_SECRET_QUEST_HUNTING_01#204	Слышала, с луком тебе удалось добыть уже 10 зверей.	It seems you've hunted ten animals with a bow.
+LETTER_ID_SECRET_QUEST_HUNTING_01#260	За твои старания отправляю обещанную награду.	For your efforts, I'll give you the reward I promised. If you hunt even
+LETTER_ID_SECRET_QUEST_HUNTING_01#316	Принеси с охоты ещё побольше добычи.	more game, I'll give you another one. Pelts and bones certainly have
+LETTER_ID_SECRET_QUEST_HUNTING_01#372	У шкур и костей на удивление много применений.	their uses, don't they?
+LETTER_ID_SECRET_QUEST_HUNTING_01#428	Жду новых успехов!	I'm looking forward to seeing what you can do.
+LETTER_ID_SECRET_QUEST_HUNTING_02#28	Охота с луком: за отличные успехи	For a Bow-Hunting Job Extremely Well Done
+LETTER_ID_SECRET_QUEST_HUNTING_02#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_HUNTING_02#148	Привет, <player>!	Hello, <player>!
+LETTER_ID_SECRET_QUEST_HUNTING_02#204	Слышала, с луком тебе удалось добыть уже 25 зверей.	It seems you've hunted twenty-five animals with a bow.
+LETTER_ID_SECRET_QUEST_HUNTING_02#260	За твои старания отправляю обещанную награду.	For your efforts, I'll give you the reward I promised. I'll reward you again
+LETTER_ID_SECRET_QUEST_HUNTING_02#316	Принеси с охоты ещё побольше добычи.	if you keep hunting even more game. We could always use more pelts and bones.
+LETTER_ID_SECRET_QUEST_HUNTING_02#372	У шкур и костей на удивление много применений.	I'm looking forward to seeing what you can do.
+LETTER_ID_SECRET_QUEST_HUNTING_03#28	Охота с луком: за выдающиеся успехи	For a Bow-Hunting Job Superbly Done
+LETTER_ID_SECRET_QUEST_HUNTING_03#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_HUNTING_03#148	Привет, <player>!	Hello, <player>!
+LETTER_ID_SECRET_QUEST_HUNTING_03#204	Слышала, с луком тебе удалось добыть уже 50 зверей.	It seems you've hunted fifty animals with a bow.
+LETTER_ID_SECRET_QUEST_HUNTING_03#260	За твои старания отправляю обещанную награду.	For your efforts, I'll give you the reward I promised. Please continue your
+LETTER_ID_SECRET_QUEST_HUNTING_03#316	Принеси с охоты ещё побольше добычи.	game hunting efforts. The pelts and bones obtained from your hard work have
+LETTER_ID_SECRET_QUEST_HUNTING_03#372	У шкур и костей на удивление много применений.	been very useful.
+LETTER_ID_SECRET_QUEST_HUNTING_03#428	Жду новых успехов!	I'm looking forward to seeing what you can do.
+LETTER_ID_SECRET_QUEST_HUNTING_04#28	Охота с луком: высшая награда	Excellence in Bow Hunting Award
+LETTER_ID_SECRET_QUEST_HUNTING_04#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_HUNTING_04#148	Доброго дня, <player>!	Good day, <player>!
+LETTER_ID_SECRET_QUEST_HUNTING_04#204	Слышала, с луком тебе удалось добыть уже 100 зверей.	It seems you've hunted a hundred animals with a bow now.
+LETTER_ID_SECRET_QUEST_HUNTING_04#260	Комако тоже рада: теперь ей легче следить за лесом.	Komako is delighted by how much easier it's become to manage the forest.
+LETTER_ID_SECRET_QUEST_HUNTING_04#316	Вокруг деревни водятся и опасные животные,	There are many kinds of dangerous animals out there, but with your skill,
+LETTER_ID_SECRET_QUEST_HUNTING_04#372	но сейчас ты, <player>, наверняка с ними справишься.	it seems like they won't be a concern anymore.
+LETTER_ID_SECRET_QUEST_HUNTING_04#428	И дальше рассчитываю на тебя.	Please keep up the good work.
+LETTER_ID_SECRET_QUEST_TRAP_00#28	Охота с ловушками: за усердие	For a Trapping Job Well Done
+LETTER_ID_SECRET_QUEST_TRAP_00#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_TRAP_00#148	Привет, <player>.	Hello, <player>.
+LETTER_ID_SECRET_QUEST_TRAP_00#204	Слышала, твои ловушки принесли уже 3 животных.	I see you've trapped three animals.
+LETTER_ID_SECRET_QUEST_TRAP_00#260	Вижу, ты стараешься. Вот твоя награда.	Although they may only be traps, few people have the heart to be a hunter.
+LETTER_ID_SECRET_QUEST_TRAP_00#316	Будет больше добычи — награда станет больше.	For your efforts, I'll give you a reward. When you've trapped even more
+LETTER_ID_SECRET_QUEST_TRAP_00#372	Мало кто хочет охотиться, даже с ловушками.	animals, I'll send you another one.
+LETTER_ID_SECRET_QUEST_TRAP_00#428	Так что старайся и дальше.	As always, keep giving it your all.
+LETTER_ID_SECRET_QUEST_TRAP_01#28	Охота с ловушками: за успехи	For a Trapping Job Very Well Done
+LETTER_ID_SECRET_QUEST_TRAP_01#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_TRAP_01#148	Привет, <player>!	Hello, <player>!
+LETTER_ID_SECRET_QUEST_TRAP_01#204	Слышала, твои ловушки принесли уже 10 животных.	It seems you've trapped ten animals.
+LETTER_ID_SECRET_QUEST_TRAP_01#260	За твои старания отправляю обещанную награду.	For your efforts, I'll give you the reward I promised. Please continue
+LETTER_ID_SECRET_QUEST_TRAP_01#316	Продолжай охотиться и дальше.	trapping animals. Even the small ones can devastate the village
+LETTER_ID_SECRET_QUEST_TRAP_01#372	Даже мелкие звери разоряют деревню, если	if their numbers increase too much...
+LETTER_ID_SECRET_QUEST_TRAP_01#428	их слишком много... Жду новых успехов!	I'm looking forward to seeing what you can do.
+LETTER_ID_SECRET_QUEST_TRAP_02#28	Охота с ловушками: за отличные успехи	For a Trapping Job Extremely Well Done
+LETTER_ID_SECRET_QUEST_TRAP_02#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_TRAP_02#148	Привет, <player>!	Hello, <player>!
+LETTER_ID_SECRET_QUEST_TRAP_02#204	Слышала, твои ловушки принесли уже 25 животных.	It seems you've trapped twenty-five animals.
+LETTER_ID_SECRET_QUEST_TRAP_02#260	За твои старания отправляю обещанную награду.	For your efforts, I'll give you another reward. Please keep up the good work
+LETTER_ID_SECRET_QUEST_TRAP_02#316	Продолжай охотиться и дальше.	trapping animals. It is very important for the well-being of the village that
+LETTER_ID_SECRET_QUEST_TRAP_02#372	Даже мелкие звери разоряют деревню, если	we manage the population of the local wildlife...
+LETTER_ID_SECRET_QUEST_TRAP_02#428	их слишком много... Жду новых успехов!	I'm looking forward to seeing what you can do.
+LETTER_ID_SECRET_QUEST_TRAP_03#28	Охота с ловушками: за выдающиеся успехи	For a Trapping Job Superbly Done
+LETTER_ID_SECRET_QUEST_TRAP_03#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_TRAP_03#148	Привет, <player>!	Hello, <player>!
+LETTER_ID_SECRET_QUEST_TRAP_03#204	Слышала, твои ловушки принесли уже 50 животных.	It seems you've trapped fifty animals.
+LETTER_ID_SECRET_QUEST_TRAP_03#260	За твои старания отправляю обещанную награду.	For your efforts, I'll give you another reward. Please keep up the
+LETTER_ID_SECRET_QUEST_TRAP_03#316	Продолжай охотиться и дальше.	good work trapping animals. Your help with managing the wildlife
+LETTER_ID_SECRET_QUEST_TRAP_03#372	Даже мелкие звери разоряют деревню, если	population is invaluable to the village...
+LETTER_ID_SECRET_QUEST_TRAP_03#428	их слишком много... Жду новых успехов!	I'm looking forward to seeing what you can do.
+LETTER_ID_SECRET_QUEST_TRAP_04#28	Охота с ловушками: высшая награда	Excellence in Trapping Award
+LETTER_ID_SECRET_QUEST_TRAP_04#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_TRAP_04#148	Доброго дня, <player>!	Good day, <player>!
+LETTER_ID_SECRET_QUEST_TRAP_04#204	Слышала, твои ловушки принесли уже 100 животных.	It seems you've trapped a hundred animals now.
+LETTER_ID_SECRET_QUEST_TRAP_04#260	Комако тоже рада: теперь ей легче следить за лесом.	Komako is delighted by how much easier it's become to manage the forest.
+LETTER_ID_SECRET_QUEST_TRAP_04#316	Вокруг деревни водятся и опасные животные,	There are many kinds of dangerous animals out there, but with your skill,
+LETTER_ID_SECRET_QUEST_TRAP_04#372	но сейчас ты, <player>, наверняка с ними справишься.	it seems like they won't be a concern anymore.
+LETTER_ID_SECRET_QUEST_TRAP_04#428	И дальше рассчитываю на тебя.	Please keep up the good work.
+LETTER_ID_SECRET_QUEST_COLLECTION_00#28	Сбор дикоросов: за усердие	For a Foraging Job Well Done
+LETTER_ID_SECRET_QUEST_COLLECTION_00#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_COLLECTION_00#148	Привет, <player>.	Hello, <player>.
+LETTER_ID_SECRET_QUEST_COLLECTION_00#204	Слышала, на твоём счету уже 10 собранных дикоросов.	I see you've foraged ten wild plants.
+LETTER_ID_SECRET_QUEST_COLLECTION_00#260	Вижу, ты стараешься. Вот твоя награда.	For your hard work, I'll give you a reward. The types of plants you can
+LETTER_ID_SECRET_QUEST_COLLECTION_00#316	В разные сезоны можно собирать разные растения.	gather differ depending on the season. You can find them in both the village
+LETTER_ID_SECRET_QUEST_COLLECTION_00#372	Они есть и в деревне, и в горах. Поищи.	and in the mountains, so keep an eye out.
+LETTER_ID_SECRET_QUEST_COLLECTION_00#428	Так что старайся и дальше.	As always, keep giving it your all.
+LETTER_ID_SECRET_QUEST_COLLECTION_01#28	Сбор дикоросов: за успехи	For a Foraging Job Very Well Done
+LETTER_ID_SECRET_QUEST_COLLECTION_01#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_COLLECTION_01#148	Привет, <player>!	Hello, <player>!
+LETTER_ID_SECRET_QUEST_COLLECTION_01#204	Слышала, на твоём счету уже 30 собранных дикоросов.	It seems you've foraged thirty wild plants.
+LETTER_ID_SECRET_QUEST_COLLECTION_01#260	За твои старания отправляю обещанную награду.	For your efforts, I'll give you another reward. Wild plants grow everywhere
+LETTER_ID_SECRET_QUEST_COLLECTION_01#316	Съедобные дикоросы здесь растут повсюду.	in this village. You can pick as many as you'd like.
+LETTER_ID_SECRET_QUEST_COLLECTION_01#372	Можешь собирать сколько найдёшь.	I'm looking forward to seeing what you can do.
+LETTER_ID_SECRET_QUEST_COLLECTION_02#28	Сбор дикоросов: за отличные успехи	For a Foraging Job Extremely Well Done
+LETTER_ID_SECRET_QUEST_COLLECTION_02#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_COLLECTION_02#148	Привет, <player>!	Hello, <player>!
+LETTER_ID_SECRET_QUEST_COLLECTION_02#204	Слышала, на твоём счету уже 100 собранных дикоросов.	It seems you've foraged a hundred wild plants.
+LETTER_ID_SECRET_QUEST_COLLECTION_02#260	За твои старания отправляю обещанную награду.	For your efforts, I'll give you another reward. As a friendly reminder,
+LETTER_ID_SECRET_QUEST_COLLECTION_02#316	Съедобные дикоросы здесь растут повсюду.	you are more than welcome to pick as many wild plants in the village
+LETTER_ID_SECRET_QUEST_COLLECTION_02#372	Можешь собирать сколько найдёшь.	as you'd like.
+LETTER_ID_SECRET_QUEST_COLLECTION_02#428	Жду новых успехов!	I'm looking forward to seeing what you can do.
+LETTER_ID_SECRET_QUEST_COLLECTION_03#28	Сбор дикоросов: за выдающиеся успехи	Award for a Foraging Job Superbly Done
+LETTER_ID_SECRET_QUEST_COLLECTION_03#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_COLLECTION_03#148	Привет, <player>!	Hello, <player>!
+LETTER_ID_SECRET_QUEST_COLLECTION_03#204	Слышала, на твоём счету уже 250 собранных дикоросов.	It seems you've foraged two hundred fifty wild plants.
+LETTER_ID_SECRET_QUEST_COLLECTION_03#260	За твои старания отправляю обещанную награду.	For your efforts, I'll give you another reward. Many wild plants grow all
+LETTER_ID_SECRET_QUEST_COLLECTION_03#316	Съедобные дикоросы здесь растут повсюду.	around the village. You have my thanks for clearing them out so thoroughly.
+LETTER_ID_SECRET_QUEST_COLLECTION_03#372	Можешь собирать сколько найдёшь.	I'm looking forward to seeing what you can do.
+LETTER_ID_SECRET_QUEST_COLLECTION_04#28	Сбор дикоросов: высшая награда	Excellence in Foraging Award
+LETTER_ID_SECRET_QUEST_COLLECTION_04#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_COLLECTION_04#148	Доброго дня, <player>!	Good day, <player>!
+LETTER_ID_SECRET_QUEST_COLLECTION_04#204	Слышала, на твоём счету уже 500 собранных дикоросов.	It seems you've foraged five hundred wild plants.
+LETTER_ID_SECRET_QUEST_COLLECTION_04#260	Благодаря тебе, <player>, я тоже отлично зарабатываю!	Thanks to you, I've made a killing! Wild plants aren't worth anything here,
+LETTER_ID_SECRET_QUEST_COLLECTION_04#316	Здесь дикоросы ничего не стоят, а за пределами	but they sell for a surprisingly high price outside the village.
+LETTER_ID_SECRET_QUEST_COLLECTION_04#372	деревни их можно на удивление дорого продать.	I have great expectations of you going forward as well.
+LETTER_ID_SECRET_QUEST_HARVEST_00#28	Сбор урожая: за усердие	For a Harvesting Job Well Done
+LETTER_ID_SECRET_QUEST_HARVEST_00#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_HARVEST_00#148	Привет, <player>.	Hello, <player>.
+LETTER_ID_SECRET_QUEST_HARVEST_00#204	Слышала, у тебя уже 5 единиц собранного урожая.	I see you've harvested five crops.
+LETTER_ID_SECRET_QUEST_HARVEST_00#260	Вижу, ты стараешься. Вот твоя награда.	Since you seem to be working hard, I'll give you a reward. You've got plenty
+LETTER_ID_SECRET_QUEST_HARVEST_00#316	Земли ведь сколько угодно, правда?	of land to grow things on, right? When you've harvested even more crops,
+LETTER_ID_SECRET_QUEST_HARVEST_00#372	Будет больше урожая — награда станет больше.	I'll send you another reward.
+LETTER_ID_SECRET_QUEST_HARVEST_00#428	Так что старайся и дальше.	As always, keep giving it your all.
+LETTER_ID_SECRET_QUEST_HARVEST_01#28	Сбор урожая: за успехи	For a Harvesting Job Very Well Done
+LETTER_ID_SECRET_QUEST_HARVEST_01#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_HARVEST_01#148	Привет, <player>!	Hello, <player>!
+LETTER_ID_SECRET_QUEST_HARVEST_01#204	Слышала, у тебя уже 20 единиц собранного урожая.	It seems you've harvested twenty crops.
+LETTER_ID_SECRET_QUEST_HARVEST_01#260	За твои старания отправляю обещанную награду.	For your efforts, I'll give you the reward I promised. Please keep growing
+LETTER_ID_SECRET_QUEST_HARVEST_01#316	Выращивай и собирай побольше разных культур.	and harvesting all sorts of crops. You can expect another reward for it, too.
+LETTER_ID_SECRET_QUEST_HARVEST_01#372	Можешь рассчитывать и на хорошую награду.	I'm looking forward to seeing what you can do.
+LETTER_ID_SECRET_QUEST_HARVEST_02#28	Сбор урожая: за отличные успехи	For a Harvesting Job Extremely Well Done
+LETTER_ID_SECRET_QUEST_HARVEST_02#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_HARVEST_02#148	Привет, <player>!	Hello, <player>!
+LETTER_ID_SECRET_QUEST_HARVEST_02#204	Слышала, у тебя уже 100 единиц собранного урожая.	It seems you've harvested a hundred crops.
+LETTER_ID_SECRET_QUEST_HARVEST_02#260	За твои старания отправляю обещанную награду.	For your efforts, I'll give you the reward I promised. Please keep growing
+LETTER_ID_SECRET_QUEST_HARVEST_02#316	Выращивай и собирай побольше разных культур.	and harvesting all sorts of crops. Like before, you can expect another
+LETTER_ID_SECRET_QUEST_HARVEST_02#372	Можешь рассчитывать и на хорошую награду.	reward for it.
+LETTER_ID_SECRET_QUEST_HARVEST_02#428	Жду новых успехов!	I'm looking forward to seeing what you can do.
+LETTER_ID_SECRET_QUEST_HARVEST_03#28	Сбор урожая: за выдающиеся успехи	For a Harvesting Job Superbly Done
+LETTER_ID_SECRET_QUEST_HARVEST_03#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_HARVEST_03#148	Привет, <player>!	Hello, <player>!
+LETTER_ID_SECRET_QUEST_HARVEST_03#204	Слышала, у тебя уже 500 единиц собранного урожая.	It seems you've harvested five hundred crops.
+LETTER_ID_SECRET_QUEST_HARVEST_03#260	За твои старания отправляю обещанную награду.	For your efforts, I'll give you the reward I promised. Please keep growing
+LETTER_ID_SECRET_QUEST_HARVEST_03#316	Выращивай и собирай побольше разных культур.	and harvesting all sorts of crops. Once again, you can expect another
+LETTER_ID_SECRET_QUEST_HARVEST_03#372	Можешь рассчитывать и на хорошую награду.	reward for it.
+LETTER_ID_SECRET_QUEST_HARVEST_03#428	Жду новых успехов!	I'm looking forward to seeing what you can do.
+LETTER_ID_SECRET_QUEST_HARVEST_04#28	Сбор урожая: за огромные успехи	For a Harvesting Job Enormously Well Done
+LETTER_ID_SECRET_QUEST_HARVEST_04#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_HARVEST_04#148	Привет, <player>!	Hello, <player>!
+LETTER_ID_SECRET_QUEST_HARVEST_04#204	Слышала, у тебя уже 1000 единиц собранного урожая.	It seems you've harvested a thousand crops.
+LETTER_ID_SECRET_QUEST_HARVEST_04#260	За твои старания отправляю обещанную награду.	For your efforts, I'll give you the reward I promised. Please don't stop
+LETTER_ID_SECRET_QUEST_HARVEST_04#316	Выращивай и собирай побольше разных культур.	growing and harvesting all sorts of crops. As I'm sure you know, you can
+LETTER_ID_SECRET_QUEST_HARVEST_04#372	Можешь рассчитывать и на хорошую награду.	expect another reward for it.
+LETTER_ID_SECRET_QUEST_HARVEST_04#428	Жду новых успехов!	I'm looking forward to seeing what you can do.
+LETTER_ID_SECRET_QUEST_HARVEST_05#28	Сбор урожая: высшая награда	Excellence in Harvesting Award
+LETTER_ID_SECRET_QUEST_HARVEST_05#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_HARVEST_05#148	Доброго дня, <player>!	Good day, <player>!
+LETTER_ID_SECRET_QUEST_HARVEST_05#204	Слышала, у тебя уже 10000 единиц собранного урожая.	It seems you've harvested ten thousand crops now.
+LETTER_ID_SECRET_QUEST_HARVEST_05#260	Твои овощи, <player>, дорого продаются.	The crops you grow sell at a high price, which has helped the village
+LETTER_ID_SECRET_QUEST_HARVEST_05#316	Надеюсь, и дальше твой сад, <player>,	tremendously. I hope your farm continues to develop and grow more and
+LETTER_ID_SECRET_QUEST_HARVEST_05#372	будет развиваться и становиться всё богаче.	more abundant.
+LETTER_ID_SECRET_QUEST_HARVEST_05#428	И дальше жду твоих успехов.	I have great expectations of you going forward as well.
+LETTER_ID_SECRET_QUEST_LIVESTOCK_00#28	Животноводство: за усердие	For an Animal-Raising Job Well Done
+LETTER_ID_SECRET_QUEST_LIVESTOCK_00#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_LIVESTOCK_00#148	Привет, <player>.	Hello, <player>.
+LETTER_ID_SECRET_QUEST_LIVESTOCK_00#204	Слышала, от животных у тебя собрано уже 5 единиц	I see you've collected five animal products.
+LETTER_ID_SECRET_QUEST_LIVESTOCK_00#260	продукции. Вижу, ты стараешься. Вот твоя награда.	For your efforts, I'll give you a reward. When you've collected even more,
+LETTER_ID_SECRET_QUEST_LIVESTOCK_00#316	Земли хватает. Можно и несколько хлевов построить.	I'll send you another one. You have plenty of land—have you considered
+LETTER_ID_SECRET_QUEST_LIVESTOCK_00#372	Соберёшь больше продукции животных — награда	building more coops or stables?
+LETTER_ID_SECRET_QUEST_LIVESTOCK_00#428	станет больше. Так что старайся и дальше.	As always, keep giving it your all.
+LETTER_ID_SECRET_QUEST_LIVESTOCK_01#28	Животноводство: за успехи	For an Animal-Raising Job Very Well Done
+LETTER_ID_SECRET_QUEST_LIVESTOCK_01#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_LIVESTOCK_01#148	Привет, <player>!	Hello, <player>!
+LETTER_ID_SECRET_QUEST_LIVESTOCK_01#204	Слышала, от животных у тебя собрано уже 20	It seems you've collected twenty animal products.
+LETTER_ID_SECRET_QUEST_LIVESTOCK_01#260	единиц продукции. За твои старания отправляю	For your efforts, I'll give you the reward I promised. You should keep
+LETTER_ID_SECRET_QUEST_LIVESTOCK_01#316	обещанную награду. Хорошо бы тебе завести	raising all sorts of animals. You can expect another reward for it, too.
+LETTER_ID_SECRET_QUEST_LIVESTOCK_01#372	побольше животных: будет и награда. Жду успехов!	I'm looking forward to seeing what you can do.
+LETTER_ID_SECRET_QUEST_LIVESTOCK_02#28	Животноводство: за отличные успехи	For an Animal-Raising Job Extremely Well Done
+LETTER_ID_SECRET_QUEST_LIVESTOCK_02#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_LIVESTOCK_02#148	Привет, <player>!	Hello, <player>!
+LETTER_ID_SECRET_QUEST_LIVESTOCK_02#204	Слышала, от животных у тебя собрано уже 100	It seems you've collected a hundred animal products.
+LETTER_ID_SECRET_QUEST_LIVESTOCK_02#260	единиц продукции. За твои старания отправляю	For your efforts, I'll give you the reward I promised. You should
+LETTER_ID_SECRET_QUEST_LIVESTOCK_02#316	обещанную награду. Хорошо бы тебе завести	keep raising all sorts of animals. Like before, you can expect another
+LETTER_ID_SECRET_QUEST_LIVESTOCK_02#372	побольше разных животных. Можешь рассчитывать	reward for it.
+LETTER_ID_SECRET_QUEST_LIVESTOCK_02#428	и на хорошую награду. Жду новых успехов!	I'm looking forward to seeing what you can do.
+LETTER_ID_SECRET_QUEST_LIVESTOCK_03#28	Животноводство: за выдающиеся успехи	For an Animal-Raising Job Superbly Done
+LETTER_ID_SECRET_QUEST_LIVESTOCK_03#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_LIVESTOCK_03#148	Привет, <player>!	Hello, <player>!
+LETTER_ID_SECRET_QUEST_LIVESTOCK_03#204	Слышала, от животных у тебя собрано уже 500	It seems you've collected five hundred animal products.
+LETTER_ID_SECRET_QUEST_LIVESTOCK_03#260	единиц продукции. За твои старания отправляю	For your efforts, I'll give you the reward I promised. Don't stop raising
+LETTER_ID_SECRET_QUEST_LIVESTOCK_03#316	обещанную награду. Хорошо бы тебе завести	all sorts of animals. Once again, you can expect another reward for it.
+LETTER_ID_SECRET_QUEST_LIVESTOCK_03#372	побольше животных: будет и награда. Жду успехов!	I'm looking forward to seeing what you can do.
+LETTER_ID_SECRET_QUEST_LIVESTOCK_04#28	Животноводство: высшая награда	Excellence in Animal Raising Award
+LETTER_ID_SECRET_QUEST_LIVESTOCK_04#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_LIVESTOCK_04#148	Доброго дня, <player>!	Good day, <player>!
+LETTER_ID_SECRET_QUEST_LIVESTOCK_04#204	Слышала, от животных у тебя собрано уже 1000	It seems you've collected a thousand animal products now.
+LETTER_ID_SECRET_QUEST_LIVESTOCK_04#260	единиц продукции. Продукты от твоих животных,	The products harvested from animals you raise have been very profitable.
+LETTER_ID_SECRET_QUEST_LIVESTOCK_04#316	<player>, дорого продаются. Надеюсь,	I hope your farm continues to develop and grow more and more abundant.
+LETTER_ID_SECRET_QUEST_LIVESTOCK_04#372	твой сад и дальше будет расти. Рассчитываю на тебя!	I have great expectations of you going forward as well.
+LETTER_ID_SECRET_QUEST_ANIMAL_00#28	Уход за животными: за усердие	For an Animal-Petting Job Well Done
+LETTER_ID_SECRET_QUEST_ANIMAL_00#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_ANIMAL_00#148	Привет, <player>.	Hello, <player>.
+LETTER_ID_SECRET_QUEST_ANIMAL_00#204	Слышала, ты уделяешь время животным. Уже 20 раз!	I see you've pet various animals twenty times.
+LETTER_ID_SECRET_QUEST_ANIMAL_00#260	Вижу, ты стараешься. Вот твоя награда. Подружишься	For your efforts, I'll give you a reward. If you bond with your livestock,
+LETTER_ID_SECRET_QUEST_ANIMAL_00#316	с животными — качество их продукции станет выше.	the quality of their products will increase as well. Perhaps you could even
+LETTER_ID_SECRET_QUEST_ANIMAL_00#372	Может, и деревенских кошек сможешь приручить?	win over the cats in the village, too.
+LETTER_ID_SECRET_QUEST_ANIMAL_00#428	Продолжай стараться в том же духе.	As always, keep giving it your all.
+LETTER_ID_SECRET_QUEST_ANIMAL_01#28	Уход за животными: за успехи	For an Animal-Petting Job Very Well Done
+LETTER_ID_SECRET_QUEST_ANIMAL_01#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_ANIMAL_01#148	Привет, <player>!	Hello, <player>!
+LETTER_ID_SECRET_QUEST_ANIMAL_01#204	Слышала, ты уделяешь время животным. Уже 50 раз!	It seems you've pet various animals fifty times.
+LETTER_ID_SECRET_QUEST_ANIMAL_01#260	За твои старания отправляю обещанную награду.	For your efforts, I'll give you the reward I promised. Lately, I've been
+LETTER_ID_SECRET_QUEST_ANIMAL_01#316	Я тоже недавно стала общаться с кошками возле дома.	trying to pet the cat near my house, but for some reason it promptly runs
+LETTER_ID_SECRET_QUEST_ANIMAL_01#372	Но они почему-то сразу убегают...	away whenever I make an attempt...
+LETTER_ID_SECRET_QUEST_ANIMAL_01#428	Так что продолжай стараться.	In any case, please keep working hard.
+LETTER_ID_SECRET_QUEST_ANIMAL_02#28	Уход за животными: за отличные успехи	For an Animal-Petting Job Extremely Well Done
+LETTER_ID_SECRET_QUEST_ANIMAL_02#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_ANIMAL_02#148	Привет, <player>!	Hello, <player>!
+LETTER_ID_SECRET_QUEST_ANIMAL_02#204	Слышала, ты уделяешь время животным. Уже 100 раз!	It seems you've pet various animals a hundred times.
+LETTER_ID_SECRET_QUEST_ANIMAL_02#260	За твои старания отправляю обещанную награду.	For your efforts, I'll give you the reward I promised. I'm still trying
+LETTER_ID_SECRET_QUEST_ANIMAL_02#316	Я тоже недавно стала общаться с кошками возле дома.	to pet the cat near my house, but it keeps running away whenever I make
+LETTER_ID_SECRET_QUEST_ANIMAL_02#372	Но они почему-то сразу убегают...	an attempt...
+LETTER_ID_SECRET_QUEST_ANIMAL_02#428	Так что продолжай стараться.	In any case, please keep working hard.
+LETTER_ID_SECRET_QUEST_ANIMAL_03#28	Уход за животными: за выдающиеся успехи	For an Animal-Petting Job Superbly Done
+LETTER_ID_SECRET_QUEST_ANIMAL_03#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_ANIMAL_03#148	Привет, <player>!	Hello, <player>!
+LETTER_ID_SECRET_QUEST_ANIMAL_03#204	Слышала, ты уделяешь время животным. Уже 300 раз!	It seems you've pet various animals three hundred times.
+LETTER_ID_SECRET_QUEST_ANIMAL_03#260	За твои старания отправляю обещанную награду.	For your efforts, I'll give you the reward I promised. I, on the other hand,
+LETTER_ID_SECRET_QUEST_ANIMAL_03#316	Я тоже недавно стала общаться с кошками возле дома.	remain unable to pet the skittish cat near my house...
+LETTER_ID_SECRET_QUEST_ANIMAL_03#372	Но они почему-то сразу убегают...	In any case, please keep working hard.
+LETTER_ID_SECRET_QUEST_ANIMAL_04#28	Уход за животными: высшая награда	Excellence in Animal Petting Award
+LETTER_ID_SECRET_QUEST_ANIMAL_04#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_ANIMAL_04#148	Доброго дня, <player>!	Good day, <player>!
+LETTER_ID_SECRET_QUEST_ANIMAL_04#204	Слышала, ты уделяешь время животным. Уже 500 раз!	It seems you've pet various animals five hundred times now.
+LETTER_ID_SECRET_QUEST_ANIMAL_04#260	Похоже, у тебя теперь много друзей среди животных.	You seem to have bonded a lot with them. Come to think of it, I heard a cat
+LETTER_ID_SECRET_QUEST_ANIMAL_04#316	Кстати, говорят, кошки, с которыми подружишься,	you befriended came to visit you in your house. Is that true? If it really
+LETTER_ID_SECRET_QUEST_ANIMAL_04#372	приходят в гости к тебе домой. Правда?	did happen, I'm a bit envious...
+LETTER_ID_SECRET_QUEST_CRAFT_00#28	Ремесло: за усердие	For a Crafting Job Well Done
+LETTER_ID_SECRET_QUEST_CRAFT_00#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_CRAFT_00#148	Привет, <player>.	Hello, <player>.
+LETTER_ID_SECRET_QUEST_CRAFT_00#204	Слышала, на твоём верстаке изготовлено	I see you've crafted ten pieces of furniture with the workbench.
+LETTER_ID_SECRET_QUEST_CRAFT_00#260	уже 10 предметов мебели. Вижу, ты стараешься.	For your efforts, I'll give you a reward. You can do whatever you like with
+LETTER_ID_SECRET_QUEST_CRAFT_00#316	Вот твоя награда. Это твоя земля, <player>.	your land. You should make all kinds of things and develop it further!
+LETTER_ID_SECRET_QUEST_CRAFT_00#372	Распоряжайся ею как хочешь, твори и развивай её!	As always, keep giving it your all.
+LETTER_ID_SECRET_QUEST_CRAFT_01#28	Ремесло: за успехи	For a Crafting Job Very Well Done
+LETTER_ID_SECRET_QUEST_CRAFT_01#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_CRAFT_01#148	Привет, <player>!	Hello, <player>!
+LETTER_ID_SECRET_QUEST_CRAFT_01#204	Слышала, на твоём верстаке	It seems you've crafted twenty-five pieces of furniture with the workbench.
+LETTER_ID_SECRET_QUEST_CRAFT_01#260	изготовлено уже 25 предметов мебели.	For your efforts, I'll give you another reward. Yuta is making all kinds of
+LETTER_ID_SECRET_QUEST_CRAFT_01#316	За твои старания отправляю обещанную награду.	things as well, but to be frank, yours are better. Keep up the good work.
+LETTER_ID_SECRET_QUEST_CRAFT_01#372	Юта тоже мастерит, но у тебя выходит лучше. Жду!	I'm looking forward to seeing what you can do.
+LETTER_ID_SECRET_QUEST_CRAFT_02#28	Ремесло: за отличные успехи	For a Crafting Job Extremely Well Done
+LETTER_ID_SECRET_QUEST_CRAFT_02#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_CRAFT_02#148	Привет, <player>!	Hello, <player>!
+LETTER_ID_SECRET_QUEST_CRAFT_02#204	Слышала, на твоём верстаке	It seems you've crafted fifty pieces of furniture with the workbench.
+LETTER_ID_SECRET_QUEST_CRAFT_02#260	изготовлено уже 50 предметов мебели.	For your efforts, I'll give you another reward. Yuta's also been keeping up
+LETTER_ID_SECRET_QUEST_CRAFT_02#316	За твои старания отправляю обещанную награду.	with his crafting, but in my opinion, you're still doing better.
+LETTER_ID_SECRET_QUEST_CRAFT_02#372	Юта тоже мастерит, но у тебя выходит лучше. Жду!	I'm looking forward to seeing what you can do.
+LETTER_ID_SECRET_QUEST_CRAFT_03#28	Ремесло: за выдающиеся успехи	For a Crafting Job Superbly Done
+LETTER_ID_SECRET_QUEST_CRAFT_03#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_CRAFT_03#148	Привет, <player>!	Hello, <player>!
+LETTER_ID_SECRET_QUEST_CRAFT_03#204	Слышала, на твоём верстаке	It seems you've crafted a hundred pieces of furniture with the workbench.
+LETTER_ID_SECRET_QUEST_CRAFT_03#260	изготовлено уже 100 предметов мебели.	For your efforts, I'll give you another reward. Just so you know, between
+LETTER_ID_SECRET_QUEST_CRAFT_03#316	За твои старания отправляю обещанную награду.	you and Yuta, I still believe your craftsmanship to be superior.
+LETTER_ID_SECRET_QUEST_CRAFT_03#372	Юта тоже мастерит, но у тебя выходит лучше. Жду!	I'm looking forward to seeing what you can do.
+LETTER_ID_SECRET_QUEST_CRAFT_04#28	Ремесло: высшая награда	Excellence in Crafting Award
+LETTER_ID_SECRET_QUEST_CRAFT_04#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_CRAFT_04#148	Доброго дня, <player>!	Good day, <player>!
+LETTER_ID_SECRET_QUEST_CRAFT_04#204	Слышала, на твоём верстаке изготовлено уже 500	It seems you've crafted five hundred pieces of furniture with the workbench.
+LETTER_ID_SECRET_QUEST_CRAFT_04#260	предметов мебели. Может, мне тоже заказать у тебя	Perhaps I should request some furniture from you myself? I hope your farm
+LETTER_ID_SECRET_QUEST_CRAFT_04#316	мебель, <player>? Надеюсь, и дальше твой сад,	continues to develop into something truly wonderful.
+LETTER_ID_SECRET_QUEST_CRAFT_04#372	<player>, будет расти и станет чудесным! Жду успехов!	I have great expectations of you going forward!
+LETTER_ID_SECRET_QUEST_COOKING_00#28	Кулинария: за усердие	For a Cooking Job Well Done
+LETTER_ID_SECRET_QUEST_COOKING_00#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_COOKING_00#148	Привет, <player>.	Hello, <player>.
+LETTER_ID_SECRET_QUEST_COOKING_00#204	Слышала, у тебя уже готово первое блюдо.	I see you've cooked your first dish.
+LETTER_ID_SECRET_QUEST_COOKING_00#260	Вижу, ты стараешься. Вот твоя награда.	For your efforts, I'll give you a reward. Food is the foundation of
+LETTER_ID_SECRET_QUEST_COOKING_00#316	Питание — основа здоровья.	good health. I encourage you to cook plenty of nutritious meals that
+LETTER_ID_SECRET_QUEST_COOKING_00#372	Чтобы хорошо работать, готовь побольше еды!	will give you the energy to work hard!
+LETTER_ID_SECRET_QUEST_COOKING_00#428	Продолжай стараться в том же духе.	As always, keep giving it your all.
+LETTER_ID_SECRET_QUEST_COOKING_01#28	Кулинария: за успехи	For a Cooking Job Very Well Done
+LETTER_ID_SECRET_QUEST_COOKING_01#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_COOKING_01#148	Привет, <player>!	Hello, <player>!
+LETTER_ID_SECRET_QUEST_COOKING_01#204	Слышала, тебе удалось приготовить еду уже 5 раз.	It seems you've cooked five dishes.
+LETTER_ID_SECRET_QUEST_COOKING_01#260	За твои старания отправляю обещанную награду.	For your efforts, I'll give you another reward. It's important to try food
+LETTER_ID_SECRET_QUEST_COOKING_01#316	Чтобы вкусно готовить,	that you're unfamiliar with in order to expand your culinary horizons.
+LETTER_ID_SECRET_QUEST_COOKING_01#372	важно пробовать и незнакомые блюда.	I'm looking forward to seeing what you can do.
+LETTER_ID_SECRET_QUEST_COOKING_02#28	Кулинария: за отличные успехи	For a Cooking Job Extremely Well Done
+LETTER_ID_SECRET_QUEST_COOKING_02#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_COOKING_02#148	Привет, <player>!	Hello, <player>!
+LETTER_ID_SECRET_QUEST_COOKING_02#204	Слышала, тебе удалось приготовить еду уже 20 раз.	It seems you've cooked twenty dishes.
+LETTER_ID_SECRET_QUEST_COOKING_02#260	За твои старания отправляю обещанную награду.	For your efforts, I'll give you another reward. Have you been trying new
+LETTER_ID_SECRET_QUEST_COOKING_02#316	Чтобы вкусно готовить,	foods like I said? I like to think that doing so would allow you to come up
+LETTER_ID_SECRET_QUEST_COOKING_02#372	важно пробовать и незнакомые блюда.	with even more delicious meals.
+LETTER_ID_SECRET_QUEST_COOKING_02#428	Жду новых успехов!	I'm looking forward to seeing what you can do.
+LETTER_ID_SECRET_QUEST_COOKING_03#28	Кулинария: за выдающиеся успехи	For a Cooking Job Superbly Done
+LETTER_ID_SECRET_QUEST_COOKING_03#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_COOKING_03#148	Привет, <player>!	Hello, <player>!
+LETTER_ID_SECRET_QUEST_COOKING_03#204	Слышала, тебе удалось приготовить еду уже 50 раз.	It seems you've cooked fifty dishes.
+LETTER_ID_SECRET_QUEST_COOKING_03#260	За твои старания отправляю обещанную награду.	For your efforts, I'll give you another reward. I truly hope that you've
+LETTER_ID_SECRET_QUEST_COOKING_03#316	Чтобы вкусно готовить,	taken my advice to heart and have been inspired by all sorts of new foods
+LETTER_ID_SECRET_QUEST_COOKING_03#372	важно пробовать и незнакомые блюда.	that you've tried.
+LETTER_ID_SECRET_QUEST_COOKING_03#428	Жду новых успехов!	I'm looking forward to seeing what you can do.
+LETTER_ID_SECRET_QUEST_COOKING_04#28	Кулинария: высшая награда	Excellence in Cooking Award
+LETTER_ID_SECRET_QUEST_COOKING_04#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_COOKING_04#148	Доброго дня, <player>!	Good day, <player>!
+LETTER_ID_SECRET_QUEST_COOKING_04#204	После 100 приготовлений твои умения уже на уровне	It seems you've cooked a hundred dishes.
+LETTER_ID_SECRET_QUEST_COOKING_04#260	профессионала! Можно ведь иногда и меня угостить?	You have professional-level skills now! I eagerly await the day you treat me
+LETTER_ID_SECRET_QUEST_COOKING_04#316	Осваивай и дальше новые рецепты	to one of your meals. Continue to learn new recipes and you may even become
+LETTER_ID_SECRET_QUEST_COOKING_04#372	и попробуй составить конкуренцию Роккаку!	Rokkaku's rival!
+LETTER_ID_SECRET_QUEST_COOKING_04#428	И дальше жду твоих успехов.	I have great expectations of you going forward.
+LETTER_ID_SECRET_QUEST_PROCESSING_MACHINE_00#28	Переработка продуктов: за усердие	For a Processing Job Well Done
+LETTER_ID_SECRET_QUEST_PROCESSING_MACHINE_00#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_PROCESSING_MACHINE_00#148	Привет, <player>.	Hello, <player>.
+LETTER_ID_SECRET_QUEST_PROCESSING_MACHINE_00#204	Слышала, у тебя уже 5 циклов переработки продуктов.	I see you've created five processed goods.
+LETTER_ID_SECRET_QUEST_PROCESSING_MACHINE_00#260	Вижу, ты стараешься. Вот твоя награда.	For your efforts, I'll give you a reward. Processed goods taste much better
+LETTER_ID_SECRET_QUEST_PROCESSING_MACHINE_00#316	После переработки продукты становятся вкуснее.	than normal, raw crops, wouldn't you say? If you make even more, I'll give
+LETTER_ID_SECRET_QUEST_PROCESSING_MACHINE_00#372	Сделаешь много — щедро награжу!	you another reward!
+LETTER_ID_SECRET_QUEST_PROCESSING_MACHINE_00#428	Продолжай стараться в том же духе.	As always, keep giving it your all.
+LETTER_ID_SECRET_QUEST_PROCESSING_MACHINE_01#28	Переработка продуктов: за успехи	For a Processing Job Very Well Done
+LETTER_ID_SECRET_QUEST_PROCESSING_MACHINE_01#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_PROCESSING_MACHINE_01#148	Привет, <player>!	Hello, <player>!
+LETTER_ID_SECRET_QUEST_PROCESSING_MACHINE_01#204	Слышала, у тебя уже 15 циклов переработки продуктов.	It seems you've created fifteen processed goods.
+LETTER_ID_SECRET_QUEST_PROCESSING_MACHINE_01#260	За твои старания отправляю обещанную награду.	For your efforts, I'll give you the reward I promised. By the way, did you
+LETTER_ID_SECRET_QUEST_PROCESSING_MACHINE_01#316	Кстати, некоторые культуры без переработки	know that some crops sell for more money when they're not processed?
+LETTER_ID_SECRET_QUEST_PROCESSING_MACHINE_01#372	стоят дороже. Ты знаешь об этом?	It might be a good idea to compare prices.
+LETTER_ID_SECRET_QUEST_PROCESSING_MACHINE_02#28	Переработка продуктов: за отличные успехи	For a Processing Job Extremely Well Done
+LETTER_ID_SECRET_QUEST_PROCESSING_MACHINE_02#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_PROCESSING_MACHINE_02#148	Привет, <player>!	Hello, <player>!
+LETTER_ID_SECRET_QUEST_PROCESSING_MACHINE_02#204	Слышала, у тебя уже 30 циклов переработки продуктов.	It seems you've created thirty processed goods.
+LETTER_ID_SECRET_QUEST_PROCESSING_MACHINE_02#260	За твои старания отправляю обещанную награду.	For your efforts, I'll give you another reward. Just a friendly reminder:
+LETTER_ID_SECRET_QUEST_PROCESSING_MACHINE_02#316	Кстати, некоторые культуры без переработки	some crops sell for more money when they're not processed.
+LETTER_ID_SECRET_QUEST_PROCESSING_MACHINE_02#372	стоят дороже. Ты знаешь об этом?	You should always compare prices before processing.
+LETTER_ID_SECRET_QUEST_PROCESSING_MACHINE_03#28	Переработка продуктов: за выдающиеся успехи	For a Processing Job Superbly Done
+LETTER_ID_SECRET_QUEST_PROCESSING_MACHINE_03#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_PROCESSING_MACHINE_03#148	Привет, <player>!	Hello, <player>!
+LETTER_ID_SECRET_QUEST_PROCESSING_MACHINE_03#204	Слышала, у тебя уже 50 циклов переработки продуктов.	It seems you've created fifty processed goods.
+LETTER_ID_SECRET_QUEST_PROCESSING_MACHINE_03#260	За твои старания отправляю обещанную награду.	For your efforts, I'll give you another reward. Don't forget:
+LETTER_ID_SECRET_QUEST_PROCESSING_MACHINE_03#316	Кстати, некоторые культуры без переработки	some crops sell for more money when they're not processed.
+LETTER_ID_SECRET_QUEST_PROCESSING_MACHINE_03#372	стоят дороже. Ты знаешь об этом?	To maximize profit, you should only process crops that will
+LETTER_ID_SECRET_QUEST_PROCESSING_MACHINE_03#428	Попробуй сравнить разные варианты.	sell for more after doing so.
+LETTER_ID_SECRET_QUEST_PROCESSING_MACHINE_04#28	Переработка продуктов: высшая награда	Excellence in Processing Award
+LETTER_ID_SECRET_QUEST_PROCESSING_MACHINE_04#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_PROCESSING_MACHINE_04#148	Доброго дня, <player>!	Good day, <player>!
+LETTER_ID_SECRET_QUEST_PROCESSING_MACHINE_04#204	Слышала, у тебя уже 100 циклов переработки	It seems you've created a hundred processed goods now.
+LETTER_ID_SECRET_QUEST_PROCESSING_MACHINE_04#260	продуктов! Качество безупречное. С переработкой ты	I can find absolutely no fault with their quality. This has become your
+LETTER_ID_SECRET_QUEST_PROCESSING_MACHINE_04#316	уже отлично справляешься. Вспоминаю начало, когда	forte, hasn't it? Thinking back to the days when you were just growing
+LETTER_ID_SECRET_QUEST_PROCESSING_MACHINE_04#372	у тебя было лишь несколько репок. Даже ностальгия	a handful of turnips has me nostalgic now.
+LETTER_ID_SECRET_QUEST_PROCESSING_MACHINE_04#428	берёт. И дальше рассчитываю на твои успехи.	I have great expectations of you going forward.
+LETTER_ID_SECRET_QUEST_ENCYCLOPEDIA_00#28	Энциклопедия: за усердие	For a Registering Job Well Done
+LETTER_ID_SECRET_QUEST_ENCYCLOPEDIA_00#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_ENCYCLOPEDIA_00#148	Привет, <player>.	Hello, <player>.
+LETTER_ID_SECRET_QUEST_ENCYCLOPEDIA_00#204	Слышала, в твоей энциклопедии уже 50 видов.	It seems you've registered fifty entries in the field guide.
+LETTER_ID_SECRET_QUEST_ENCYCLOPEDIA_00#260	Вижу, ты стараешься. Вот твоя награда.	For your efforts, I'll give you a reward. You appear to be familiar with
+LETTER_ID_SECRET_QUEST_ENCYCLOPEDIA_00#316	Похоже, ты многое узнаёшь о том, что есть в деревне.	all kinds of things in this village. Knowledge is important, especially
+LETTER_ID_SECRET_QUEST_ENCYCLOPEDIA_00#372	Знания важны. И для заработка тоже!	for making money!
+LETTER_ID_SECRET_QUEST_ENCYCLOPEDIA_00#428	Продолжай стараться в том же духе.	As always, keep giving it your all.
+LETTER_ID_SECRET_QUEST_ENCYCLOPEDIA_01#28	Энциклопедия: за успехи	For a Registering Job Very Well Done
+LETTER_ID_SECRET_QUEST_ENCYCLOPEDIA_01#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_ENCYCLOPEDIA_01#148	Привет, <player>!	Hello, <player>!
+LETTER_ID_SECRET_QUEST_ENCYCLOPEDIA_01#204	Слышала, в твоей энциклопедии уже 150 видов.	It seems you've registered one hundred fifty entries in the field guide.
+LETTER_ID_SECRET_QUEST_ENCYCLOPEDIA_01#260	За твои старания отправляю обещанную награду.	For your efforts, I'll give you another reward. One collects all kinds
+LETTER_ID_SECRET_QUEST_ENCYCLOPEDIA_01#316	Когда почти всё приходится обеспечивать себе	of knowledge naturally from having a self-sufficient lifestyle.
+LETTER_ID_SECRET_QUEST_ENCYCLOPEDIA_01#372	самостоятельно, знания приходят сами. Записывай новое!	Be sure to proactively make a note of new things.
+LETTER_ID_SECRET_QUEST_ENCYCLOPEDIA_02#28	Энциклопедия: за отличные успехи	For a Registering Job Extremely Well Done
+LETTER_ID_SECRET_QUEST_ENCYCLOPEDIA_02#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_ENCYCLOPEDIA_02#148	Привет, <player>!	Hello, <player>!
+LETTER_ID_SECRET_QUEST_ENCYCLOPEDIA_02#204	Слышала, в твоей энциклопедии уже 300 видов.	It seems you've registered three hundred entries in the field guide.
+LETTER_ID_SECRET_QUEST_ENCYCLOPEDIA_02#260	За твои старания отправляю обещанную награду.	For your efforts, I'll give you another reward. Don't forget: one collects
+LETTER_ID_SECRET_QUEST_ENCYCLOPEDIA_02#316	Когда почти всё приходится обеспечивать себе	all kinds of knowledge naturally from having a self-sufficient lifestyle.
+LETTER_ID_SECRET_QUEST_ENCYCLOPEDIA_02#372	самостоятельно, знания приходят сами. Записывай новое!	Be sure to proactively make a note of new things.
+LETTER_ID_SECRET_QUEST_ENCYCLOPEDIA_03#28	Энциклопедия: за выдающиеся успехи	For a Registering Job Superbly Done
+LETTER_ID_SECRET_QUEST_ENCYCLOPEDIA_03#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_ENCYCLOPEDIA_03#148	Привет, <player>!	Hello, <player>!
+LETTER_ID_SECRET_QUEST_ENCYCLOPEDIA_03#204	Слышала, в твоей энциклопедии уже 500 видов.	It seems you've registered five hundred entries in the field guide.
+LETTER_ID_SECRET_QUEST_ENCYCLOPEDIA_03#260	За твои старания отправляю обещанную награду.	For your efforts, I'll give you another reward. Always remember: one collects
+LETTER_ID_SECRET_QUEST_ENCYCLOPEDIA_03#316	Когда почти всё приходится обеспечивать себе	all kinds of knowledge naturally from having a self-sufficient lifestyle.
+LETTER_ID_SECRET_QUEST_ENCYCLOPEDIA_03#372	самостоятельно, знания приходят сами. Записывай новое!	Be sure to proactively make a note of new things.
+LETTER_ID_SECRET_QUEST_ENCYCLOPEDIA_04#28	Энциклопедия: награда за мастерство	Superb Registering Award
+LETTER_ID_SECRET_QUEST_ENCYCLOPEDIA_04#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_ENCYCLOPEDIA_04#148	Доброго дня, <player>! Слышала, в твоей	Good day, <player>!
+LETTER_ID_SECRET_QUEST_ENCYCLOPEDIA_04#204	энциклопедии уже 1000 видов. В твоей энциклопедии,	It seems you've registered a thousand entries in the field guide.
+LETTER_ID_SECRET_QUEST_ENCYCLOPEDIA_04#260	<player>, уже немало сведений. Когда закончишь,	It's just brimming with knowledge now. When it's complete, why not compile
+LETTER_ID_SECRET_QUEST_ENCYCLOPEDIA_04#316	может, соберёшь всё в книгу и будешь продавать?	the information and sell it? Either way, don't content yourself with stopping
+LETTER_ID_SECRET_QUEST_ENCYCLOPEDIA_04#372	Не останавливайся на достигнутом. Продолжай	now—remain diligent and keep adding to it!
+LETTER_ID_SECRET_QUEST_ENCYCLOPEDIA_04#428	стараться! И дальше рассчитываю на твои успехи.	I have great expectations of you.
+LETTER_ID_SECRET_QUEST_ENCYCLOPEDIA_05#28	Энциклопедия: высшая награда	Excellence in Registering Award
+LETTER_ID_SECRET_QUEST_ENCYCLOPEDIA_05#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_ENCYCLOPEDIA_05#148	Доброго дня, <player>!	Good day, <player>!
+LETTER_ID_SECRET_QUEST_ENCYCLOPEDIA_05#204	Слышала, твоя энциклопедия уже заполнена целиком!	You've completely filled out the field guide!
+LETTER_ID_SECRET_QUEST_ENCYCLOPEDIA_05#260	В этот раз добавлю к награде особый бонус!	I'm sending you an extra-special reward! I never imagined you'd become more
+LETTER_ID_SECRET_QUEST_ENCYCLOPEDIA_05#316	Не думала, что ты будешь разбираться лучше меня.	knowledgeable than me. Maybe we should genuinely
+LETTER_ID_SECRET_QUEST_ENCYCLOPEDIA_05#372	Может, стоит всерьёз подумать об издании книги...	consider publishing this...
+LETTER_ID_SECRET_QUEST_ENCYCLOPEDIA_05#428	Продолжай трудиться на благо деревни!	Please continue contributing to the village!
+LETTER_ID_SECRET_QUEST_BIRD_DROP_00#28	Уборка за птицами: за усердие	For a Picking-Up Job Well Done
+LETTER_ID_SECRET_QUEST_BIRD_DROP_00#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_BIRD_DROP_00#148	Привет, <player>.	Hello, <player>.
+LETTER_ID_SECRET_QUEST_BIRD_DROP_00#204	Слышала, тебе уже 3 раза пришлось убирать за птицами.	I see you've picked up three items dropped by birds.
+LETTER_ID_SECRET_QUEST_BIRD_DROP_00#260	Вижу, ты стараешься. Вот твоя награда.	For your efforts, I'll give you a reward. Those birds come and go every day,
+LETTER_ID_SECRET_QUEST_BIRD_DROP_00#316	Птицы прилетают каждый день. Если за ними не убирать,	so if we left their litter be, the village would be a mess in no time...
+LETTER_ID_SECRET_QUEST_BIRD_DROP_00#372	вся деревня будет грязной...	Well then, keep picking up anything they leave behind.
+LETTER_ID_SECRET_QUEST_BIRD_DROP_01#28	Уборка за птицами: за успехи	For a Picking-Up Job Very Well Done
+LETTER_ID_SECRET_QUEST_BIRD_DROP_01#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_BIRD_DROP_01#148	Привет, <player>!	Hello, <player>!
+LETTER_ID_SECRET_QUEST_BIRD_DROP_01#204	Слышала, тебе уже 10 раз пришлось убирать за птицами.	It seems you've picked up ten items dropped by birds.
+LETTER_ID_SECRET_QUEST_BIRD_DROP_01#260	За твои старания отправляю обещанную награду.	For your efforts, I'll give you the reward I promised. Honestly, cleaning
+LETTER_ID_SECRET_QUEST_BIRD_DROP_01#316	Вообще-то убирать это непросто.	up after all those birds is tough work, so you picking up what they leave
+LETTER_ID_SECRET_QUEST_BIRD_DROP_01#372	Твоя помощь меня очень выручает.	behind is a big help.
+LETTER_ID_SECRET_QUEST_BIRD_DROP_01#428	Продолжай в том же духе.	Please keep up the good work.
+LETTER_ID_SECRET_QUEST_BIRD_DROP_02#28	Уборка за птицами: за отличные успехи	For a Picking-Up Job Extremely Well Done
+LETTER_ID_SECRET_QUEST_BIRD_DROP_02#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_BIRD_DROP_02#148	Привет, <player>!	Hello, <player>!
+LETTER_ID_SECRET_QUEST_BIRD_DROP_02#204	Слышала, тебе уже 20 раз пришлось убирать за птицами.	It seems you've picked up twenty items dropped by birds.
+LETTER_ID_SECRET_QUEST_BIRD_DROP_02#260	За твои старания отправляю обещанную награду.	For your efforts, I'll give you the reward I promised. I must thank you
+LETTER_ID_SECRET_QUEST_BIRD_DROP_02#316	Вообще-то убирать это непросто.	once again for your assistance with this tedious task.
+LETTER_ID_SECRET_QUEST_BIRD_DROP_02#372	Твоя помощь меня очень выручает.	Please keep up the good work.
+LETTER_ID_SECRET_QUEST_BIRD_DROP_03#28	Уборка за птицами: за выдающиеся успехи	For a Picking-Up Job Superbly Done
+LETTER_ID_SECRET_QUEST_BIRD_DROP_03#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_BIRD_DROP_03#148	Привет, <player>!	Hello, <player>!
+LETTER_ID_SECRET_QUEST_BIRD_DROP_03#204	Слышала, тебе уже 50 раз пришлось убирать за птицами.	It seems you've picked up fifty items dropped by birds.
+LETTER_ID_SECRET_QUEST_BIRD_DROP_03#260	За твои старания отправляю обещанную награду.	For your efforts, I'll give you the reward I promised. I
+LETTER_ID_SECRET_QUEST_BIRD_DROP_03#316	Вообще-то убирать это непросто.	sincerely thank you yet again for your assistance.
+LETTER_ID_SECRET_QUEST_BIRD_DROP_03#372	Твоя помощь меня очень выручает.	Keeping the village free of litter is no small feat.
+LETTER_ID_SECRET_QUEST_BIRD_DROP_03#428	Продолжай в том же духе.	Please keep up the good work.
+LETTER_ID_SECRET_QUEST_BIRD_DROP_04#28	Уборка за птицами: высшая награда	Excellence in Picking Up Award
+LETTER_ID_SECRET_QUEST_BIRD_DROP_04#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_BIRD_DROP_04#148	Доброго дня, <player>!	Good day, <player>!
+LETTER_ID_SECRET_QUEST_BIRD_DROP_04#204	Слышала, тебе уже 100 раз пришлось убирать	It seems you've picked up a hundred items dropped by birds now.
+LETTER_ID_SECRET_QUEST_BIRD_DROP_04#260	за птицами. Благодаря тебе в последнее время то,	Thanks to you, the residents of the village no longer have to be bothered
+LETTER_ID_SECRET_QUEST_BIRD_DROP_04#316	что оставляют птицы, доставляет всё меньше хлопот.	by these birds' trash littering the streets. Few people want to do this job,
+LETTER_ID_SECRET_QUEST_BIRD_DROP_04#372	Мало кто хочет этим заниматься.	so I'm truly grateful to you.
+LETTER_ID_SECRET_QUEST_BIRD_DROP_04#428	Я очень тебе признательна. Спасибо!	Thank you for all your help!
+LETTER_ID_SECRET_QUEST_CLINIC_00#28	Визиты в клинику: за усердие	For a Job Well Done at the Clinic...
+LETTER_ID_SECRET_QUEST_CLINIC_00#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_CLINIC_00#148	Привет, <player>.	Hello, <player>.
+LETTER_ID_SECRET_QUEST_CLINIC_00#204	Ты уже в сознании? Тебя принесли в клинику.	Did you notice that you were carried to the clinic?
+LETTER_ID_SECRET_QUEST_CLINIC_00#260	Ну вот ещё! Что ты вообще творишь?!	Good grief! What in the world were you doing!? I have to send you a get-well
+LETTER_ID_SECRET_QUEST_CLINIC_00#316	По правилам я должна выдать деньги на лечение.	gift in accordance to the code, but you shouldn't have put yourself in danger
+LETTER_ID_SECRET_QUEST_CLINIC_00#372	Но вообще-то в опасные дела соваться не нужно!	in the first place!
+LETTER_ID_SECRET_QUEST_CLINIC_00#428	Лекарства тоже не бесплатные. Ты понимаешь?	Medicine isn't free. Do you understand?
+LETTER_ID_SECRET_QUEST_CLINIC_01#28	Визиты в клинику: за успехи	For a Job Very Well Done at the Clinic...
+LETTER_ID_SECRET_QUEST_CLINIC_01#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_CLINIC_01#148	Привет, <player>!	Hello, <player>!
+LETTER_ID_SECRET_QUEST_CLINIC_01#204	Ты просыпаешься в клинике уже в 2-й раз.	With this, you've now woken up twice at the clinic.
+LETTER_ID_SECRET_QUEST_CLINIC_01#260	По деревенским правилам отправляю деньги на лечение.	I've sent you ANOTHER code-mandated get-well gift. Just so you know,
+LETTER_ID_SECRET_QUEST_CLINIC_01#316	Сразу говорю: поздравлять тут совершенно не с чем!	this is not an auspicious occasion, okay? Don't get involved in any
+LETTER_ID_SECRET_QUEST_CLINIC_01#372	Больше не суйся в опасные дела!	more dangerous things!
+LETTER_ID_SECRET_QUEST_CLINIC_01#428	Ясно? Всё понятно?!	Have I made myself clear!?
+LETTER_ID_SECRET_QUEST_CLINIC_02#28	Визиты в клинику: за отличные успехи	For a Job Extremely Well Done at the Clinic...
+LETTER_ID_SECRET_QUEST_CLINIC_02#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_CLINIC_02#148	Привет, <player>!	Hello, <player>!
+LETTER_ID_SECRET_QUEST_CLINIC_02#204	Ты просыпаешься в клинике уже в 4-й раз.	With this, you've now woken up four times at the clinic.
+LETTER_ID_SECRET_QUEST_CLINIC_02#260	По деревенским правилам отправляю деньги на лечение.	Like before, I've sent you yet another get-well gift as per the code.
+LETTER_ID_SECRET_QUEST_CLINIC_02#316	Сразу говорю: поздравлять тут совершенно не с чем!	I must stress to you that this is not something to be celebrated.
+LETTER_ID_SECRET_QUEST_CLINIC_02#372	Больше не суйся в опасные дела!	Please don't do anything you shouldn't, or you'll get hurt again!
+LETTER_ID_SECRET_QUEST_CLINIC_03#28	Визиты в клинику: за выдающиеся успехи	For a Job Superbly Done at the Clinic...
+LETTER_ID_SECRET_QUEST_CLINIC_03#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_CLINIC_03#148	Привет, <player>!	Hello, <player>!
+LETTER_ID_SECRET_QUEST_CLINIC_03#204	Ты просыпаешься в клинике уже в 7-й раз.	With this, you've now woken up seven times at the clinic.
+LETTER_ID_SECRET_QUEST_CLINIC_03#260	По деревенским правилам отправляю деньги на лечение.	As I'm sure you're aware by now, the code has required me to once again
+LETTER_ID_SECRET_QUEST_CLINIC_03#316	Сразу говорю: поздравлять тут совершенно не с чем!	send you another get-well gift. Honestly, I'm starting to worry about you.
+LETTER_ID_SECRET_QUEST_CLINIC_03#372	Больше не суйся в опасные дела!	Please stop making a habit of getting yourself into danger.
+LETTER_ID_SECRET_QUEST_CLINIC_04#28	Визиты в клинику: высшая награда	Excellence in the Clinic Award
+LETTER_ID_SECRET_QUEST_CLINIC_04#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_CLINIC_04#148	Доброго дня, <player>!	Good day, <player>!
+LETTER_ID_SECRET_QUEST_CLINIC_04#204	Ты просыпаешься в клинике уже в 10-й раз.	With this, you've now woken up ten times at the clinic.
+LETTER_ID_SECRET_QUEST_CLINIC_04#260	...Мне уже нечего сказать.	...I'm not going to say a thing anymore. It doesn't seem like you'd listen,
+LETTER_ID_SECRET_QUEST_CLINIC_04#316	Похоже, ты всё равно не слушаешь других.	anyway. I just want you to prioritize your own safety as best you can.
+LETTER_ID_SECRET_QUEST_CLINIC_04#372	Только постарайся прежде всего беречь себя.	There are people who are truly concerned about you, you know?
+LETTER_ID_SECRET_QUEST_VILLAGER_00#28	Общение: за усердие	For a Socializing Job Well Done
+LETTER_ID_SECRET_QUEST_VILLAGER_00#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_VILLAGER_00#148	Привет, <player>.	Hello, <player>.
+LETTER_ID_SECRET_QUEST_VILLAGER_00#204	Отправляю награду за дружбу с жителями деревни.	I've sent you a token of your friendship with a resident of this village.
+LETTER_ID_SECRET_QUEST_VILLAGER_00#260	Может, платить за человеческие отношения и невежливо,	Apologies for bringing up money in relation to personal relationships,
+LETTER_ID_SECRET_QUEST_VILLAGER_00#316	но так устроена наша деревня. Прими награду.	but please accept it as part of this village's customs. Interacting with
+LETTER_ID_SECRET_QUEST_VILLAGER_00#372	Здесь важно общаться с жителями. Заводи друзей!	others is important here. Please keep making friends.
+LETTER_ID_SECRET_QUEST_VILLAGER_01#28	Общение: за успехи	For a Socializing Job Very Well Done
+LETTER_ID_SECRET_QUEST_VILLAGER_01#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_VILLAGER_01#148	Привет, <player>!	Hello, <player>!
+LETTER_ID_SECRET_QUEST_VILLAGER_01#204	Отправляю награду за дружбу с 3 жителями деревни.	This is to celebrate your friendship with three residents of this village.
+LETTER_ID_SECRET_QUEST_VILLAGER_01#260	За укрепление отношений с жителями	I've also included a small reward as a little bonus. You seem to be fitting
+LETTER_ID_SECRET_QUEST_VILLAGER_01#316	прилагаю небольшую награду.	in here more and more. Keep it up!
+LETTER_ID_SECRET_QUEST_VILLAGER_02#28	Общение: за отличные успехи	For a Socializing Job Extremely Well Done
+LETTER_ID_SECRET_QUEST_VILLAGER_02#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_VILLAGER_02#148	Привет, <player>!	Hello, <player>!
+LETTER_ID_SECRET_QUEST_VILLAGER_02#204	Отправляю награду за дружбу с 6 жителями деревни.	This is to celebrate your friendship with six residents of this village.
+LETTER_ID_SECRET_QUEST_VILLAGER_02#260	За укрепление отношений с жителями	I included another small reward in honor of your increased interactions
+LETTER_ID_SECRET_QUEST_VILLAGER_02#316	прилагаю небольшую награду.	with the other villagers. You really are fitting in here more and more.
+LETTER_ID_SECRET_QUEST_VILLAGER_02#372	Похоже, ты всё лучше осваиваешься в деревне.	I encourage you to keep at it.
+LETTER_ID_SECRET_QUEST_VILLAGER_03#28	Общение: за выдающиеся успехи	For a Socializing Job Superbly Done
+LETTER_ID_SECRET_QUEST_VILLAGER_03#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_VILLAGER_03#148	Привет, <player>!	Hello, <player>!
+LETTER_ID_SECRET_QUEST_VILLAGER_03#204	Отправляю награду за дружбу с 10 жителями деревни.	This is to celebrate your friendship with ten residents of this village.
+LETTER_ID_SECRET_QUEST_VILLAGER_03#260	За укрепление отношений с жителями	Once again, I have included a small reward for your strengthened bonds with
+LETTER_ID_SECRET_QUEST_VILLAGER_03#316	прилагаю небольшую награду.	the villagers. Many of the people here see you as one of their own now.
+LETTER_ID_SECRET_QUEST_VILLAGER_03#372	Похоже, ты всё лучше осваиваешься в деревне.	I'm so glad you're fitting in so well.
+LETTER_ID_SECRET_QUEST_VILLAGER_04#28	Общение: высшая награда	Excellence in Socializing Award
+LETTER_ID_SECRET_QUEST_VILLAGER_04#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_VILLAGER_04#148	Доброго дня, <player>!	Good day, <player>!
+LETTER_ID_SECRET_QUEST_VILLAGER_04#204	Отправляю награду за дружбу с 14 жителями деревни.	This is to celebrate your friendship with every resident of this village.
+LETTER_ID_SECRET_QUEST_VILLAGER_04#260	Тебя теперь все любят!	You're everyone's favorite here in Kagatsu! At first, I was worried if you'd
+LETTER_ID_SECRET_QUEST_VILLAGER_04#316	Сначала я волновалась, сможешь ли ты здесь обжиться.	be able to adapt to life here. I'm relieved my fears were groundless.
+LETTER_ID_SECRET_QUEST_VILLAGER_04#372	Похоже, напрасно. Я рада, что всё хорошо.	Please continue to get along with everyone here.
+LETTER_ID_SECRET_QUEST_CONSTRUCTION_00#28	Строительство: за усердие	For a Building Job Well Done
+LETTER_ID_SECRET_QUEST_CONSTRUCTION_00#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_CONSTRUCTION_00#148	Привет, <player>.	Hello, <player>.
+LETTER_ID_SECRET_QUEST_CONSTRUCTION_00#204	Кисукэ сказал, у тебя уже появилась постройка.	I heard from Kisuke that you had a structure built.
+LETTER_ID_SECRET_QUEST_CONSTRUCTION_00#260	Вижу, ты стараешься. Вот твоя награда.	For improving your farm, I'll give you a reward. You have such a fine farm
+LETTER_ID_SECRET_QUEST_CONSTRUCTION_00#316	У тебя такой хороший участок.	already, but you should try building lots of things to make it even better.
+LETTER_ID_SECRET_QUEST_CONSTRUCTION_00#372	Попробуй строить на нём разные здания.	Continue to develop your farm and make it the best it can be!
+LETTER_ID_SECRET_QUEST_CONSTRUCTION_01#28	Строительство: за успехи	For a Building Job Very Well Done
+LETTER_ID_SECRET_QUEST_CONSTRUCTION_01#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_CONSTRUCTION_01#148	Привет, <player>!	Hello, <player>!
+LETTER_ID_SECRET_QUEST_CONSTRUCTION_01#204	Слышала, у тебя во дворе уже 5 построек.	It seems you've had five structures built on your farm.
+LETTER_ID_SECRET_QUEST_CONSTRUCTION_01#260	За твои старания отправляю обещанную награду.	For improving your farm, I'll give you another reward. Your farm keeps
+LETTER_ID_SECRET_QUEST_CONSTRUCTION_01#316	Твой участок понемногу развивается.	developing more and more. As the village head, I'm very proud to see it.
+LETTER_ID_SECRET_QUEST_CONSTRUCTION_01#372	Мне, как старосте, тоже есть чем гордиться.	Keep up the good work and order more buildings.
+LETTER_ID_SECRET_QUEST_CONSTRUCTION_02#28	Строительство: за отличные успехи	For a Building Job Extremely Well Done
+LETTER_ID_SECRET_QUEST_CONSTRUCTION_02#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_CONSTRUCTION_02#148	Привет, <player>!	Hello, <player>!
+LETTER_ID_SECRET_QUEST_CONSTRUCTION_02#204	Слышала, у тебя во дворе уже 15 построек.	It seems you've had fifteen structures built on your farm.
+LETTER_ID_SECRET_QUEST_CONSTRUCTION_02#260	За твои старания отправляю обещанную награду.	For improving your farm, I'll give you another reward. Your farm continues
+LETTER_ID_SECRET_QUEST_CONSTRUCTION_02#316	Твой участок понемногу развивается.	to develop more and more each day. It makes me proud to be the village head.
+LETTER_ID_SECRET_QUEST_CONSTRUCTION_02#372	Мне, как старосте, тоже есть чем гордиться.	Keep up the good work.
+LETTER_ID_SECRET_QUEST_CONSTRUCTION_03#28	Строительство: за выдающиеся успехи	For a Building Job Superbly Done
+LETTER_ID_SECRET_QUEST_CONSTRUCTION_03#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_CONSTRUCTION_03#148	Привет, <player>!	Hello, <player>!
+LETTER_ID_SECRET_QUEST_CONSTRUCTION_03#204	Слышала, у тебя во дворе уже 25 построек.	It seems you've had twenty-five structures built on your farm.
+LETTER_ID_SECRET_QUEST_CONSTRUCTION_03#260	За твои старания отправляю обещанную награду.	For improving your farm, I'll give you another reward. Your farm has
+LETTER_ID_SECRET_QUEST_CONSTRUCTION_03#316	Твой участок понемногу развивается.	developed so much already! I'm proud to call it a part of our village.
+LETTER_ID_SECRET_QUEST_CONSTRUCTION_03#372	Мне, как старосте, тоже есть чем гордиться.	As always, keep up the good work.
+LETTER_ID_SECRET_QUEST_CONSTRUCTION_04#28	Строительство: высшая награда	Excellence in Building Award
+LETTER_ID_SECRET_QUEST_CONSTRUCTION_04#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_CONSTRUCTION_04#148	Доброго дня, <player>!	Good day, <player>!
+LETTER_ID_SECRET_QUEST_CONSTRUCTION_04#204	Слышала, у тебя во дворе уже 50 построек.	It seems you've had fifty structures built on your farm.
+LETTER_ID_SECRET_QUEST_CONSTRUCTION_04#260	Если сравнить с твоим первым днём здесь,	It's become such a splendid place! Especially compared to how it was
+LETTER_ID_SECRET_QUEST_CONSTRUCTION_04#316	участок стал гораздо лучше, правда?	when you first arrived. It may even be the most magnificent farm the
+LETTER_ID_SECRET_QUEST_CONSTRUCTION_04#372	Может, теперь он самый роскошный во всей деревне?	village has ever seen.
+LETTER_ID_SECRET_QUEST_CONSTRUCTION_04#428	И дальше старайся строить побольше.	Please continue to work as hard as you always have been.
+LETTER_ID_SECRET_QUEST_SUB_QUEST_00#28	Помощь жителям: за усердие	For an Errand Job Well Done
+LETTER_ID_SECRET_QUEST_SUB_QUEST_00#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_SUB_QUEST_00#148	Привет, <player>.	Hello, <player>.
+LETTER_ID_SECRET_QUEST_SUB_QUEST_00#204	Отправляю награду за выполнение 5 просьб жителей.	I've sent you this reward for completing five requests.
+LETTER_ID_SECRET_QUEST_SUB_QUEST_00#260	Ты помогаешь решать деревенские проблемы.	As the village head, it's truly reassuring to know you're solving the
+LETTER_ID_SECRET_QUEST_SUB_QUEST_00#316	Для меня, как старосты, это очень надёжная поддержка.	village's problems one by one. Please continue to help your neighbors
+LETTER_ID_SECRET_QUEST_SUB_QUEST_00#372	Продолжай выполнять разные просьбы жителей.	with their requests.
+LETTER_ID_SECRET_QUEST_SUB_QUEST_00#428	Рассчитываю на тебя.	I have great expectations of you.
+LETTER_ID_SECRET_QUEST_SUB_QUEST_01#28	Помощь жителям: за успехи	For an Errand Job Very Well Done
+LETTER_ID_SECRET_QUEST_SUB_QUEST_01#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_SUB_QUEST_01#148	Привет, <player>!	Hello, <player>!
+LETTER_ID_SECRET_QUEST_SUB_QUEST_01#204	Отправляю награду за выполнение 15 просьб жителей.	I've sent you this reward for completing fifteen requests.
+LETTER_ID_SECRET_QUEST_SUB_QUEST_01#260	За твои старания отправляю обещанную награду.	Another reward for your continued efforts. You truly are reliable!
+LETTER_ID_SECRET_QUEST_SUB_QUEST_01#316	На тебя и правда можно положиться!	Please continue to help your neighbors with their requests.
+LETTER_ID_SECRET_QUEST_SUB_QUEST_01#372	И дальше выполняй самые разные просьбы.	I have great expectations of you.
+LETTER_ID_SECRET_QUEST_SUB_QUEST_02#28	Помощь жителям: за отличные успехи	For an Errand Job Extremely Well Done
+LETTER_ID_SECRET_QUEST_SUB_QUEST_02#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_SUB_QUEST_02#148	Привет, <player>!	Hello, <player>!
+LETTER_ID_SECRET_QUEST_SUB_QUEST_02#204	Отправляю награду за выполнение 30 просьб жителей.	I've sent you this reward for completing thirty requests.
+LETTER_ID_SECRET_QUEST_SUB_QUEST_02#260	За твои старания отправляю обещанную награду.	Another reward for your continued efforts. You are as reliable as ever!
+LETTER_ID_SECRET_QUEST_SUB_QUEST_02#316	На тебя и правда можно положиться!	Please continue to help your neighbors with their requests.
+LETTER_ID_SECRET_QUEST_SUB_QUEST_02#372	И дальше выполняй самые разные просьбы.	As always, I have great expectations of you.
+LETTER_ID_SECRET_QUEST_SUB_QUEST_03#28	Помощь жителям: за выдающиеся успехи	For an Errand Job Superbly Done
+LETTER_ID_SECRET_QUEST_SUB_QUEST_03#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_SUB_QUEST_03#148	Привет, <player>!	Hello, <player>!
+LETTER_ID_SECRET_QUEST_SUB_QUEST_03#204	Отправляю награду за выполнение 50 просьб жителей.	I've sent you this reward for completing fifty requests.
+LETTER_ID_SECRET_QUEST_SUB_QUEST_03#260	За твои старания отправляю обещанную награду.	Another reward for your continued efforts. Thank you for being so reliable!
+LETTER_ID_SECRET_QUEST_SUB_QUEST_03#316	На тебя и правда можно положиться!	Please continue to help your neighbors with their requests.
+LETTER_ID_SECRET_QUEST_SUB_QUEST_03#372	И дальше выполняй самые разные просьбы.	As always, I have great expectations of you.
+LETTER_ID_SECRET_QUEST_SUB_QUEST_04#28	Помощь жителям: высшая награда	Excellence in Errands Award
+LETTER_ID_SECRET_QUEST_SUB_QUEST_04#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_SUB_QUEST_04#148	Доброго дня, <player>!	Good day, <player>!
+LETTER_ID_SECRET_QUEST_SUB_QUEST_04#204	Отправляю награду за выполнение 100 просьб жителей.	I've sent you this reward for completing a hundred requests.
+LETTER_ID_SECRET_QUEST_SUB_QUEST_04#260	Кажется, какую проблему тебе ни поручишь,	When someone asks you for help, you seem to take care of it in a flash,
+LETTER_ID_SECRET_QUEST_SUB_QUEST_04#316	ты с ней справишься в два счёта! Нужно следить,	no matter what it is! In fact, you're so helpful, I need to watch out,
+LETTER_ID_SECRET_QUEST_SUB_QUEST_04#372	чтобы не полагаться на тебя слишком сильно.	or I'll be tempted to start pushing my work onto you...
+LETTER_ID_SECRET_QUEST_SUB_QUEST_04#428	В любом случае и дальше рассчитываю на тебя!	In any case, keep up the good work!
+LETTER_ID_SECRET_QUEST_ANVIL_00#28	Медные инструменты: награда	For Copper Tool Strengthening
+LETTER_ID_SECRET_QUEST_ANVIL_00#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_ANVIL_00#148	Привет, <player>.	Hello, <player>.
+LETTER_ID_SECRET_QUEST_ANVIL_00#204	Похоже, теперь все твои инструменты — медные.	It seems you've managed to upgrade all your tools to at least copper.
+LETTER_ID_SECRET_QUEST_ANVIL_00#260	Вижу, ты стараешься. Вот твоя награда.	For your efforts, I'll give you a reward. In order to do even better work,
+LETTER_ID_SECRET_QUEST_ANVIL_00#316	Чтобы лучше работать,	you will, of course, need even better tools.
+LETTER_ID_SECRET_QUEST_ANVIL_00#372	нужно создавать более совершенные инструменты.	Continue to improve them and, in turn, yourself.
+LETTER_ID_SECRET_QUEST_ANVIL_01#28	Стальные инструменты: награда	For Steel Tool Strengthening
+LETTER_ID_SECRET_QUEST_ANVIL_01#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_ANVIL_01#148	Привет, <player>!	Hello, <player>!
+LETTER_ID_SECRET_QUEST_ANVIL_01#204	Похоже, теперь все твои инструменты — стальные.	It seems you've managed to upgrade all your tools to at least steel.
+LETTER_ID_SECRET_QUEST_ANVIL_01#260	За твои старания отправляю обещанную награду. Вижу,	For your efforts, I'll give you another reward. It would appear that you're
+LETTER_ID_SECRET_QUEST_ANVIL_01#316	ты всё время думаешь об улучшении инструментов.	devoted to improving your tools. I'm very relieved to see you're taking
+LETTER_ID_SECRET_QUEST_ANVIL_01#372	Меня радует, что ты так серьёзно относишься к работе.	your work so seriously.
+LETTER_ID_SECRET_QUEST_ANVIL_01#428	И дальше усердно улучшай инструменты.	Please keep steadily improving them.
+LETTER_ID_SECRET_QUEST_ANVIL_02#28	Золотые инструменты: награда	For Gold Tool Strengthening
+LETTER_ID_SECRET_QUEST_ANVIL_02#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_ANVIL_02#148	Привет, <player>!	Hello, <player>!
+LETTER_ID_SECRET_QUEST_ANVIL_02#204	Похоже, теперь все твои инструменты — золотые.	It seems you've managed to upgrade all your tools to at least gold.
+LETTER_ID_SECRET_QUEST_ANVIL_02#260	За твои старания отправляю обещанную награду. Вижу,	For your efforts, I'll give you another reward. You appear to be diligently
+LETTER_ID_SECRET_QUEST_ANVIL_02#316	ты всё время думаешь об улучшении инструментов.	improving your tools. I'm very relieved to see that you continue to take
+LETTER_ID_SECRET_QUEST_ANVIL_02#372	Меня радует, что ты так серьёзно относишься к работе.	your work so seriously.
+LETTER_ID_SECRET_QUEST_ANVIL_02#428	И дальше усердно улучшай инструменты.	I'm certain you can improve them even more.
+LETTER_ID_SECRET_QUEST_ANVIL_03#28	Метеоритные инструменты: награда	For Meteoric Iron Tool Strengthening
+LETTER_ID_SECRET_QUEST_ANVIL_03#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_ANVIL_03#148	Доброго дня, <player>! Похоже, теперь все	Good day, <player>!
+LETTER_ID_SECRET_QUEST_ANVIL_03#204	твои инструменты — из метеоритного железа.	It seems you've managed to upgrade all your tools to meteoric iron,
+LETTER_ID_SECRET_QUEST_ANVIL_03#260	Собрать лучшие инструменты из метеоритного железа —	the pinnacle of all materials. This is the result of your continued diligence
+LETTER_ID_SECRET_QUEST_ANVIL_03#316	вот результат твоих неустанных усилий.	toward improving yourself. I would be very grateful if you made full use of
+LETTER_ID_SECRET_QUEST_ANVIL_03#372	Буду рада, если ты сполна используешь их	both your tools and your skills for the village's sake.
+LETTER_ID_SECRET_QUEST_ANVIL_03#428	на благо деревни. И дальше рассчитываю на тебя.	Keep up the good work!
+LETTER_ID_SECRET_QUEST_HOLIDAY_SPRING#28	Награда за бадминтон	For a Badminton Job Well Done
+LETTER_ID_SECRET_QUEST_HOLIDAY_SPRING#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_HOLIDAY_SPRING#148	Привет, <player>.	Hello, <player>.
+LETTER_ID_SECRET_QUEST_HOLIDAY_SPRING#204	Слышала, на недавнем празднике цветения, играя	I heard you managed to keep a rally going for at least 15 shots during the
+LETTER_ID_SECRET_QUEST_HOLIDAY_SPRING#260	в бадминтон, тебе удалось провести розыгрыш	Cherry Blossom Festival the other day. To congratulate you, I'm giving you
+LETTER_ID_SECRET_QUEST_HOLIDAY_SPRING#316	из целых 15 ударов! Вижу, ты стараешься. Отправляю	a reward. Thank you for enlivening a village event. I hope to see you
+LETTER_ID_SECRET_QUEST_HOLIDAY_SPRING#372	награду. Спасибо, что оживляешь праздники. До встречи!	participate in the next one as well.
+LETTER_ID_SECRET_QUEST_HOLIDAY_SUMMER#28	Награда за покупки на ярмарке	Summer Festival Shopping Spree Award
+LETTER_ID_SECRET_QUEST_HOLIDAY_SUMMER#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_HOLIDAY_SUMMER#148	Привет, <player>.	Hello, <player>.
+LETTER_ID_SECRET_QUEST_HOLIDAY_SUMMER#204	Целых 10 покупок на летней ярмарке!	It seems you were having fun shopping at the Summer Festival, given that you
+LETTER_ID_SECRET_QUEST_HOLIDAY_SUMMER#260	Вижу, ты отлично развлекаешься.	bought at least 10 things from the stalls. As thanks for supporting the
+LETTER_ID_SECRET_QUEST_HOLIDAY_SUMMER#316	Вижу, ты стараешься. Отправляю награду.	festival, I'm giving you a reward. Thank you for enlivening a village event.
+LETTER_ID_SECRET_QUEST_HOLIDAY_SUMMER#372	Спасибо, что оживляешь деревенские праздники.	I hope to see you participate in the next one as well.
+LETTER_ID_SECRET_QUEST_HOLIDAY_AUTUMN#28	Награда за печёный батат	Successful Sweet Potato Roasting Award
+LETTER_ID_SECRET_QUEST_HOLIDAY_AUTUMN#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_HOLIDAY_AUTUMN#148	Привет, <player>.	Hello, <player>.
+LETTER_ID_SECRET_QUEST_HOLIDAY_AUTUMN#204	Слышала, на празднике урожая у тебя получился	Did I hear right? You made a perfectly roasted sweet potato at the Harvest
+LETTER_ID_SECRET_QUEST_HOLIDAY_AUTUMN#260	идеально пропечённый батат?	Festival? To congratulate your potato-roasting excellence, I'm giving you
+LETTER_ID_SECRET_QUEST_HOLIDAY_AUTUMN#316	Вижу, ты стараешься. Отправляю награду.	a reward. Thank you for enlivening a village event.
+LETTER_ID_SECRET_QUEST_HOLIDAY_AUTUMN#372	Спасибо, что оживляешь деревенские праздники.	I hope to see you participate in the next one as well.
+LETTER_ID_SECRET_QUEST_HOLIDAY_WINTER#28	Награда за приготовление моти	For a Mochi-Making Job Well Done
+LETTER_ID_SECRET_QUEST_HOLIDAY_WINTER#84	Рин	Rin
+LETTER_ID_SECRET_QUEST_HOLIDAY_WINTER#148	Привет, <player>.	Hello, <player>.
+LETTER_ID_SECRET_QUEST_HOLIDAY_WINTER#204	Спасибо за помощь с приготовлением моти на празднике	You gave it your all in the mochi-pounding at the New Year's Festival,
+LETTER_ID_SECRET_QUEST_HOLIDAY_WINTER#260	конца года! Твои моти многим понравились.	didn't you? Your mochi was quite highly rated. To congratulate your 
+LETTER_ID_SECRET_QUEST_HOLIDAY_WINTER#316	Вижу, ты стараешься. Отправляю награду.	rice-pounding excellence, I'm giving you a reward. Thank you for
+LETTER_ID_SECRET_QUEST_HOLIDAY_WINTER#372	Спасибо, что оживляешь деревенские праздники.	enlivening a village event.
+LETTER_ID_SECRET_QUEST_HOLIDAY_WINTER#428	И дальше принимай в них активное участие.	I hope to see you participate in the next one as well.
+LETTER_ID_CRAFT_MAYONNAISE_PROCESSING_MACHINE#28	Попробуй делать майонез	Try Making a Mayo Processor
+LETTER_ID_CRAFT_MAYONNAISE_PROCESSING_MACHINE#84	Сазанка	Sazanka
+LETTER_ID_CRAFT_MAYONNAISE_PROCESSING_MACHINE#148	Приве-ет, <player>!	Heya, <player>.
+LETTER_ID_CRAFT_MAYONNAISE_PROCESSING_MACHINE#204	Тинана говорит, у тебя теперь есть цыплёнок?	I heard from Chinana that you started raising a chick.
+LETTER_ID_CRAFT_MAYONNAISE_PROCESSING_MACHINE#260	Когда начнёт нести яйца, попробуй	Once it starts laying eggs, I'd like to see you making not just egg dishes
+LETTER_ID_CRAFT_MAYONNAISE_PROCESSING_MACHINE#316	не только готовить их, но и делать майонез!	but mayo, too. It's easy if you've got a processor, so here's a blueprint!
+LETTER_ID_CRAFT_MAYONNAISE_PROCESSING_MACHINE#372	С нужным устройством это просто.	Looking forward to seeing how it turns out!
+LETTER_ID_CRAFT_WOOD_FURNITURE_SERIES#28	Чертёж деревянной мебели	Blueprint for Wooden Furniture
+LETTER_ID_CRAFT_WOOD_FURNITURE_SERIES#84	Юта	Yuta
+LETTER_ID_CRAFT_WOOD_FURNITURE_SERIES#148	Привет, <player>.	Hello, <player>.
+LETTER_ID_CRAFT_WOOD_FURNITURE_SERIES#204	Слышал, ты в последнее время много мастеришь.	You seem to be working hard DIYing stuff lately. So, I'm gifting you a
+LETTER_ID_CRAFT_WOOD_FURNITURE_SERIES#260	Поэтому дарю тебе чертёж деревянной мебели.	blueprint for some wooden furniture. It might be a bit difficult to make,
+LETTER_ID_CRAFT_WOOD_FURNITURE_SERIES#316	Может, это будет немного сложно, но, думаю,	but maybe you can handle it now?
+LETTER_ID_CRAFT_WOOD_FURNITURE_SERIES#372	с твоими нынешними умениями всё получится.	I'd really love to see you give it a shot.
+LETTER_ID_CRAFT_FIGURINE_XS_TEDDY_BEAR#28	Чертёж маленького мишки	Small Teddy Bear Blueprint
+LETTER_ID_CRAFT_FIGURINE_XS_TEDDY_BEAR#84	Юта	Yuta
+LETTER_ID_CRAFT_FIGURINE_XS_TEDDY_BEAR#148	Привет, <player>.	Hello, <player>.
+LETTER_ID_CRAFT_FIGURINE_XS_TEDDY_BEAR#204	Слышал, тебе удалось получить овечью шерсть.	I heard you managed to get your hands on some wool. I don't know if you
+LETTER_ID_CRAFT_FIGURINE_XS_TEDDY_BEAR#260	Может, ты пока не знаешь, как это использовать,	have anything to use it for just yet, so I'm gifting you a blueprint for
+LETTER_ID_CRAFT_FIGURINE_XS_TEDDY_BEAR#316	так что дарю чертёж маленького плюшевого мишки.	a small teddy bear. It calls for wool, so maybe you could give it a shot.
+LETTER_ID_CRAFT_FIGURINE_XS_TEDDY_BEAR#372	Для него нужна шерсть — попробуй! Расскажи, что вышло.	Let me know how it turns out!
+LETTER_ID_CRAFT_GARDEN_FIGURINE_S_FLOWER_WAGON#28	Чертёж тележки с цветами	Flower Wagon Blueprint
+LETTER_ID_CRAFT_GARDEN_FIGURINE_S_FLOWER_WAGON#84	Юта	Yuta
+LETTER_ID_CRAFT_GARDEN_FIGURINE_S_FLOWER_WAGON#148	Привет, <player>.	Hello, <player>.
+LETTER_ID_CRAFT_GARDEN_FIGURINE_S_FLOWER_WAGON#204	Слышал, у тебя уже много собранных цветов.	I heard you've harvested a lot of flowers. Just in case you're not sure
+LETTER_ID_CRAFT_GARDEN_FIGURINE_S_FLOWER_WAGON#260	Может, ты пока не знаешь, как это использовать,	what to do with them, I'm gifting you a blueprint for a flower wagon.
+LETTER_ID_CRAFT_GARDEN_FIGURINE_S_FLOWER_WAGON#316	так что дарю чертёж тележки с цветами.	It calls for a big heap of flowers, so maybe you could use all the ones
+LETTER_ID_CRAFT_GARDEN_FIGURINE_S_FLOWER_WAGON#372	Для неё нужно много цветов. Используй собранные.	you harvested to make it.
+LETTER_ID_CRAFT_WALL_DECORATION_S_DRIED_FLOWER#28	Чертёж сухоцветов	Dried Flowers Blueprint
+LETTER_ID_CRAFT_WALL_DECORATION_S_DRIED_FLOWER#84	Юта	Yuta
+LETTER_ID_CRAFT_WALL_DECORATION_S_DRIED_FLOWER#148	Привет, <player>.	Hello, <player>.
+LETTER_ID_CRAFT_WALL_DECORATION_S_DRIED_FLOWER#204	Слышал, ты собираешь много цветов.	I heard you've harvested a ton of flowers. I'm not sure
+LETTER_ID_CRAFT_WALL_DECORATION_S_DRIED_FLOWER#260	Может, ты пока не знаешь, как это использовать,	if you're planning on using them for something else,
+LETTER_ID_CRAFT_WALL_DECORATION_S_DRIED_FLOWER#316	так что дарю тебе чертёж сухоцветов.	but if you want to make something new, I'm gifting you
+LETTER_ID_CRAFT_WALL_DECORATION_S_DRIED_FLOWER#372	Для них нужны цветы. Возьми те, что у тебя есть,	a blueprint for dried flowers. Try using what you
+LETTER_ID_CRAFT_WALL_DECORATION_S_DRIED_FLOWER#428	и обязательно попробуй смастерить!	harvested to make some if you'd like.
+LETTER_ID_CRAFT_WALL_DECORATION_S_PAINTING#28	Чертёж маленькой картины	Small Painting Blueprint
+LETTER_ID_CRAFT_WALL_DECORATION_S_PAINTING#84	Юта	Yuta
+LETTER_ID_CRAFT_WALL_DECORATION_S_PAINTING#148	Привет, <player>.	Hello, <player>.
+LETTER_ID_CRAFT_WALL_DECORATION_S_PAINTING#204	Слышал, у тебя уже есть краситель?	I heard you obtained some dye, is that right? I figured you might be
+LETTER_ID_CRAFT_WALL_DECORATION_S_PAINTING#260	Может, ты пока не знаешь, как это использовать,	looking for something to use it on, so I'm gifting you a blueprint
+LETTER_ID_CRAFT_WALL_DECORATION_S_PAINTING#316	так что дарю тебе чертёж маленькой картины.	for a small painting. When it comes to dyes, making a painting really
+LETTER_ID_CRAFT_WALL_DECORATION_S_PAINTING#372	Лучше всего красители подходят для картин. Попробуй!	is the best way to use them. You should give it a try.
+LETTER_ID_HORROR_EVENT_MASK_NOTICE#28	Особому гостю	To Our Special Customer
+LETTER_ID_HORROR_EVENT_MASK_NOTICE#148	Только этой ночью	This evening only, we are offering candles for sale exclusively to you.
+LETTER_ID_HORROR_EVENT_MASK_NOTICE#260	Желаете приобрести — милости прошу в лавку.	Should you feel inclined to make a purchase, we eagerly await your patronage.
+LETTER_ID_HORROR_EVENT_INARI_SHRINE_REFUND#28	Возврат из Лисьего святилища	Return of Surplus Fox Shrine Offerings
+LETTER_ID_HORROR_EVENT_INARI_SHRINE_REFUND#148	Излишек пожертвований возвращаю деньгами.	I'm returning the excess of what I received at the shrine
+LETTER_ID_WITHER_NOTICE#28	Осторожно: весенние культуры завянут!	Attention: Spring Crops Will Wither!
+LETTER_ID_WITHER_NOTICE#84	Рин	Rin
+LETTER_ID_WITHER_NOTICE#148	Привет, <player>.	Hello, <player>.
+LETTER_ID_WITHER_NOTICE#204	Весна скоро закончится, так что я должна предупредить	It's already the end of spring, so I need to inform you that spring crops
+LETTER_ID_WITHER_NOTICE#260	тебя. С наступлением лета весенние культуры завянут.	will wither when summer arrives. Count the days left in the season and
+LETTER_ID_WITHER_NOTICE#316	Считай оставшиеся дни и выбирай, что успеешь	carefully choose what to plant. If you do have crops that wither, you can
+LETTER_ID_WITHER_NOTICE#372	вырастить. Если растения всё-таки завянут, их	remove them with a sickle.
+LETTER_ID_WITHER_NOTICE#428	можно убрать серпом. Обязательно запомни это.	This is true for all seasons, so keep this in mind going forward.
+LETTER_ID_SEND_SMALL_SPRINKLER#28	Дарю тебе дождеватель	I'm Gifting You a Sprinkler
+LETTER_ID_SEND_SMALL_SPRINKLER#84	Юта	Yuta
+LETTER_ID_SEND_SMALL_SPRINKLER#148	Привет, <player>.	Hello, <player>.
+LETTER_ID_SEND_SMALL_SPRINKLER#204	Кстати, ты знаешь, что такое дождеватель?	Sorry if this is a bit out of nowhere, but do you have any sprinklers yet?
+LETTER_ID_SEND_SMALL_SPRINKLER#260	С ним поливать поля гораздо легче.	They make watering your fields super easy. I'll give you one, so you should
+LETTER_ID_SEND_SMALL_SPRINKLER#316	Дарю тебе один. Обязательно попробуй!	definitely give it a try. I like to think I've got a bit of experience living
+LETTER_ID_SEND_SMALL_SPRINKLER#372	Я ведь тоже переселенец, только приехал раньше.	here by now, so feel free to come to me if you ever need help with anything.
+LETTER_ID_LOST_ITEM#28	Нашлось...	  f      ou  n    d        i  t
+LETTER_ID_LOST_ITEM#148	Поте...	     th
+LETTER_ID_LOST_ITEM#204	рян...	e    lost   i
+LETTER_ID_LOST_ITEM#260	ное...	           t   e m.
+LETTER_ID_LOST_ITEM#316	В следующий раз...	ne x   tt  i  m e  do n 't
+LETTER_ID_LOST_ITEM#372	не...	         l  ose         i t 
+LETTER_ID_LOST_ITEM#428	теряй... ладно?	                  oka y  ?
+LETTER_ID_ADDITIONAL_GENERAL_STORE_PURCHASE_00#28	Товары для похода в продаже	Camping Goods Have Arrived
+LETTER_ID_ADDITIONAL_GENERAL_STORE_PURCHASE_00#84	Сазанка	Sazanka
+LETTER_ID_ADDITIONAL_GENERAL_STORE_PURCHASE_00#148	Приве-ет, <player>!	Heya, <player>!
+LETTER_ID_ADDITIONAL_GENERAL_STORE_PURCHASE_00#204	Недавно я читала в журнале статью о походах.	I happened to see an article about camping the other day, and the
+LETTER_ID_ADDITIONAL_GENERAL_STORE_PURCHASE_00#260	Походные вещи там были такие милые,	gear was just so dang cute, I decided to stock it in my shop!
+LETTER_ID_ADDITIONAL_GENERAL_STORE_PURCHASE_00#316	что я привезла их и в свою лавку!	So hey, buy the whole set and invite me out camping sometime, yeah?
+LETTER_ID_ADDITIONAL_GENERAL_STORE_PURCHASE_00#372	Купи весь набор и позови меня в поход! Запас ограничен!	Supplies are limited, so grab 'em before they sell out!
+LETTER_ID_ADDITIONAL_STREET_VENDOR_PURCHASE_00#28	Интересные новые животные	Got Some Interesting Livestock In
+LETTER_ID_ADDITIONAL_STREET_VENDOR_PURCHASE_00#84	Тинана	Chinana
+LETTER_ID_ADDITIONAL_STREET_VENDOR_PURCHASE_00#148	Ну здравствуй, <player>!	Hidey-ho, <player>!
+LETTER_ID_ADDITIONAL_STREET_VENDOR_PURCHASE_00#204	Не хочешь завести новых животных?	Interested in some new livestock? As it happens, I've just gotten in
+LETTER_ID_ADDITIONAL_STREET_VENDOR_PURCHASE_00#260	Я привезла в лавку шёлковых кур и диких уток.	some Silkies and mallards at my shop. Mallards will eat the weeds
+LETTER_ID_ADDITIONAL_STREET_VENDOR_PURCHASE_00#316	Дикие утки поедают сорняки на заливных полях,	that grow in rice paddies, and Silkies are an adorably fluffy type of
+LETTER_ID_ADDITIONAL_STREET_VENDOR_PURCHASE_00#372	а шёлковые куры пушистые и очень милые.	chicken. If you want some variety on your farm, swing by and pick up
+LETTER_ID_ADDITIONAL_STREET_VENDOR_PURCHASE_00#428	Обязательно подумай, не завести ли их.	these chicks!
+LETTER_ID_ADDITIONAL_STREET_VENDOR_PURCHASE_01#28	Редкие животные в продаже	Got Some Rare Livestock In
+LETTER_ID_ADDITIONAL_STREET_VENDOR_PURCHASE_01#84	Тинана	Chinana
+LETTER_ID_ADDITIONAL_STREET_VENDOR_PURCHASE_01#148	Ну здравствуй, <player>!	Hidey-ho, <player>!
+LETTER_ID_ADDITIONAL_STREET_VENDOR_PURCHASE_01#204	Мне удалось привезти очень редких животных.	As luck would have it, I managed to get a line on some rare livestock.
+LETTER_ID_ADDITIONAL_STREET_VENDOR_PURCHASE_01#260	Лохматых коров и пятнистых коз.	Fluffy cows and spotted goats are now available (only at Chinana's)!
+LETTER_ID_ADDITIONAL_STREET_VENDOR_PURCHASE_01#316	Как обычные коровы и козы, они дают молоко.	They produce milk just like regular cows and goats, but if you're
+LETTER_ID_ADDITIONAL_STREET_VENDOR_PURCHASE_01#372	Как насчёт того, чтобы поселить у себя таких друзей?	looking give your barn more pizazz, then look no further!
+LETTER_ID_ADDITIONAL_STREET_VENDOR_PURCHASE_01#428	Обязательно подумай, не завести ли их.	Hope to see you soon!
+LETTER_ID_NEW_FARMLAND_EXPANTION_NOTICE#28	Земля по выгодной цене	An Exclusive Deal on Land
+LETTER_ID_NEW_FARMLAND_EXPANTION_NOTICE#84	Рин	Rin
+LETTER_ID_NEW_FARMLAND_EXPANTION_NOTICE#148	Доброго дня, <player>!	Good day, <player>!
+LETTER_ID_NEW_FARMLAND_EXPANTION_NOTICE#204	Спасибо, что каждый день ухаживаешь за своим садом.	I'm grateful that you've been taking such good care of your farm.
+LETTER_ID_NEW_FARMLAND_EXPANTION_NOTICE#260	Но, может, на нынешнем участке тебе уже тесно?	Perhaps the space you have available is starting to feel a bit cramped
+LETTER_ID_NEW_FARMLAND_EXPANTION_NOTICE#316	Хорошая новость: есть новый участок, который	by now, though? Well, I have good news—I have some additional land I'm
+LETTER_ID_NEW_FARMLAND_EXPANTION_NOTICE#372	я могу предложить. Я отметила его на карте.	willing to sell you. Enclosed is a map with the area marked. I'd like
+LETTER_ID_NEW_FARMLAND_EXPANTION_NOTICE#428	Хочу поговорить наедине. Приходи к отметке.	to talk privately, so please come there at your earliest convenience.
+LETTER_ID_MAIL_ORDER_CATALOG_NOTICE#28	Красивый и полезный подарок	A Handy Gift for You
+LETTER_ID_MAIL_ORDER_CATALOG_NOTICE#84	Тинана	Chinana
+LETTER_ID_MAIL_ORDER_CATALOG_NOTICE#148	Ну здравствуй, <player>!	Hidey-ho, <player>!
+LETTER_ID_MAIL_ORDER_CATALOG_NOTICE#204	Ты уже давно в деревне. Мебели у тебя стало больше?	It's been quite a bit since you first came to the village, huh?
+LETTER_ID_MAIL_ORDER_CATALOG_NOTICE#260	Если хочешь сделать свой дом ещё уютнее,	I bet you've amassed a pretty hefty collection of furniture by now.
+LETTER_ID_MAIL_ORDER_CATALOG_NOTICE#316	подарю тебе удобный каталог.	As it so happens, I managed to get a catalog that'd be perfect for
+LETTER_ID_MAIL_ORDER_CATALOG_NOTICE#372	Я поставила отметку на карте.	any aspiring home decorator. When you've got a minute, meet me at
+LETTER_ID_MAIL_ORDER_CATALOG_NOTICE#428	Будет время — приходи туда.	the enclosed location and I'll give you the goods.
+LETTER_ID_MAIL_ORDER#28	Твой заказ	Here's Your Order
+LETTER_ID_MAIL_ORDER#84	Тинана	Chinana
+LETTER_ID_MAIL_ORDER#148	Ну здравствуй, <player>!	Hidey-ho, <player>!
+LETTER_ID_MAIL_ORDER#204	Вот товары, заказанные по каталогу.	Here's your order from the catalog!
+LETTER_ID_MAIL_ORDER#260	На всякий случай проверь товары и их количество.	Just to be safe, give it a good look over to make sure it's
+LETTER_ID_MAIL_ORDER#316	Убедись, что всё правильно.	the right thing and in the right amount.
+LETTER_ID_MAIL_ORDER#372	Буду рада, если закажешь что-нибудь ещё.	If you ever need anything else, I'm more than happy to help out.
+LETTER_ID_MAIL_ORDER#428	Ну, и дальше буду ждать твоих заказов.	Well then, looking forward to your continued patronage.

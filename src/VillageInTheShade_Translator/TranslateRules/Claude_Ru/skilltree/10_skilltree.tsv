@@ -1,0 +1,163 @@
+# skilltree.dat: КЛЮЧ#смещение EN-пары<TAB>ru<TAB>оригинал EN
+@table skilltree
+@slot en
+SKILL_NODE_SKILL_TREE_RELEASE#116	Доступ к святилищу	Unlock Hokora
+SKILL_NODE_SKILL_TREE_RELEASE#172	Это святилище теперь принадлежит вам.	I yield this hokora to you
+SKILL_NODE_AGRICULTURE_UNLOCK_FURROW#116	Гребни на грядках	Furrow Technique
+SKILL_NODE_AGRICULTURE_UNLOCK_FURROW#172	Повторный удар по грядке превращает её в гребень.	Re-hoeing tilled soil creates a furrow
+SKILL_NODE_CRAFT_FLOOR_STRAW#116	Соломенное покрытие	Straw Path
+SKILL_NODE_CRAFT_FLOOR_STRAW#172	Изучить изготовление соломенного покрытия.	Learn to make Straw Paths
+SKILL_NODE_CRAFT_COMPOSTER#116	Компостер	Composter
+SKILL_NODE_CRAFT_COMPOSTER#172	Изучить изготовление компостера.	Learn to make Composters
+SKILL_NODE_CRAFT_FLOOR_BRICK#116	Кирпичное покрытие	Brick Path
+SKILL_NODE_CRAFT_FLOOR_BRICK#172	Изучить изготовление кирпичного покрытия.	Learn to make Brick Paths
+SKILL_NODE_CRAFT_PURIFY_SALT#116	Очищающая соль	Purifying Salt
+SKILL_NODE_CRAFT_PURIFY_SALT#172	Изучить изготовление очищающей соли.	Learn to make Purifying Salt
+SKILL_NODE_CRAFT_OIL_EXTRACTION_MACHINE#116	Маслопресс	Oil Press
+SKILL_NODE_CRAFT_OIL_EXTRACTION_MACHINE#172	Изучить изготовление маслопресса.	Learn to make Oil Presses
+SKILL_NODE_CRAFT_FLOOR_STONE_TILE#116	Каменная плитка	Stone Tile Path
+SKILL_NODE_CRAFT_FLOOR_STONE_TILE#172	Изучить изготовление покрытия из каменной плитки.	Learn to make Stone Tile Paths
+SKILL_NODE_CRAFT_FLOUR_MILL#116	Мельница	Grinding Mill
+SKILL_NODE_CRAFT_FLOUR_MILL#172	Изучить изготовление мельницы.	Learn to make Grinding Mills
+SKILL_NODE_CRAFT_STRAW_DOLL#116	Соломенная кукла	Straw Doll
+SKILL_NODE_CRAFT_STRAW_DOLL#172	Изучить изготовление соломенной куклы.	Learn to make Straw Dolls
+SKILL_NODE_CRAFT_FLOOR_LOG#116	Бревенчатое покрытие	Log Path
+SKILL_NODE_CRAFT_FLOOR_LOG#172	Изучить изготовление бревенчатого покрытия.	Learn to make Log Paths
+SKILL_NODE_CRAFT_MILK_PROCESSING_MACHINE#116	Переработчик молока	Milk Processor
+SKILL_NODE_CRAFT_MILK_PROCESSING_MACHINE#172	Изучить изготовление переработчика молока.	Learn to make Milk Processors
+SKILL_NODE_CRAFT_BRICK_SERIES#116	Кирпичная ограда и ворота	Brick Fence/Gate
+SKILL_NODE_CRAFT_BRICK_SERIES#172	Изучить изготовление кирпичной ограды и ворот.	Learn to make Brick Fences/Gates
+SKILL_NODE_CRAFT_CHARCOAL_KILN#116	Углевыжигательная печь	Charcoal Kiln
+SKILL_NODE_CRAFT_CHARCOAL_KILN#172	Изучить изготовление углевыжигательной печи.	Learn to make Charcoal Kilns
+SKILL_NODE_CRAFT_STORAGE_JAR_LV2#116	Улучшенная бочка для солений	Preserving Barrel Mk II
+SKILL_NODE_CRAFT_STORAGE_JAR_LV2#172	Изучить изготовление улучшенной бочки для солений.	Learn to make improved Preserving Barrels
+SKILL_NODE_CRAFT_COMPOSTER_LV2#116	Улучшенный компостер	Composter Mk II
+SKILL_NODE_CRAFT_COMPOSTER_LV2#172	Изучить изготовление улучшенного компостера.	Learn to make improved Composters
+SKILL_NODE_CRAFT_LOOM#116	Ткацкий станок	Loom
+SKILL_NODE_CRAFT_LOOM#172	Изучить изготовление ткацкого станка.	Learn to make Looms
+SKILL_NODE_CRAFT_FLOOR_WHITE_STONE_TILE#116	Белая каменная плитка	White Stone Tile Path
+SKILL_NODE_CRAFT_FLOOR_WHITE_STONE_TILE#172	Изучить изготовление покрытия из белой каменной плитки.	Learn to make White Stone Tile Paths
+SKILL_NODE_CRAFT_ROPE_SERIES#116	Верёвочная ограда и ворота	Rope Fence/Gate
+SKILL_NODE_CRAFT_ROPE_SERIES#172	Изучить изготовление верёвочной ограды и ворот.	Learn to make Rope Fences/Gates
+SKILL_NODE_STAMINA_REDUCTION_SICKLE#116	Владение серпом	Sickling Finesse
+SKILL_NODE_STAMINA_REDUCTION_SICKLE#172	Взмахи серпом расходуют меньше выносливости.	Reduce stamina expended by sickle usage
+SKILL_NODE_TREE_GROWTH_UP_1#116	Выращивание деревьев	Arboriculture Finesse
+SKILL_NODE_TREE_GROWTH_UP_1#172	Деревья растут на 5% быстрее.	Tree growth speed +5%
+SKILL_NODE_CRAFT_FLOOR_BLACK_STONE_TILE#116	Чёрная каменная плитка	Black Stone Tile Paths
+SKILL_NODE_CRAFT_FLOOR_BLACK_STONE_TILE#172	Изучить изготовление покрытия из чёрной каменной плитки.	Learn to make Black Stone Tile Paths
+SKILL_NODE_CRAFT_PLANK_SERIES#116	Дощатая ограда и ворота	Picket Fence/Gate
+SKILL_NODE_CRAFT_PLANK_SERIES#172	Изучить изготовление дощатой ограды и ворот.	Learn to make Picket Fences/Gates
+SKILL_NODE_MINE_APPEARANCE_UP_1#116	Поиск рудных жил	Prospecting Finesse
+SKILL_NODE_MINE_APPEARANCE_UP_1#172	Вероятность найти рудную жилу в каменоломне повышается на 3%.	Chance of finding quarry deposits +3%
+SKILL_NODE_CRAFT_SERICULTURE_BOX#116	Ящик для шелкопрядов	Silkworm Box
+SKILL_NODE_CRAFT_SERICULTURE_BOX#172	Изучить изготовление ящика для шелкопрядов.	Learn to make Silkworm Boxes
+SKILL_NODE_CRAFT_SMOKING_MACHINE#116	Коптильня	Smoker
+SKILL_NODE_CRAFT_SMOKING_MACHINE#172	Изучить изготовление коптильни.	Learn to make Smokers
+SKILL_NODE_CRAFT_BAMBOO_SERIES#116	Бамбуковая ограда и ворота	Bamboo Fence/Gate
+SKILL_NODE_CRAFT_BAMBOO_SERIES#172	Изучить изготовление бамбуковой ограды и ворот.	Learn to make Bamboo Fences/Gates
+SKILL_NODE_CRAFT_WHITE_PLANK_SERIES#116	Белая дощатая ограда и ворота	White Picket Fence/Gate
+SKILL_NODE_CRAFT_WHITE_PLANK_SERIES#172	Изучить изготовление белой дощатой ограды и ворот.	Learn to make White Picket Fences/Gates
+SKILL_NODE_CRAFT_COLLECTION_UP#116	Сбор дикоросов	Foraging Finesse
+SKILL_NODE_CRAFT_COLLECTION_UP#172	С вероятностью 25% можно собрать 2 предмета вместо одного.	25% to forage two items instead of one
+SKILL_NODE_CRAFT_MESH_SERIES#116	Сетчатая ограда и ворота	Mesh Fence/Gate
+SKILL_NODE_CRAFT_MESH_SERIES#172	Изучить изготовление сетчатой ограды и ворот.	Learn to make Mesh Fences/Gates
+SKILL_NODE_RARE_NIGHT_ITEM_RATE_UP#116	Поиск зеркал и мечей	Regalia Wrangler
+SKILL_NODE_RARE_NIGHT_ITEM_RATE_UP#172	Глубокой ночью легче получить зеркала и мечи.	Make swords/mirrors easier to obtain at night
+SKILL_NODE_CRAFT_MAYONNAISE_PROCESSING_MACHINE_LV2#116	Улучшенная машина для майонеза	Mayo Processor Mk II
+SKILL_NODE_CRAFT_MAYONNAISE_PROCESSING_MACHINE_LV2#172	Изучить изготовление улучшенной машины для майонеза.	Learn to make improved Mayo Processors
+SKILL_NODE_LIVESTOCK_LOVERATE_UP_1#116	Дружба с животными	Domestication Finesse
+SKILL_NODE_LIVESTOCK_LOVERATE_UP_1#172	Привязанность животных растёт быстрее.	Gain animal affection more easily
+SKILL_NODE_CRAFT_SPRINKLER_SMALL#116	Маленький дождеватель	Small Sprinkler
+SKILL_NODE_CRAFT_SPRINKLER_SMALL#172	Изучить изготовление маленького дождевателя.	Learn to make Small Sprinklers
+SKILL_NODE_CRAFT_IRON_SERIES#116	Железная ограда и ворота	Iron Fence/Gate
+SKILL_NODE_CRAFT_IRON_SERIES#172	Изучить изготовление железной ограды и ворот.	Learn how to make Iron Fences/Gates
+SKILL_NODE_CRAFT_FLOUR_MILL_LV2#116	Улучшенная мельница	Grinding Mill Mk II
+SKILL_NODE_CRAFT_FLOUR_MILL_LV2#172	Изучить изготовление улучшенной мельницы.	Learn to make improved Grinding Mills
+SKILL_NODE_TREE_GROWTH_UP_2#116	Выращивание деревьев +	Arboriculture Finesse+
+SKILL_NODE_TREE_GROWTH_UP_2#172	Деревья растут на 10% быстрее.	Tree growth speed +10%
+SKILL_NODE_CRAFT_MILK_PROCESSING_MACHINE_LV2#116	Улучшенный переработчик молока	Milk Processor Mk II
+SKILL_NODE_CRAFT_MILK_PROCESSING_MACHINE_LV2#172	Изучить изготовление улучшенного переработчика молока.	Learn to make improved Milk Processors
+SKILL_NODE_CRAFT_FLOOR_FLOWER#116	Цветочное покрытие	Flower Path
+SKILL_NODE_CRAFT_FLOOR_FLOWER#172	Изучить изготовление цветочного покрытия.	Learn to make Flower Paths
+SKILL_NODE_CRAFT_SPRINKLING_BAIT_HIGH_GRADE#116	Качественная прикормка	Deluxe Fishing Bait
+SKILL_NODE_CRAFT_SPRINKLING_BAIT_HIGH_GRADE#172	Изучить изготовление качественной прикормки.	Learn to make Deluxe Fishing Bait
+SKILL_NODE_CRAFT_CHARCOAL_KILN_LV2#116	Улучшенная углевыжигательная печь	Charcoal Kiln Mk II
+SKILL_NODE_CRAFT_CHARCOAL_KILN_LV2#172	Изучить изготовление улучшенной углевыжигательной печи.	Learn to make improved Charcoal Kilns
+SKILL_NODE_CROPS_PROCESSED_PRODUCTS_PRICE_UP_1#116	Продажа переработанного урожая	Processing Salesmanship (C)
+SKILL_NODE_CROPS_PROCESSED_PRODUCTS_PRICE_UP_1#172	Цена продажи продуктов переработки урожая повышается на 5%.	Processed crop product sales price +5%
+SKILL_NODE_CRAFT_BREWING_BARREL#116	Бродильная бочка	Brewing Barrel
+SKILL_NODE_CRAFT_BREWING_BARREL#172	Изучить изготовление бродильной бочки.	Learn to make Brewing Barrels
+SKILL_NODE_CRAFT_FLOOR_FALLEN_LEAVES#116	Покрытие из опавших листьев	Fallen Leaf Path
+SKILL_NODE_CRAFT_FLOOR_FALLEN_LEAVES#172	Изучить изготовление покрытия из опавших листьев.	Learn how to make Fallen Leaf Paths
+SKILL_NODE_CRAFT_BLAST_FURNACE_LV2#116	Улучшенная плавильная печь	Blast Furnace Mk II
+SKILL_NODE_CRAFT_BLAST_FURNACE_LV2#172	Изучить изготовление улучшенной плавильной печи.	Learn to make improved Blast Furnaces
+SKILL_NODE_CRAFT_DRYING_MACHINE#116	Сушилка	Dehydrator
+SKILL_NODE_CRAFT_DRYING_MACHINE#172	Изучить изготовление сушилки.	Learn to make Dehydrators
+SKILL_NODE_CRAFT_SMOKING_MACHINE_LV2#116	Улучшенная коптильня	Smoker Mk II
+SKILL_NODE_CRAFT_SMOKING_MACHINE_LV2#172	Изучить изготовление улучшенной коптильни.	Learn to make improved Smokers
+SKILL_NODE_LIVESTOCK_PRODUCTS_PRICE_UP_1#116	Продажа продуктов животноводства	Ranching Salesmanship
+SKILL_NODE_LIVESTOCK_PRODUCTS_PRICE_UP_1#172	Цена продажи продуктов животноводства повышается на 5%.	Animal product sales price +5%
+SKILL_NODE_CRAFT_AGUNG_BARREL#116	Бочка для выдержки	Aging Barrel
+SKILL_NODE_CRAFT_AGUNG_BARREL#172	Изучить изготовление бочки для выдержки.	Learn to make Aging Barrels
+SKILL_NODE_CRAFT_GARDEN_SERIES#116	Садовая ограда и ворота	Iron Garden Fence/Gate
+SKILL_NODE_CRAFT_GARDEN_SERIES#172	Изучить изготовление железной садовой ограды и ворот.	Learn to make Iron Garden Fences/Gates
+SKILL_NODE_FISH_PRICE_UP_1#116	Продажа рыбы	Fishing Salesmanship
+SKILL_NODE_FISH_PRICE_UP_1#172	Цена продажи рыбы повышается на 5%.	Fish sales price +5%
+SKILL_NODE_CRAFT_DRYING_MACHINE_LV2#116	Улучшенная сушилка	Dehydrator Mk II
+SKILL_NODE_CRAFT_DRYING_MACHINE_LV2#172	Изучить изготовление улучшенной сушилки.	Learn to make improved Dehydrators
+SKILL_NODE_CRAFT_LOOM_LV2#116	Улучшенный ткацкий станок	Loom Mk II
+SKILL_NODE_CRAFT_LOOM_LV2#172	Изучить изготовление улучшенного ткацкого станка.	Learn to make improved Looms
+SKILL_NODE_LIVESTOCK_PROCESSED_PRODUCTS_PRICE_UP_1#116	Продажа переработанных продуктов животноводства	Processing Salesmanship (AP)
+SKILL_NODE_LIVESTOCK_PROCESSED_PRODUCTS_PRICE_UP_1#172	Цена продажи переработанных продуктов животноводства повышается на 5%.	Processed animal product sales price +5%
+SKILL_NODE_VILLAGER_EXCHANGE_1#116	Дружба с жителями	Befriending Finesse
+SKILL_NODE_VILLAGER_EXCHANGE_1#172	Симпатия жителей растёт быстрее.	Gain villager affection more easily
+SKILL_NODE_MINE_DROP_PLUS_1#116	Добыча камня	Mining Finesse
+SKILL_NODE_MINE_DROP_PLUS_1#172	При добыче камня получается на 1 камень больше.	Rock mining yield +1
+SKILL_NODE_CROPS_PRICE_UP_1#116	Продажа урожая	Farming Salesmanship
+SKILL_NODE_CROPS_PRICE_UP_1#172	Цена продажи урожая повышается на 5%.	Crop sales price +5%
+SKILL_NODE_CRAFT_OIL_EXTRACTION_MACHINE_LV2#116	Улучшенный маслопресс	Oil Press Mk II
+SKILL_NODE_CRAFT_OIL_EXTRACTION_MACHINE_LV2#172	Изучить изготовление улучшенного маслопресса.	Learn to make improved Oil Presses
+SKILL_NODE_CRAFT_BREWING_BARREL_LV2#116	Улучшенная бродильная бочка	Brewing Barrel Mk II
+SKILL_NODE_CRAFT_BREWING_BARREL_LV2#172	Изучить изготовление улучшенной бродильной бочки.	Learn to make improved Brewing Barrels
+SKILL_NODE_WOOD_DROP_PLUS_1#116	Рубка деревьев	Logging Finesse
+SKILL_NODE_WOOD_DROP_PLUS_1#172	При рубке деревьев получается на 1 единицу древесины больше.	Tree chopping yield +1
+SKILL_NODE_HUNTING_PRICE_UP_1#116	Продажа добычи	Hunting Salesmanship
+SKILL_NODE_HUNTING_PRICE_UP_1#172	Цена продажи наград за охоту повышается на 5%.	Hunting reward sales price +5%
+SKILL_NODE_FISH_PRICE_UP_2#116	Продажа рыбы +	Fish Shipping Technique+
+SKILL_NODE_FISH_PRICE_UP_2#172	Цена продажи рыбы повышается на 10%.	Fish sales price +10%
+SKILL_NODE_CROPS_PROCESSED_PRODUCTS_PRICE_UP_2#116	Продажа переработанного урожая +	Processing Salesmanship+ (C)
+SKILL_NODE_CROPS_PROCESSED_PRODUCTS_PRICE_UP_2#172	Цена продажи продуктов переработки урожая повышается на 10%.	Processed crop product sales price +10%
+SKILL_NODE_LIVESTOCK_LOVERATE_UP_2#116	Дружба с животными +	Domestication Finesse+
+SKILL_NODE_LIVESTOCK_LOVERATE_UP_2#172	Привязанность животных растёт ещё быстрее.	Gain animal affection even more easily
+SKILL_NODE_CONNECT_CHEST#116	Связанные сундуки	Linked Storage Chests
+SKILL_NODE_CONNECT_CHEST#172	Можно перемещать вещи между несколькими сундуками.	Learn to move items between storage chests
+SKILL_NODE_JEWELRY_DROP_PLUS_1#116	Продажа драгоценных камней	Gemstone Salesmanship
+SKILL_NODE_JEWELRY_DROP_PLUS_1#172	Цена продажи драгоценных камней повышается на 5%.	Gemstone sales price +5%
+SKILL_NODE_CROPS_PRICE_UP_2#116	Продажа урожая +	Farming Salesmanship+
+SKILL_NODE_CROPS_PRICE_UP_2#172	Цена продажи урожая повышается на 10%.	Crop sales price +10%
+SKILL_NODE_LIVESTOCK_PRODUCTS_PRICE_UP_2#116	Продажа продуктов животноводства +	Ranching Salesmanship+
+SKILL_NODE_LIVESTOCK_PRODUCTS_PRICE_UP_2#172	Цена продажи продуктов животноводства повышается на 10%.	Animal product sales price +10%
+SKILL_NODE_CRAFT_SPRINKLER_MIDDLE#116	Обычный дождеватель	Normal Sprinkler
+SKILL_NODE_CRAFT_SPRINKLER_MIDDLE#172	Изучить изготовление обычного дождевателя.	Learn to make Normal Sprinklers
+SKILL_NODE_CRAFT_SPRINKLING_BAIT_WHITE#116	Белая прикормка	White Fishing Bait
+SKILL_NODE_CRAFT_SPRINKLING_BAIT_WHITE#172	Изучить изготовление белой прикормки.	Learn to make White Fishing Bait
+SKILL_NODE_WOOD_DROP_PLUS_2#116	Рубка деревьев +	Logging Finesse+
+SKILL_NODE_WOOD_DROP_PLUS_2#172	При рубке деревьев получается на 2 единицы древесины больше.	Tree chopping yield +2
+SKILL_NODE_VILLAGER_EXCHANGE_2#116	Дружба с жителями +	Befriending Finesse+
+SKILL_NODE_VILLAGER_EXCHANGE_2#172	Симпатия жителей растёт ещё быстрее.	Gain villager affection even more easily
+SKILL_NODE_MINE_APPEARANCE_UP_2#116	Поиск рудных жил +	Prospecting Finesse+
+SKILL_NODE_MINE_APPEARANCE_UP_2#172	Вероятность найти рудную жилу в каменоломне повышается на 5%.	Chance of finding quarry deposits +5%
+SKILL_NODE_CRAFT_AGUNG_BARREL_LV2#116	Улучшенная бочка для выдержки	Aging Barrel Mk II
+SKILL_NODE_CRAFT_AGUNG_BARREL_LV2#172	Изучить изготовление улучшенной бочки для выдержки.	Learn to make improved Aging Barrels
+SKILL_NODE_HUNTING_PRICE_UP_2#116	Продажа добычи +	Hunting Salesmanship+
+SKILL_NODE_HUNTING_PRICE_UP_2#172	Цена продажи наград за охоту повышается на 10%.	Hunting reward sales price +10%
+SKILL_NODE_JEWELRY_DROP_PLUS_2#116	Продажа драгоценных камней +	Gemstone Salesmanship+
+SKILL_NODE_JEWELRY_DROP_PLUS_2#172	Цена продажи драгоценных камней повышается на 10%.	Gemstone sales price +10%
+SKILL_NODE_LIVESTOCK_PROCESSED_PRODUCTS_PRICE_UP_2#116	Продажа переработанных продуктов животноводства +	Processing Salesmanship+ (AP)
+SKILL_NODE_LIVESTOCK_PROCESSED_PRODUCTS_PRICE_UP_2#172	Цена продажи переработанных продуктов животноводства повышается на 10%.	Processed animal product sale price +10%
+SKILL_NODE_CRAFT_SPRINKLER_LARGE#116	Усиленный дождеватель	Upgraded Sprinkler
+SKILL_NODE_CRAFT_SPRINKLER_LARGE#172	Изучить изготовление усиленного дождевателя.	Learn to make Upgraded Sprinklers
+SKILL_NODE_MINE_DROP_PLUS_2#116	Добыча камня +	Mining Finesse+
+SKILL_NODE_MINE_DROP_PLUS_2#172	При добыче камня получается на 2 камня больше.	Rock mining yield +2
+SKILL_NODE_HARVEST_SICKLE#116	Улучшение серпа	Upgraded Sickle
+SKILL_NODE_HARVEST_SICKLE#172	Позволяет собирать урожай серпом.	Learn how to harvest crops with a sickle

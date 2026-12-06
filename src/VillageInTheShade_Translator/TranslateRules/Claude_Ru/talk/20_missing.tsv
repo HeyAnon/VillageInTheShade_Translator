@@ -1,0 +1,708 @@
+# talk.dat: реплики, отсутствующие в пакете Village_RU (дни рождения и др.)
+@table talk
+@slot en
+TALK_ID_10_0201_015_02#1292	Чем сильнее пытаешься осмыслить обычаи	The more you try to make sense of customs and
+TALK_ID_10_0201_015_02#1356	и традиции, тем дальше от тебя	traditions, the further away their actual meaning
+TALK_ID_10_0201_015_02#1420	уходит их истинный смысл...	gets...
+TALK_ID_10_0201_015_02#1652	Такова неизбежная плата за ту жизнь, которой мы	This is a necessary price of the lives we lead here. And
+TALK_ID_10_0201_015_02#1716	живём здесь. Да и невелика цена за ещё одно	a small one to pay for seeing another morning. Besides,
+TALK_ID_10_0201_015_02#1780	утро. К тому же настоящий обряд ещё впереди.	the real ritual's yet to come.
+TALK_ID_10_0201_015_02#2096	Конечно, конечно...	Of course, of course...
+TALK_ID_10_0201_017_03#892	Разве я не говорила, что загляну к тебе домой,	Did I or did I not already tell you that I'll come by
+TALK_ID_10_0201_017_03#956	как только будет готова моя особая просьба?	your house once my special request is ready?
+TALK_ID_10_0201_017_03#1188	Если тебе так не терпится, то... Я была занята	If you're that impatient, let's see... I've been busy
+TALK_ID_10_0201_017_03#1252	медосмотрами и подготовкой ко дню ухода за могилами,	with the medical exams and preparing for gravetending
+TALK_ID_10_0201_017_03#1316	так что заходи, когда всё закончится.	day so check in after all that's done.
+TALK_ID_10_0201_017_03#1548	Если тебе всё равно нечем заняться,	If you've truly nothing else to do in the meantime,
+TALK_ID_10_0201_017_03#1612	почему бы не провести время с остальными	then why not spend your time with the others in the
+TALK_ID_10_0201_017_03#1676	жителями деревни, пока ждёшь?	village while you wait?
+TALK_ID_10_0301_002_14#2056	Но деревенская библиотека закрыта,	But the village library is closed, see? And Rin's the
+TALK_ID_10_0301_002_14#2120	понимаешь? А ключ у Рин.	one in charge of the key.
+TALK_ID_10_0301_002_14#2352	У меня тут кое-что подвернулось, так что сходи	Somethin' just came up on my end, so could ya go
+TALK_ID_10_0301_002_14#2416	к ней и возьми у неё ключ для меня, ладно?	and borrow it off her for me?
+TALK_ID_10_0301_006_13#576	Будет скверно, если тот человек скоро	It'll be troublesome if that man doesn't regain
+TALK_ID_10_0301_006_13#640	не придёт в себя... Нам ведь	consciousness soon... There's much that we'll
+TALK_ID_10_0301_006_13#704	ещё многое нужно ему объяснить.	need to explain going forward, after all.
+TALK_ID_10_0301_006_13#852	Чтобы привести его в чувство как можно скорее, я	In order to jolt him awake as soon as possible,
+TALK_ID_10_0301_006_13#916	хочу попросить Хасуми приготовить <strong>нюхательную соль</strong>,	I'm thinking of having Hasumi make some
+TALK_ID_10_0301_006_13#980	чтобы поднести ему к носу.	<strong>smelling salts</strong> to wave under his nose.
+TALK_ID_10_0301_006_13#1212	Для этого мне нужно, чтобы ты помог	To that end, I'd like you to gather part
+TALK_ID_10_0301_006_13#1276	собрать часть ингредиентов.	of the ingredients.
+TALK_ID_10_0301_006_13#1572	А что именно... Дай подумать... Двух банок <strong>кислого древесного сока</strong>,	As for what in particular... Let me see...
+TALK_ID_10_0301_006_13#1636	пожалуй, хватит.	Two jars of <strong>sour tree sap</strong> ought to be enough.
+TALK_ID_10_0301_006_13#1868	Вот такой сок я имею	This here is the kind I'm referring to.
+TALK_ID_10_0301_006_13#1932	в виду. Бери.	Go on. Take it.
+TALK_ID_10_0403_048_06#956	Я точно помню, что Йо повязала ленточку на ту самую козу...	I'm positive that Yoh put a ribbon on that one goat...
+TALK_ID_10_0403_056_10#1400	Что ж, так или иначе, ты выглядишь бодрой.	Well, either way, ya look rejuvenated.
+TALK_ID_10_0403_056_10#1716	Рин, по-моему, ты забыла сказать мне одну	Rin, I think you've forgotten something you need
+TALK_ID_10_0403_056_10#1780	вещь. Она начинается на «спа», а заканчивается	to say to me. It begins with "thank" and ends
+TALK_ID_10_0403_056_10#1844	на «сибо». Ну-ка, соедини их, и...	with "you." Now, put that together and...
+TALK_ID_10_0501_126_05#768	Просьба...?	A...favor...?
+TALK_ID_10_0501_126_05#1000	Я прошу тебя забрать Йо...	I want you to take Yoh...
+TALK_ID_10_0501_126_05#1064	и бежать отсюда.	and run away from here.
+TALK_ID_10_0501_126_05#1212	Забери её и беги куда-нибудь в безопасное	Take her and run somewhere safe...
+TALK_ID_10_0501_126_05#1276	место... Иди в дом старосты деревни...	Go to the village head's house...
+TALK_ID_10_0501_126_05#1508	Ты шутишь, да!? Я же вор!	Y-You're joking, right!? I'm a thief!
+TALK_ID_10_0501_126_05#1572	Я вломился в твой дом!	I broke into your house!
+TALK_ID_10_0501_126_05#1804	...А ещё ты... спаситель этого ребёнка.	...And you're also...this child's savior.
+TALK_ID_10_0501_126_05#2100	...	...
+TALK_ID_10_0501_126_05#2332	Н-ничего... страшного...	I-It's...okay...
+TALK_ID_10_0501_126_05#2480	Тебе... можно измениться... Ты можешь	You...you're allowed to change...
+TALK_ID_10_0501_126_05#2544	стать... хорошим человеком...	You can become...a good person...
+TALK_ID_10_0501_136_11#1252	Значит, это не родители Йо звали её на помощь,	So it wasn't Yoh's parents that were calling her for
+TALK_ID_10_0501_136_11#1316	а эта малышка, запертая в том доме...	help, it was this little one, stuck in that house...
+TALK_ID_10_0503_301_14#724	Не могу больше сидеть и ждать. Надо как можно	I can't sit around and wait any more. I need to work on
+TALK_ID_10_0503_301_14#788	скорее настроить поисковый аппарат.	getting the dowsing machine tuned ASAP.
+TALK_ID_10_0503_301_14#1084	Как только закончу, зайду за тобой	Once it's done, I'll come pick you up at your place.
+TALK_ID_10_0503_301_14#1148	домой. Подожди ещё немного, ладно?	Just wait a little longer, okay?
+TALK_ID_10_0601_003_04#2856	Хорошо. Раз так, постарайся изо всех сил.	Good. If that's the case, then do your very best.
+TALK_ID_10_0601_003_04#3088	Хорошо, я постараюсь.	Okay, I'll do my best.
+TALK_ID_10_0601_003_04#3404	Кстати, не попадался ли тебе в последнее время	By the way, I don't suppose you've seen Zunushi lately,
+TALK_ID_10_0601_003_04#3468	Дзунуси? Я зову, а ответа всё нет...	have you? There's been no response, even when I call...
+TALK_ID_10_0601_003_04#3700	И неизвестно, когда местное божество	And who knows when the local god might go on
+TALK_ID_10_0601_003_04#3764	снова пойдёт вразнос.	another rampage again.
+TALK_ID_10_0601_003_04#4080	Может, владыка Дзунуси истратил всю свою	Maybe Lord Zunushi used up all its power
+TALK_ID_10_0601_003_04#4144	силу, запечатывая местное божество...	when it sealed the local god away...
+TALK_ID_10_0601_003_04#4376	Э-э... все священные сокровища	Um...the sacred treasures
+TALK_ID_10_0601_003_04#4440	найдены, так что...	all got found, so...
+TALK_ID_10_0601_003_04#4588	Так что тебе больше не нужно бояться	So you won't have worry about being
+TALK_ID_10_0601_003_04#4652	нападений каких-либо богов.	attacked by any gods anymore.
+TALK_ID_10_0601_003_04#4968	Ну, это зависит от того, на что эти так называемые	Well, that depends on what those so-called sacred
+TALK_ID_10_0601_003_04#5032	священные сокровища вообще способны...	treasures are actually even capable of...
+TALK_ID_10_0601_003_04#5348	Поразительно, что тебе удалось найти их все, <player>.	It's amazing you were able to find them all, <player>.
+TALK_ID_10_0601_003_04#5412	Теперь осталось придумать, как использовать	Now we just need to figure out how to use them
+TALK_ID_10_0601_003_04#5476	их, чтобы победить местное божество.	to defeat the local god.
+TALK_ID_10_0601_003_04#5708	Ага.	Yeah.
+TALK_ID_10_0601_003_04#6024	Но прежде всего — ферма! Ферма, ладно!?	But before that, the farm! The farm, okay!?
+TALK_ID_10_0601_003_04#6088	Хорошенько за ней следи!	Take good care of it!
+TALK_ID_10_0601_003_04#6320	Ладно, ясно.	Okay, got it.
+TALK_ID_10_0601_003_04#6636	Вот и славно. Увидимся.	Good. See you around.
+TALK_ID_10_0601_003_04#6952	Увидимся, <player>.	See you, <player>.
+TALK_ID_10_0601_014_01#408	Моё желание будет...	My wish will be...
+TALK_ID_10_0602_059_06#472	ТЫ,  НЕСШИЙ  БРЕМЯ	THOU  WHO  HAST  BORNE  THE  WEIGHT
+TALK_ID_10_0602_059_06#536	МНОГИХ  ЖЕЛАНИЙ  И  ПОЛУЧИВШИЙ	OF  MA  NY  WISH  ES  AND  RE  CEIVED
+TALK_ID_10_0602_059_06#600	МНОГОЕ  ВЗАМЕН	MUCH  IN  RE  TURN
+TALK_ID_60_0003_013#1844	Хе-хе... Тогда я помолюсь, чтобы	Heheh... Then, I shall pray you remain free of
+TALK_ID_60_0003_013#1908	тебя не коснулась порча.	corruption.
+TALK_ID_60_0003_031#744	Что ж, это наверняка приведёт тебя к гибели!	Well, it's certain to beget your ruin!
+TALK_ID_60_0003_031#1040	Увы, да будет так...	Alas, so be it...
+TALK_ID_60_0003_031#1104	Ступай осторожно.	Tread carefully, now.
+TALK_ID_60_0010_003#1000	Видишь ли, вместе эти книги рисуют картину выживания	You see, together, these books paint a picture that tell
+TALK_ID_60_0010_003#1064	жителей на этой земле. Как, чтобы жить	of the villagers' survival in this land. How, to live
+TALK_ID_60_0010_003#1128	здесь, им пришлось пойти наперекор богам...	here, they had no choice but to defy the gods...
+TALK_ID_60_0010_003#1276	Это «неповиновение» означало надевать оковы за	This "defiance" entailed bringing shackle upon shackle
+TALK_ID_60_0010_003#1340	оковами и на себя, и на деревню — ещё одно	upon both themselves and the village—another rule,
+TALK_ID_60_0010_003#1404	правило, ещё один обряд, ещё одна жертва...	another ritual, another sacrifice...
+TALK_ID_60_0010_003#1636	Не ошибись — Кагацу — земля, пропитанная кровью,	Make no mistake—Kagatsu is a land steeped in blood,
+TALK_ID_60_0010_003#1700	это ясно как день. Но... даже зная всё это, я всё	plain as day. But...even despite knowing all this, I
+TALK_ID_60_0010_003#1764	равно не могу заставить себя её возненавидеть.	still can't quite bring myself to hate the place.
+TALK_ID_60_0010_003#1996	Желание её жителей сопротивляться, быть может, привело	Its peoples' desire to resist may have yielded many
+TALK_ID_60_0010_003#2060	ко многим сомнительным решениям, но... эта	questionable decisions, sure, but...that foolishness,
+TALK_ID_60_0010_003#2124	глупость, это отчаяние — всё это живая история.	that desperation—all of it is living, breathing history.
+TALK_ID_60_0010_003#2356	Мы и сейчас идём по пути, проложенному теми,	Even now, we continue down the path paved by those
+TALK_ID_60_0010_003#2420	кто был до нас. Поистине, стойкость человечества	before us. Truly, mankind's resilience has never seemed
+TALK_ID_60_0010_003#2484	никогда не казалась такой благородной.	so noble.
+TALK_ID_60_0012_003#768	Я своему слову не изменяю, так	Now, I don't make a habit of goin' back on my word, so I
+TALK_ID_60_0012_003#832	что приготовила всё, как и обещала.	got 'em all ready for ya, like I promised. Can have your
+TALK_ID_60_0012_003#896	Можешь выбирать любое.	pick of 'em and everything.
+TALK_ID_60_0012_003#1044	От тебя нужен всего один овощ.	All you gotta do is give me one of your vegetables. A
+TALK_ID_60_0012_003#1108	Такая сделка? Дураком надо быть,	bargain like that? You'd be a darned fool to pass up, if
+TALK_ID_60_0012_003#1172	чтобы отказаться, по-моему.	y'ask me.
+TALK_ID_60_0012_003#1320	Не забудь в следующий раз, милая.	Better not forget next time, dearie. I'm relyin' on
+TALK_ID_60_0012_003#1384	Я на тебя рассчитываю.	ya here.
+TALK_ID_60_0013_001#1108	Это, может, и неожиданно после такой	Now, this may seem a mite sudden, coming on the tail of
+TALK_ID_60_0013_001#1172	редкой и счастливой встречи,	such a rare and fortuitous meeting, but...might you be
+TALK_ID_60_0013_001#1236	но... не окажешь ли мне услугу?	willin' to do me a favor?
+TALK_ID_60_0013_001#1384	Понимаешь, у меня пятеро сыновей, они едва перебиваются	Y'see, I've got meself five sons who've been eking out a
+TALK_ID_60_0013_001#1448	в болоте, далеко-далеко отсюда.	livin' in a swamp a long ways off yonder.
+TALK_ID_60_0013_001#1596	Совсем ещё малыши, а бедняжкам	Little more than tykes, they are, and yet the poor
+TALK_ID_60_0013_001#1660	нечем набить животы. Целыми днями	things ain't got enough to fill their bellies. Spend
+TALK_ID_60_0013_001#1724	плачут, огурцов просят.	most of the day crying for cucumbers, they do.
+TALK_ID_60_0013_001#1872	А если нам, каппа, не достаётся огурцов,	And if we kappa don't get our cucumbers, well, we just
+TALK_ID_60_0013_001#1936	у нас и сил ни на что не остаётся.	can't muster up the sinew to do much of anything.
+TALK_ID_60_0013_001#2084	Так вот — раз уж ты работаешь на грядках, не уделишь	So, say—if you're workin' the fields, might you spare
+TALK_ID_60_0013_001#2148	ли тридцать огурцов моим бедным малышам?	about thirty cucumbers for me poor youngins?
+TALK_ID_60_0013_001#2360	Тридцать огурцов для тебя пустяк, да? Просто	Thirty's nothin' to you, right? Just do your farmwork
+TALK_ID_60_0013_001#2424	занимайся своей фермой, как обычно, и не успеешь	all regular-like, and you'll have heaps upon heaps
+TALK_ID_60_0013_001#2488	оглянуться, как их будут целые горы.	before you know it.
+TALK_ID_60_0013_001#2636	Без награды за труды ты, конечно, не останешься.	Your toil won't leave you empty-handed, o' course. After
+TALK_ID_60_0013_001#2700	Мы, каппа, существа с принципами.	all, we kappa are principled creatures.
+TALK_ID_60_0013_001#2912	Негоже мне наживать врагов среди молодёжи, да	Wouldn't do to go makin' an enemy of you young folk
+TALK_ID_60_0013_001#2976	ещё в мои годы. Вы — чуть ли не единственные,	neither, with how I've been gettin' on in years. Y'all
+TALK_ID_60_0013_001#3040	на кого я могу положиться на старости лет.	are about the only ones I can rely on in me old age.
+TALK_ID_60_0013_001#3188	Так что скажешь? Поможешь	Anyway, how about it? Mind lendin' me a hand,
+TALK_ID_60_0013_001#3252	мне, малыш?	little 'un?
+TALK_ID_60_0013_011#472	не придётся больше голодать...	know a full belly once more...
+TALK_ID_60_0014_003#896	Что ж, буду ждать.	Well, I'll be waiting.
+TALK_ID_60_0015_001#1512	Сам поймать, говоришь? Я не	Go catch them myself, you say?
+TALK_ID_60_0015_001#1576	могу, глупенький. Это испортит	Well, I can't do that, silly.
+TALK_ID_60_0015_001#1640	мою прекрасную шубку.	It'd ruin my beautiful coat.
+TALK_ID_60_0015_001#1788	Конечно, я могла бы стащить их в человеческой	I could always snatch them from a human shop,
+TALK_ID_60_0015_001#1852	лавке... но если слишком	of course...but if I were to grow too cocky,
+TALK_ID_60_0015_001#1916	обнаглею, меня могут и поколотить.	I may well earn myself a beating.
+TALK_ID_60_0015_001#2064	Поэтому я прошу тебя собрать их вместо	That's why I'd like to ask you to gather them
+TALK_ID_60_0015_001#2128	меня! И не волнуйся — я намерена	for me in my stead! And not to worry—I fully
+TALK_ID_60_0015_001#2192	наградить тебя за труды.	intend to reward you for your efforts.
+TALK_ID_60_0015_001#2340	Видишь ли, у меня накопилось немало блестящих	You see, I've gathered my fair share of shiny things.
+TALK_ID_60_0015_001#2404	вещиц. Так что скажешь, давай обменяемся?	So, what say we broker an exchange?
+TALK_ID_60_0015_001#2616	Вы, люди, куда больше меня любите	After all, you humans are far more interested in
+TALK_ID_60_0015_001#2680	собирать такие вещи, не так ли?	collecting such objects than I am, aren't you?
+TALK_ID_60_0015_001#2828	Значит, договорились? Я	So, it's a done deal then, no?
+TALK_ID_60_0015_001#2892	на тебя рассчитываю.	I'll be counting on you.
+TALK_ID_70_0020_007_05#1508	И то, как эти люди навязывают тебе все свои глупые	And the way these people force all their stupid rules
+TALK_ID_70_0020_007_05#1572	правила и обычаи... Ух, меня так от этого тошнит.	and customs on you... Ugh, I'm just so sick of it.
+TALK_ID_70_0020_007_05#1868	...Но хуже всего то, что, похоже,	...But, what's worse is that I'm apparently the only one
+TALK_ID_70_0020_007_05#1932	так думаю только я.	who feels this way.
+TALK_ID_70_0060_004_06#660	Что!? Н-нет, но... ты же говорила, что	Huh!? N-No, but...you said I was the one who broke it
+TALK_ID_70_0060_004_06#724	в тот раз это я сломала, разве нет?	back then, right?
+TALK_ID_70_0060_004_06#1020	Вот я и решила, что надо починить. Но я не очень-то	So I figured I should fix it. But I mean, I'm not really
+TALK_ID_70_0060_004_06#1084	умею чинить, а <player> как раз нужно было поручение...	all that good at repairing things, and, well, <player>
+TALK_ID_70_0060_004_06#1148	в общем, я просто попросила это сделать.	needed an errand, so...I just had them do it.
+TALK_ID_70_0060_004_06#1464	...Понятно.	...I see.
+TALK_ID_70_0060_004_06#1696	Кстати, разве у тебя сейчас не	Anyway, aren't you supposed to be in the middle
+TALK_ID_70_0060_004_06#1760	должна быть работа, Комако?	of a job right now, Komako?
+TALK_ID_70_0060_004_06#2076	А, точно...	Oh, right...
+TALK_ID_70_0070_004_08#2036	Но, по крайней мере, поход туда был не совсем	But hey, at least your trip there wasn't a total waste,
+TALK_ID_70_0070_004_08#2100	зря, верно? Благодаря этой руде работа над	right? With the ore you brought me, I've actually been
+TALK_ID_70_0070_004_08#2164	моим малышом заметно сдвинулась с места.	able to make some pretty good progress on my li'l guy.
+TALK_ID_70_0070_004_08#2396	...О! Совсем вылетело из головы, зачем	...Oh! Almost forgot why I asked you to drop by
+TALK_ID_70_0070_004_08#2460	я тебя звал, — твоя награда!	in the first place—your reward!
+TALK_ID_70_0080_001_03#512	Можно попросить тебя кое-что доставить?	Can I ask you to make a delivery?
+TALK_ID_70_0090_001_01#956	Тем не менее мне трудно поверить, что	Be that as it may, I find it difficult to believe
+TALK_ID_70_0090_001_01#1020	дитя столь малого роста способно сделать	a child of such meager stature might be capable
+TALK_ID_70_0090_001_01#1084	хоть что-то полезное для меня...	of accomplishing anything of actual use to me...
+TALK_ID_70_0090_001_01#1232	Не говоря уже о моём положении секретаря	And that's to say nothing of my position as secretary to
+TALK_ID_70_0090_001_01#1296	старосты. Не пристало доверять столь	the village head. After all, it wouldn't do to entrust
+TALK_ID_70_0090_001_01#1360	важные дела какому-то сопляку...	duties of such import to a mere whelp...
+TALK_ID_70_0090_001_01#1592	Да. Вот так. Мне попросту нечего	Yes, well, there you have it. I've simply nothing
+TALK_ID_70_0090_001_01#1656	поручить тебе в помощь.	for you to assist with.
+TALK_ID_70_0090_003_00#408	Нужно будет вернуться с одной.	I should come back with one.
+TALK_ID_70_0090_003_04#640	Честно говоря, мне непросто оправиться	I'm having a bit of trouble recovering from the shock
+TALK_ID_70_0090_003_04#704	от потрясения. Хотя уверен, что детское	of it all, to be frank. Though I'm sure it's nothing
+TALK_ID_70_0090_003_04#768	подаяние тут вполне поможет.	a child's almsgiving can't mend.
+TALK_ID_70_0110_001_11#680	Ого...	Wow...
+TALK_ID_70_0110_001_11#996	Всё дело в наживке. Без неё	Bait's what makes the difference, really. Otherwise,
+TALK_ID_70_0110_001_11#1060	мы бы тут простояли до заката.	we'd be stuck standing here till the sun went down.
+TALK_ID_70_0110_001_11#1124	Вот, возьми немного.	Here, take some.
+TALK_ID_70_0120_001_03#2100	Пяти, думаю, будет достаточно.	Just five should be enough, I think.
+TALK_ID_70_0120_001_03#2332	Как же хорошо, что ты мне помогаешь.	Boy, am I glad you're here to help. After all, you're
+TALK_ID_70_0120_001_03#2396	Ты ведь, наверное, лучше	probably more used to navigating these mountains than
+TALK_ID_70_0120_001_03#2460	меня знаешь эти горы, да?	I am, aren't you?
+TALK_ID_70_0120_001_03#2692	К тому же пчёлы не станут нападать на ребёнка,	Plus, it's not like bees would attack a kid, right?
+TALK_ID_70_0120_001_03#2756	верно? Ну, давай, <player>, принеси	Okay, get out there and bring home the bees, <player>!
+TALK_ID_70_0120_001_03#2820	пчёл! Помни, я на тебя рассчитываю!	Remember, I'm counting on you!
+TALK_ID_70_0140_005_02#1020	Правда ведь, Хасуми?	Isn't that right, Hasumi?
+TALK_ID_70_1002_001_00#660	Один раунд — 500 иен, знаешь ли.	It's 500 yen a round, y'know. Sure you're up for the
+TALK_ID_70_1002_001_00#724	Ты точно хочешь рискнуть?	challenge?
+TALK_ID_70_1002_001_00#936	Да	Yes
+TALK_ID_70_1002_001_00#1000	Нет	No
+TALK_ID_70_2030_006_06#660	Тебе стало чуть менее одиноко? То, что	You feelin' a little less lonely now?
+TALK_ID_70_2030_006_06#724	мы сделали, было к лучшему, да...?	What we did was all for the best, wasn't it...?
+TALK_ID_70_2030_006_06#1020	Кодама, ты умерла вместо меня... Я знал, что	Kodama, you died in my place... I knew the local god had
+TALK_ID_70_2030_006_06#1084	местное божество держит тебя в плену, а всё	you trapped, and yet I still couldn't do a damn thing
+TALK_ID_70_2030_006_06#1148	равно ничего не смог для тебя сделать...	for you...
+TALK_ID_70_2030_006_06#1296	Нет... Вместо этого я прятался за правилами	No... Instead, I hid behind the village's rules,
+TALK_ID_70_2030_006_06#1360	деревни, прикрывался ими,	used them as an excuse to complain about the hand
+TALK_ID_70_2030_006_06#1424	чтобы жаловаться на нашу участь...	we were dealt...
+TALK_ID_70_2030_006_07#640	Прошу... Прости своего старшего	Please... Forgive your big brother, Kodama...
+TALK_ID_70_2030_006_07#704	брата, Кодама... Прости меня...	Forgive me...
+TALK_ID_70_2030_006_22#724	И в конце концов они даже вернули тебе твоё тело...	And in the end, they even returned your body to you...
+TALK_ID_70_2030_006_22#788	Всё это время, что они провели здесь,	All the time they spent here, and they gave you your
+TALK_ID_70_2030_006_22#852	и они вернули тебе жизнь без лишних слов...	life back without so much as a fuss...
+TALK_ID_70_2030_006_22#1084	Что... что ты об этом думаешь, а...?	What... What do you make of that, huh...?
+TALK_ID_70_2030_006_22#1148	Ты что-нибудь чувствуешь?	Does it make you feel anything?
+TALK_ID_70_2050_004_09#4836	Рин... Что с тобой случилось?	Rin... What on earth happened to you?
+TALK_ID_70_2050_004_09#5216	Я умею признавать свои недостатки, понятно!?	I'm a woman who can reflect on her shortcomings, okay!?
+TALK_ID_70_2050_004_09#5280	Я решила полагаться на вас	I decided I should rely on you all in order to become
+TALK_ID_70_2050_004_09#5344	всех, чтобы стать лучшим старостой!	a better village head!
+TALK_ID_70_2050_004_09#5576	Не стесняйтесь. Скажите мне своё честное мнение.	No need to hold back. Tell me your honest opinions.
+TALK_ID_70_2050_004_09#5956	Ах так? Ну тогда я скажу.	Oh yeah? Well then, I'll go ahead and say it.
+TALK_ID_70_2080_002_06#2180	Ну, единственное, за что я тебя похвалю, — закуски к выпивке.	Well, only thing I'll salute you for is the bar food.
+TALK_ID_70_2080_002_06#2244	Но если это всё, чему тебя научили десять лет	But if that's all ten years of cooking's done for you,
+TALK_ID_70_2080_002_06#2308	готовки, до прежних хозяев тебе никогда не дорасти.	you'll never be as good as the last owners.
+TALK_ID_70_2080_002_06#2624	Ты так и не научился думать,	You never quite learned to think before you speak,
+TALK_ID_70_2080_002_06#2688	прежде чем говорить, да...?	did you...?
+TALK_ID_70_2080_002_06#2920	А знаешь что? Раз ты так, я тебе больше	Y'know what? If that's how you're going to be, I'm
+TALK_ID_70_2080_002_06#2984	не наливаю — навсегда. С сегодняшнего	cutting you off—for good. As of today, Kisuke's days of
+TALK_ID_70_2080_002_06#3048	дня Кисукэ пить больше не будет.	drinking are officially no more.
+TALK_ID_70_2080_002_06#3364	А? Ты кто такой вообще, старик? Если бы не	Huh? The hell do you think you are, old man? If it
+TALK_ID_70_2080_002_06#3428	мои деньги на выпивку, твоя жалкая забегаловка	wasn't for my booze money, this dinky-ass little diner
+TALK_ID_70_2080_002_06#3492	давно превратилась бы в город-призрак.	of yours would be a freakin' ghost town.
+TALK_ID_70_2080_002_06#3808	Ух, да вы можете хоть раз успокоиться? Честное	Ugh, would you guys just chill for once? I swear, all
+TALK_ID_70_2080_002_06#3872	слово, эти склоки убьют мне весь кайф...	this beef's gonna kill my freakin' buzz...
+TALK_ID_70_2080_003_03_01#936	Но раз он всё ещё держится, позволь угостить	But since it's still going strong, let me go ahead and
+TALK_ID_70_2080_003_03_01#1000	тебя ещё и фруктами на десерт.	give you some fruit for dessert too.
+TALK_ID_70_2080_003_03_01#1232	Хотя, если честно, это просто остатки	Though they're really just some leftovers from our
+TALK_ID_70_2080_003_03_01#1296	из нашей кладовой. Пропадут,	pantry, if I'm being honest. They'll go bad if nobody
+TALK_ID_70_2080_003_03_01#1360	если их никто не съест...	eats 'em...
+TALK_ID_70_2080_005_10#828	Мы заказали это из-за пределов деревни. В благодарность	We had it ordered from outside the village. As thanks
+TALK_ID_70_2080_005_10#892	за всё, что ты делаешь, наверное.	for everything you do, I guess.
+TALK_ID_70_2110_001_08#936	Ладно. Надо быть особенно осторожным...	All right. Gotta make sure I'm extra careful...
+TALK_ID_70_2110_001_08#1168	...К тому же я обещал не мешать	...Plus, I promised I wouldn't be in your way for too
+TALK_ID_70_2110_001_08#1232	вам слишком долго, верно?	long, didn't I?
+TALK_ID_70_2110_001_08#1464	Верно. Ещё пару раз поглажу животик	Right. Just a few more belly pats and I'll leave you
+TALK_ID_70_2110_001_08#1528	— и оставлю вас в покое.	guys alone.
+TALK_ID_70_2110_005_13#1252	Тем не менее моя мысль остаётся	That said though, my point still stands. From now on,
+TALK_ID_70_2110_005_13#1316	в силе. Отныне следи за тем, что	you've got to be mindful about what you're bringing
+TALK_ID_70_2110_005_13#1380	приносишь в дом, Йо. Хорошо?	inside the house, Yoh. All right?
+TALK_ID_70_2110_005_13#1696	...Хорошо, буду. Обещаю.	...Okay, I will. Promise.
+TALK_ID_70_2110_006_11#936	...Думаю, дядя Ро тоже бы обрадовался.	...I bet it'd make Uncle Ro happy, too.
+TALK_ID_70_2140_001_03#2312	Поэтому я стараюсь заговаривать с ними, как	So I make it a point to make small talk with them, like
+TALK_ID_70_2140_001_03#2376	только что на твоих глазах, и между делом	you just saw me doing, and slip in questions about any
+TALK_ID_70_2140_001_03#2440	спрашиваю об изменениях в их самочувствии.	changes to their physical health.
+TALK_ID_70_2140_001_03#2672	Вот такова моя роль в этой деревне...	That's my role in this village, you see...
+TALK_ID_70_2140_001_03#2968	Послушай, <player>: травяная медицина отличается	Listen to me, <player>: herbal medicine is different
+TALK_ID_70_2140_001_03#3032	от обычной. Не стоит полагаться на	from regular medicine. You shouldn't rely on it as your
+TALK_ID_70_2140_001_03#3096	неё как на единственный способ лечения.	only source of healing.
+TALK_ID_70_2140_001_03#3244	Самое важное — прислушиваться к	The most important thing is that you pay attention to
+TALK_ID_70_2140_001_03#3308	состоянию своего тела и духа.	the state of your body and mind.
+TALK_ID_70_2140_001_03#3520	Ты ведь знаешь их лучше всех. Ты первым сможешь заметить	You know them best, after all. You're in the best
+TALK_ID_70_2140_001_03#3584	любую проблему сразу, как она появится.	position to notice any problems as soon as they appear.
+TALK_ID_70_2140_001_03#3880	Поэтому, как только что-то покажется хоть	So whenever anything seems even a little off, please
+TALK_ID_70_2140_001_03#3944	немного неладным, сразу приходи ко мне.	come see me right away.
+TALK_ID_70_2150_002_08#704	не вздумай тайком брать себе, ладно?	sneaking any for yourself, okay?
+TALK_ID_90_3001_001_01#448	А, здравствуй, <player>. Не	Ah, hello <player>.
+TALK_ID_90_3001_001_01#512	ожидала увидеть тебя здесь.	I didn't expect to run into you here.
+TALK_ID_90_3001_001_01#828	Вообще-то это я их позвала. У	I called them here, actually. I have something urgent I
+TALK_ID_90_3001_001_01#892	меня к ним срочный разговор.	need to speak with them about.
+TALK_ID_90_3001_001_02#280	Э, срочный...? Что-то случилось?	Huh, urgent...? Is there some emergency?
+TALK_ID_90_3001_001_02#492	Э-э, а мне можно здесь быть? Может, мне уйти?	Um, is it okay that I'm here? Should I leave?
+TALK_ID_90_3001_001_02#872	Нет, можешь послушать. Это важная	No, you can listen in. This is important
+TALK_ID_90_3001_001_02#936	новость для всех в деревне.	information for everyone in the village.
+TALK_ID_90_3001_001_02#1252	Да...? Н-ну ладно... Интересно,	It is...? O-Okay, then...
+TALK_ID_90_3001_001_02#1316	о чём речь...	I wonder what it's about...
+TALK_ID_90_3001_001_03#364	Итак, <player>. Прошло уже больше	So, <player>. It's been over a year
+TALK_ID_90_3001_001_03#428	года, как ты здесь, верно?	since you came here now, hasn't it?
+TALK_ID_90_3001_001_03#724	Ты подружился со всеми и многое узнал	You've become friends with everyone and learned quite
+TALK_ID_90_3001_001_03#788	о нашей личной жизни, так?	a bit about all our personal lives by now, no?
+TALK_ID_90_3001_001_03#1020	Но недавно мне пришла в голову мысль...	But recently, a thought occurred to me...
+TALK_ID_90_3001_001_03#1084	Ты так хорошо узнал всех нас,	You've gotten to know all of us so well,
+TALK_ID_90_3001_001_03#1148	а мы о тебе почти ничего не знаем.	but we barely know a thing about you.
+TALK_ID_90_3001_001_03#1464	О... и правда... Я тоже, пожалуй,	Oh...that's true... I don't think I actually know all
+TALK_ID_90_3001_001_03#1528	не так много знаю о <player>.	that much about <player> either.
+TALK_ID_90_3001_001_03#1908	Тебе стоит научиться больше заявлять о себе.	You really should learn to assert yourself more.
+TALK_ID_90_3001_001_03#2140	Так вот, сегодня, для начала, расскажи	So today, as a first step, I want you to tell me your
+TALK_ID_90_3001_001_03#2204	мне свой день рождения!	birthday!
+TALK_ID_90_3001_001_03#2520	А! Это и правда важные сведения, да?	Ah! That really is important information, huh?
+TALK_ID_90_3001_001_04#280	В прошлом году мы не смогли его отметить, но	We couldn't celebrate it last year, but I'm sure
+TALK_ID_90_3001_001_04#344	уверена, что в деревне все захотят узнать.	everyone in the village would want to know.
+TALK_ID_90_3001_001_04#724	Тебе ведь нечего скрывать, правда? Ну	Surely you don't have any reason to hide it, do you?
+TALK_ID_90_3001_001_04#788	же. Назови нам свой день рождения.	Come on, now. Tell us your birthday.
+TALK_ID_90_3001_001_04#936	Ну я не	Okay
+TALK_ID_90_3001_001_04#1000	знаю...	I dunno...
+TALK_ID_90_3001_001_05#364	Отлично. Рада, что ты не скрываешь.	Excellent. I'm glad you're not hiding it.
+TALK_ID_90_3001_001_05#660	Ну так что? Когда он?	Well? When is it?
+TALK_ID_90_3001_001_06_01#364	...Что? Ты не знаешь...?	...Huh? You don't know it...?
+TALK_ID_90_3001_001_06_01#744	А, точно... У <player> нет воспоминаний	Oh, that's right... <player> doesn't have any
+TALK_ID_90_3001_001_06_01#808	о том, что было до приезда сюда...	memories from before they came here...
+TALK_ID_90_3001_001_06_01#1104	Если не знаешь, откуда пришёл, где	If they don't even know where they came from,
+TALK_ID_90_3001_001_06_01#1168	уж помнить день рождения...	there's no way they'd remember their birthday...
+TALK_ID_90_3001_001_06_01#1548	Хм... вот это проблема. Даже если все хотят отпраздновать,	Hmm...this is a problem. Even if everyone wants to
+TALK_ID_90_3001_001_06_01#1612	без даты как-то не получится...	celebrate, we can't really do so without a date...
+TALK_ID_90_3001_001_06_01#1908	...Что ж! Если не знаешь, когда твой день	...Well, then! If you don't know when your birthday is,
+TALK_ID_90_3001_001_06_01#1972	рождения, просто выбери его сам.	simply pick one for yourself.
+TALK_ID_90_3001_001_06_02#280	Что!? Разве так можно? Можно просто	Huh!? Is that really okay? Can you just
+TALK_ID_90_3001_001_06_02#344	выбрать себе день рождения?	pick your own birthday like that?
+TALK_ID_90_3001_001_06_03#280	Ну, раз <player> не знает, что нам ещё	Well, if they don't know, then what other choice
+TALK_ID_90_3001_001_06_03#344	остаётся? Если у <player> вообще нет	do we have? If they don't have a birthday at all,
+TALK_ID_90_3001_001_06_03#408	дня рождения, мы все в затруднении.	then we're all in a bind.
+TALK_ID_90_3001_001_06_03#724	Д-да... верно. Было бы слишком грустно,	Y-Yeah...you're right. It'd be too sad if they didn't
+TALK_ID_90_3001_001_06_03#788	если бы дня рождения не было совсем...	have a birthday at all...
+TALK_ID_90_3001_001_06_04#364	Давай, <player>! Выбирай день рождения прямо сейчас! С сегодняшнего	Come on, <player>! Pick a birthday right now!
+TALK_ID_90_3001_001_06_04#428	дня именно в этот день мы все будем тебя поздравлять!	From today on, that'll be the day we all celebrate you!
+TALK_ID_90_3001_001_07#448	Ага! Значит, день рождения <player> — <tmpstr>!	Aha! So <tmpstr> is <player>'s birthday!
+TALK_ID_90_3001_001_07#680	Раньше мы не могли, но теперь будем	We couldn't do it before, but starting now, we're gonna
+TALK_ID_90_3001_001_07#744	отмечать его каждый год!	celebrate it every year!
+TALK_ID_90_3001_001_07#1060	Я сообщу всем в деревне. Возможно, в день праздника	I'll let everyone in the village know. You might even
+TALK_ID_90_3001_001_07#1124	тебе даже подарят подарок-другой.	get a present or two when the big day arrives.
+TALK_ID_90_3001_001_07#1420	Впрочем... не так-то просто помнить	That said...it is a bit difficult to remember the
+TALK_ID_90_3001_001_07#1484	дни рождения людей, с которыми	birthdays of people you're not all that close with,
+TALK_ID_90_3001_001_07#1548	не слишком близок, правда?	isn't it?
+TALK_ID_90_3001_001_07#1780	Так что до дня рождения заведи	So, before your birthday arrives, you'd better make sure
+TALK_ID_90_3001_001_07#1844	хороших друзей, которые не забудут	you make some good friends who'll remember to get you
+TALK_ID_90_3001_001_07#1908	подарить тебе подарок!	a gift!
+TALK_ID_90_3001_001_07#2224	Н-не знаю, правильно ли заводить друзей	I-I don't know if making friends in order to get more
+TALK_ID_90_3001_001_07#2288	ради подарков на день рождения...	birthday presents is the right reason to do it...
+TALK_ID_90_3001_001_07#2520	Но уверена, все в деревне будут	But I'm sure everyone in the village would be happy to
+TALK_ID_90_3001_001_07#2584	рады отпраздновать с тобой.	celebrate with you.
+TALK_ID_90_3001_001_07#2900	Что ж, жди своего дня рождения.	Well then, look forward to your birthday.
+TALK_ID_90_3001_001_07#3196	Когда этот день придёт, не стесняйся! Обойди	When the day comes, don't hold back! Go around to
+TALK_ID_90_3001_001_07#3260	всю деревню и говори всем: «Давай подарок!»	everyone in the village and say "Gimme my present!"
+TALK_ID_90_3002_001_02_01#260	О...	Oh...
+TALK_ID_90_3002_001_02_02#260	О...	Oh...
+TALK_ID_90_3002_001_03_01#556	Ты...	You're...
+TALK_ID_90_3002_001_03_01#788	А... понятно.	Ah... I see.
+TALK_ID_90_3002_001_03_02#556	Ты...	You're...
+TALK_ID_90_3002_001_03_02#788	А... понятно.	Ah... I see.
+TALK_ID_90_3002_001_04_01#556	Прости за беспокойство. Зайду в другой раз.	Sorry for the bother. I'll come back another time.
+TALK_ID_90_3002_001_04_02#556	Прости за беспокойство. Зайду в другой раз.	Sorry for the bother. I'll come back another time.
+TALK_ID_BOY_BIRTHDAY_20_112_5000#364	А вот и ты, <player>! Где тебя	There you are, <player>! Where have you been?
+TALK_ID_BOY_BIRTHDAY_20_112_5000#428	носило? Я тебя искал.	I was looking for you.
+TALK_ID_BOY_BIRTHDAY_20_112_5000#724	Сегодня же твой день рождения, да? С днём	Today's your birthday, right?
+TALK_ID_BOY_BIRTHDAY_20_112_5000#788	рождения! Вот, я приготовил тебе подарок!	Happy birthday! Here, I got you a gift!
+TALK_ID_BOY_BIRTHDAY_20_112_5000#1084	Ну, то есть... ничего особенного	Well, I mean...I couldn't really get you anything nice,
+TALK_ID_BOY_BIRTHDAY_20_112_5000#1148	я подарить не смог, но в таких делах	but it's the thought that counts when it comes to stuff
+TALK_ID_BOY_BIRTHDAY_20_112_5000#1212	главное — внимание, верно?	like this, right?
+TALK_ID_BOY_BIRTHDAY_20_112_5000#1444	Это лучший подарок, на какой	This is the best gift I'm able to give.
+TALK_ID_BOY_BIRTHDAY_20_112_5000#1508	я способен. Пока что.	For now, anyway.
+TALK_ID_BOY_BIRTHDAY_20_112_5001#364	Это бутылка для воды! Незаменимая	It's a water bottle! It's a must-have when you're out
+TALK_ID_BOY_BIRTHDAY_20_112_5001#428	вещь, когда выходишь из дома!	and about!
+TALK_ID_BOY_BIRTHDAY_20_112_5001#660	Ты вечно носишься повсюду, вот я и	Since you're always running around everywhere, I wanted
+TALK_ID_BOY_BIRTHDAY_20_112_5001#724	хотел, чтобы ты не обезвоживался.	to make sure you stay hydrated.
+TALK_ID_BOY_BIRTHDAY_20_112_5001#1020	Хасуми тоже всегда велит мне брать	Hasumi always tells me to bring one with me whenever I
+TALK_ID_BOY_BIRTHDAY_20_112_5001#1084	такую с собой, когда я выхожу.	go out, too.
+TALK_ID_BOY_BIRTHDAY_20_112_5001#1380	Если обезвоживание свалит тебя с ног, она	If you get dehydrated and end up collapsing, you can
+TALK_ID_BOY_BIRTHDAY_20_112_5001#1444	тебе устроит хорошую взбучку, так что	bet she'll give you a serious earful, so it's better
+TALK_ID_BOY_BIRTHDAY_20_112_5001#1508	лучше сразу носить бутылку с собой.	to just take a water bottle with you to begin with.
+TALK_ID_BOY_BIRTHDAY_20_112_5001#1740	Да и вообще, я хочу, чтобы ты, <player>, оставался здоровым.	And besides, I want you to stay healthy too, <player>.
+TALK_ID_BOY_BIRTHDAY_20_112_5001#2036	В следующий раз, когда пойдём играть, обязательно	Next time we go to play together, be sure to bring that
+TALK_ID_BOY_BIRTHDAY_20_112_5001#2100	возьми эту бутылку. Обещай мне, ладно?	water bottle with you. Promise me, okay?
+TALK_ID_BOY_ROUTINE_20_112_3212#364	Может, мне только кажется, но	Maybe it's just my imagination, but I doing this kinda
+TALK_ID_BOY_ROUTINE_20_112_4031#596	Чем чаще пользуешься вещью,	The more you use something, the more thorough you gotta
+TALK_ID_CARPENTER_BIRTHDAY_20_102_5000#364	Эй, да это же <player>. Как раз вовремя.	Hey, if it isn't <player>. Ya came at a good time.
+TALK_ID_CARPENTER_BIRTHDAY_20_102_5000#428	У тебя же сегодня день рождения, да?	Today's your birthday, ain't it?
+TALK_ID_CARPENTER_BIRTHDAY_20_102_5000#724	С днём рождения, малец. Смотрю,	Happy birthday, kid. Looks like ya went and
+TALK_ID_CARPENTER_BIRTHDAY_20_102_5000#788	ты ещё и подрос немного, а?	grew a little taller too, huh?
+TALK_ID_CARPENTER_BIRTHDAY_20_102_5000#1020	Раз сегодня твой особенный день, не стесняйся ходить	Since today's your special day, don't hesitate to go
+TALK_ID_CARPENTER_BIRTHDAY_20_102_5000#1084	по деревне и просить у жителей подарки.	around askin' the villagers for presents.
+TALK_ID_CARPENTER_BIRTHDAY_20_102_5000#1380	Ну и у меня для тебя есть! Нельзя отпускать тебя	Course, I got one for ya too! I can't let ya go home
+TALK_ID_CARPENTER_BIRTHDAY_20_102_5000#1444	домой с пустыми руками в такой-то день.	empty-handed on today of all days.
+TALK_ID_CARPENTER_BIRTHDAY_20_102_5001#364	Это деревянная игрушка, сделанная моими	It's a handcrafted wooden toy made by yours truly. I
+TALK_ID_CARPENTER_BIRTHDAY_20_102_5001#428	руками. Не знал, что тебе придётся по	wasn't sure what you'd like, so I made a couple
+TALK_ID_CARPENTER_BIRTHDAY_20_102_5001#492	душе, так что сделал несколько разных.	different things.
+TALK_ID_CARPENTER_BIRTHDAY_20_102_5001#724	Главное — я постарался сделать её прочной. Не сломается	Above all, I made sure it was sturdy. Shouldn't break
+TALK_ID_CARPENTER_BIRTHDAY_20_102_5001#788	легко, даже если уронишь или стукнешь.	easy, even if ya drop it or bang it around.
+TALK_ID_CARPENTER_BIRTHDAY_20_102_5001#1084	Сколько бы у тебя ни было работы,	No matter how much work ya got, it don't change the
+TALK_ID_CARPENTER_BIRTHDAY_20_102_5001#1148	ты всё равно ещё ребёнок. Надо	fact that you're still a kid. You oughta play with
+TALK_ID_CARPENTER_BIRTHDAY_20_102_5001#1212	иногда играть в такие штуки.	stuff like this once in a while.
+TALK_ID_CARPENTER_BIRTHDAY_20_102_5001#1444	А если уж совсем некогда играть, можно	And hey, even if ya are too busy to play with it,
+TALK_ID_CARPENTER_BIRTHDAY_20_102_5001#1508	просто где-нибудь выставить. Хорошо будет	you can still display it somewhere. Should look nice
+TALK_ID_CARPENTER_BIRTHDAY_20_102_5001#1572	смотреться на столе или на полке.	placed on a desk or a shelf or somethin'.
+TALK_ID_CARPENTER_BIRTHDAY_20_102_5001#1804	Да, кстати. Надо будет как-нибудь научить тебя делать	Oh, right. I should teach ya how to make these things
+TALK_ID_CARPENTER_BIRTHDAY_20_102_5001#1868	такие штуки самому. Шлифовать дерево и сосредоточенно	yourself sometime, too. Sanding the wood and smoothin'
+TALK_ID_CARPENTER_BIRTHDAY_20_102_5001#1932	доводить до гладкости — это очень приятно.	it out with all your focus is pretty rewardin'.
+TALK_ID_CARPENTER_BIRTHDAY_20_102_5001#2164	Ну, с делами здесь мы закончили, да? Сегодня	Right then, you're done here, yeah? It's your birthday,
+TALK_ID_CARPENTER_BIRTHDAY_20_102_5001#2228	твой день рождения, так что проведи его на	so go make the most of it. Get out there and demand
+TALK_ID_CARPENTER_BIRTHDAY_20_102_5001#2292	славу. Иди и проси подарки у остальных.	presents from everyone else.
+TALK_ID_CITY_HALL_STAFF_BIRTHDAY_20_109_5000#364	О, <player>, как раз вовремя.	Oh, <player>, perfect timing. I have something I'd
+TALK_ID_CITY_HALL_STAFF_BIRTHDAY_20_109_5000#428	Хочу тебе кое-что подарить.	like to give you.
+TALK_ID_CITY_HALL_STAFF_BIRTHDAY_20_109_5000#660	У тебя сегодня день рождения, верно? Мне	It's your birthday today, isn't it? I wanted to help you
+TALK_ID_CITY_HALL_STAFF_BIRTHDAY_20_109_5000#724	хотелось его отметить вместе с тобой.	celebrate it.
+TALK_ID_CITY_HALL_STAFF_BIRTHDAY_20_109_5000#956	В поисках того, что тебя порадует, пришлось изрядно	I did my best looking for something I thought would make
+TALK_ID_CITY_HALL_STAFF_BIRTHDAY_20_109_5000#1020	потрудиться, и в итоге выбор пал вот на это.	you happy, and I ended up settling on this.
+TALK_ID_CITY_HALL_STAFF_BIRTHDAY_20_109_5000#1252	Примешь? Осторожнее, оно немного хрупкое.	Will you accept it? Be careful, it's a bit fragile.
+TALK_ID_CITY_HALL_STAFF_BIRTHDAY_20_109_5001#364	Это чайный сервиз. Дизайн выбран простой	It's a tea set. I chose a simple design that looked like
+TALK_ID_CITY_HALL_STAFF_BIRTHDAY_20_109_5001#428	— таким удобно пользоваться каждый день.	it'd be easy to use every day.
+TALK_ID_CITY_HALL_STAFF_BIRTHDAY_20_109_5001#724	У меня есть свой, и когда в течение	I've got one of my own, and taking a bit of time out of
+TALK_ID_CITY_HALL_STAFF_BIRTHDAY_20_109_5001#788	дня остановишься и заваришь	my day to stop and brew a cup really helps calm
+TALK_ID_CITY_HALL_STAFF_BIRTHDAY_20_109_5001#852	чашечку, это очень успокаивает.	the mind.
+TALK_ID_CITY_HALL_STAFF_BIRTHDAY_20_109_5001#1084	С ним можно использовать пакетики, но можно	You can use tea bags with it, but it might also be nice
+TALK_ID_CITY_HALL_STAFF_BIRTHDAY_20_109_5001#1148	попробовать и заваривать листовой чай.	to try brewing tea with loose leaves.
+TALK_ID_CITY_HALL_STAFF_BIRTHDAY_20_109_5001#1444	...Если честно, я не мастер выбирать	...To be honest, I'm not very good at picking out
+TALK_ID_CITY_HALL_STAFF_BIRTHDAY_20_109_5001#1508	подарки, так что с выбором	presents, so I was really struggling to decide on
+TALK_ID_CITY_HALL_STAFF_BIRTHDAY_20_109_5001#1572	пришлось повозиться.	something.
+TALK_ID_CITY_HALL_STAFF_BIRTHDAY_20_109_5001#1804	Но, кажется, в итоге получилось неплохо.	But I think I ended up finding something good. At least,
+TALK_ID_CITY_HALL_STAFF_BIRTHDAY_20_109_5001#1868	По крайней мере, надеюсь. Мне будет	I hope I did. It'd make me happy if you got some good
+TALK_ID_CITY_HALL_STAFF_BIRTHDAY_20_109_5001#1932	приятно, если он тебе пригодится.	use out of it.
+TALK_ID_CITY_HALL_STAFF_BIRTHDAY_20_109_5001#2164	Что ж, с днём рождения. Пусть наступающий	Well then, happy birthday. I hope this coming year is a
+TALK_ID_CITY_HALL_STAFF_BIRTHDAY_20_109_5001#2228	год будет для тебя спокойным.	peaceful one for you.
+TALK_ID_CONSTRUCT_MESSAGE_003#280	Вся мебель и другие предметы, находившиеся	Any furniture or other items that were inside the
+TALK_ID_CONSTRUCT_MESSAGE_003#344	в здании, будут помещены в ящик для сбора.	building will be placed in the collection box.
+TALK_ID_FEMALE_DOCTOR_BIRTHDAY_20_113_5000#364	Ох, <player>. Сегодня ты какой-то	Dear me, <player>. You're looking extra cheerful
+TALK_ID_FEMALE_DOCTOR_BIRTHDAY_20_113_5000#428	особенно весёлый.	today.
+TALK_ID_FEMALE_DOCTOR_BIRTHDAY_20_113_5000#492	Интересно, в чём причина?	Whatever could the reason be?
+TALK_ID_FEMALE_DOCTOR_BIRTHDAY_20_113_5000#724	Хи-хи, шучу. Конечно же, я	Heehee, I'm just kidding. Of course I remembered.
+TALK_ID_FEMALE_DOCTOR_BIRTHDAY_20_113_5000#788	помню. С днём рождения!	Happy birthday to you!
+TALK_ID_FEMALE_DOCTOR_BIRTHDAY_20_113_5000#1020	Я приготовила для тебя подарок в благодарность за	I put together a present for you to express my gratitude
+TALK_ID_FEMALE_DOCTOR_BIRTHDAY_20_113_5000#1084	всё, что ты делаешь. Надеюсь, он тебе понравится.	for all you do. I hope you like it.
+TALK_ID_FEMALE_DOCTOR_BIRTHDAY_20_113_5000#1380	Вот, держи. Пожалуйста, пользуйся, если захочешь.	Here you go. Please use it if you'd like.
+TALK_ID_FEMALE_DOCTOR_BIRTHDAY_20_113_5001#364	Это диффузор. Он распространяет приятный	It's a diffuser. It spreads a pleasant fragrance that
+TALK_ID_FEMALE_DOCTOR_BIRTHDAY_20_113_5001#428	аромат, освежающий любую комнату.	can freshen up any room.
+TALK_ID_FEMALE_DOCTOR_BIRTHDAY_20_113_5001#724	Но когда жидкость внутри заканчивается, пропадает	Oh, but once the liquid inside it runs out, so does the
+TALK_ID_FEMALE_DOCTOR_BIRTHDAY_20_113_5001#788	и аромат, так что имей это в виду.	fragrance, so do keep that in mind.
+TALK_ID_FEMALE_DOCTOR_BIRTHDAY_20_113_5001#1084	Кстати... у меня в комнате тоже такой есть, но он	Come to think of it...I have one in my room, too, but
+TALK_ID_FEMALE_DOCTOR_BIRTHDAY_20_113_5001#1148	стоит так давно, что запах давно выветрился.	it's been so long, the scent ran out long ago.
+TALK_ID_FEMALE_DOCTOR_BIRTHDAY_20_113_5001#1444	...Но уверена, ты распорядишься	...Well, I'm sure you'll be able to make better use of
+TALK_ID_FEMALE_DOCTOR_BIRTHDAY_20_113_5001#1508	им лучше, чем я.	it than I did.
+TALK_ID_FEMALE_DOCTOR_BIRTHDAY_20_113_5001#1740	Ты кажешься таким занятым каждый день; надеюсь, этот подарок	You seem so busy every day, I hope this gift will help
+TALK_ID_FEMALE_DOCTOR_BIRTHDAY_20_113_5001#1804	поможет тебе расслабиться, когда выдастся свободная минутка.	you relax when you have a moment to catch your breath.
+TALK_ID_FEMALE_DOCTOR_BIRTHDAY_20_113_5001#2100	Если когда-нибудь почувствуешь себя неважно	If you ever feel out of sorts or find yourself in
+TALK_ID_FEMALE_DOCTOR_BIRTHDAY_20_113_5001#2164	или попадёшь в беду, не стесняйся	trouble, please don't hesitate to reach out. I'll always
+TALK_ID_FEMALE_DOCTOR_BIRTHDAY_20_113_5001#2228	обращаться. Я всегда буду рада помочь.	be happy to help you.
+TALK_ID_GAMEOVER_001_03#1464	Когда чувствуешь, что устаёшь или	Whenever you feel yourself growing tired or weak,
+TALK_ID_GAMEOVER_001_03#1528	слабеешь, это тело подсказывает,	that's your body's way of telling you to sit down
+TALK_ID_GAMEOVER_001_03#1592	что пора присесть и поесть.	and eat something.
+TALK_ID_GAMEOVER_001_03#1740	Прошу, не забывай заботиться о себе в пути.	Please, remember to take care of yourself out there.
+TALK_ID_GENERAL_STORE_MANAGER_BIRTHDAY_20_106_5000#364	Эй, <player>! Сегодня же твой день рождения, да?	Hey, <player>! Today's your birthday, right?
+TALK_ID_GENERAL_STORE_MANAGER_BIRTHDAY_20_106_5000#724	О, ну точно! Поздравляю с ещё одним	Oh, heck yeah! Grats on making it through another trip
+TALK_ID_GENERAL_STORE_MANAGER_BIRTHDAY_20_106_5000#788	оборотом вокруг солнца, малыш!	around the sun, little dude! So, you been showered with
+TALK_ID_GENERAL_STORE_MANAGER_BIRTHDAY_20_106_5000#852	Ну что, подарками уже завалили?	presents yet? 
+TALK_ID_GENERAL_STORE_MANAGER_BIRTHDAY_20_106_5000#1084	Если да, то вот тебе ещё один	'Cause if so, I got another to add to the pile. And
+TALK_ID_GENERAL_STORE_MANAGER_BIRTHDAY_20_106_5000#1148	в копилку. И, скажу честно,	honestly? Not to toot my own horn or anything, but it
+TALK_ID_GENERAL_STORE_MANAGER_BIRTHDAY_20_106_5000#1212	без хвастовства — это бомба.	is FIRE.
+TALK_ID_GENERAL_STORE_MANAGER_BIRTHDAY_20_106_5000#1444	Серьёзно — поставишь его в комнату, и	Seriously—you put this thing in your room, and it'll
+TALK_ID_GENERAL_STORE_MANAGER_BIRTHDAY_20_106_5000#1508	там станет свежее, чем горный воздух.	have it looking fresher than the mountain air.
+TALK_ID_GENERAL_STORE_MANAGER_BIRTHDAY_20_106_5001#364	Вот мой подарок: твоя собственная — очень стильная	Behold, my gift to you: your very own—very chic—zebra
+TALK_ID_GENERAL_STORE_MANAGER_BIRTHDAY_20_106_5001#428	— подушка в зебровую полоску! Круто,	print pillow! Pretty rad, right? I swear, I am OBSESSED
+TALK_ID_GENERAL_STORE_MANAGER_BIRTHDAY_20_106_5001#492	да? Клянусь, я просто обожаю этот узор.	with this pattern.
+TALK_ID_GENERAL_STORE_MANAGER_BIRTHDAY_20_106_5001#724	Кстати, для дневного сна она тоже отличная,	The thing makes for some peak naptime gear too, let me
+TALK_ID_GENERAL_STORE_MANAGER_BIRTHDAY_20_106_5001#788	поверь. Как только почувствуешь, что клонит	tell you. The second you feel yourself getting a little
+TALK_ID_GENERAL_STORE_MANAGER_BIRTHDAY_20_106_5001#852	в сон, достаёшь её и кладёшь голову.	dozy, just whip it out and lay your head down.
+TALK_ID_GENERAL_STORE_MANAGER_BIRTHDAY_20_106_5001#1084	Сшила сама, между прочим. Особенно следила за тем,	Handmade it myself, by the by. Paid particular attention
+TALK_ID_GENERAL_STORE_MANAGER_BIRTHDAY_20_106_5001#1148	чтобы она была пушистой. Если не казалась облачком,	to how fluffy it was especially. If it didn't feel like
+TALK_ID_GENERAL_STORE_MANAGER_BIRTHDAY_20_106_5001#1212	значит, я ещё не закончила набивать.	a cloud, that meant I wasn't done stuffing.
+TALK_ID_GENERAL_STORE_MANAGER_BIRTHDAY_20_106_5001#1444	Если вдруг сплющится — принеси ко мне, ладно?	Bring it on over to my place if it ever goes flat on
+TALK_ID_GENERAL_STORE_MANAGER_BIRTHDAY_20_106_5001#1508	Набью заново бесплатно! Ха, такого	you, m'kay? I'll refill it free of charge! Hah, don't
+TALK_ID_GENERAL_STORE_MANAGER_BIRTHDAY_20_106_5001#1572	обслуживания каждый день не бывает, да?	get customer service like that every day, do ya?
+TALK_ID_GENERAL_STORE_MANAGER_BIRTHDAY_20_106_5001#1804	После всего, что ты для меня делаешь,	After all you've done for me, I just figured it's the
+TALK_ID_GENERAL_STORE_MANAGER_BIRTHDAY_20_106_5001#1868	это меньшее, что я могу.	least I could do, y'know?
+TALK_ID_GENERAL_STORE_MANAGER_BIRTHDAY_20_106_5001#2164	В общем, с днём рождения, <player>!	Anyway, happy birthday, <player>! And here's to
+TALK_ID_GENERAL_STORE_MANAGER_BIRTHDAY_20_106_5001#2228	Давай и дальше будем лучшими	another year of bein' the best of buds! I'll catch you
+TALK_ID_GENERAL_STORE_MANAGER_BIRTHDAY_20_106_5001#2292	друзьями! Ещё увидимся, ладно?	later, all right?
+TALK_ID_GENERAL_STORE_MANAGER_ROUTINE_20_106_1021#724	Каждый раз Роккаку делится со мной ужином	Every time I do, Rokkaku shares his dinner with me as a
+TALK_ID_GENERAL_STORE_MANAGER_ROUTINE_20_106_1021#788	в благодарность. Ну разве не милашка?	thank-you. Ain't he just the sweetest?
+TALK_ID_GENERAL_STORE_MANAGER_ROUTINE_20_106_1201#596	Какое там у меня было число...?	What number was I at again...?
+TALK_ID_GIRL_BIRTHDAY_20_110_5000#364	О, <player>! Я слышала, у тебя сегодня	Oh, <player>! I heard today's your birthday! It
+TALK_ID_GIRL_BIRTHDAY_20_110_5000#428	день рождения! Так ведь?	is, right?
+TALK_ID_GIRL_BIRTHDAY_20_110_5000#724	Как здорово! С днём рождения, <player>!	That's so exciting! Happy birthday, <player>!
+TALK_ID_GIRL_BIRTHDAY_20_110_5000#1084	Я приготовила тебе пару подарков. Не только на	So, I got you a couple presents, actually. Not just for
+TALK_ID_GIRL_BIRTHDAY_20_110_5000#1148	день рождения, но и в благодарность за всё хорошее,	your birthday, but to thank you for all the nice stuff
+TALK_ID_GIRL_BIRTHDAY_20_110_5000#1212	что ты для нас всегда делаешь, понимаешь?	you do for us all the time, you know?
+TALK_ID_GIRL_BIRTHDAY_20_110_5000#1360	Я очень-очень старалась.	I worked super-duper hard on them. You'll take them,
+TALK_ID_GIRL_BIRTHDAY_20_110_5000#1424	Ты ведь возьмёшь их?	won't you?
+TALK_ID_GIRL_BIRTHDAY_20_110_5001#364	Вот, я попробовала сделать оригами. Смотри, эта лягушка	See, I tried making some origami. Look, like this frog—
+TALK_ID_GIRL_BIRTHDAY_20_110_5001#428	— если нажать сюда, на спинку, она прыгает.	if you press right here on its back, it jumps.
+TALK_ID_GIRL_BIRTHDAY_20_110_5001#724	А ещё я очень горжусь вот этим журавликом! Секрет в	Oh, and I'm pretty proud of this crane I made, too! The
+TALK_ID_GIRL_BIRTHDAY_20_110_5001#788	том, чтобы не нажимать слишком сильно, когда складываешь	trick is not to press down too hard when you're folding
+TALK_ID_GIRL_BIRTHDAY_20_110_5001#852	шею и хвост, — поэтому он такой аккуратный!	the neck and tail—that's why it turned out so neat!
+TALK_ID_GIRL_BIRTHDAY_20_110_5001#1084	Если честно, делать их было непросто, но... мне	Making them all was a lot of work, to be honest, but...
+TALK_ID_GIRL_BIRTHDAY_20_110_5001#1148	так хотелось подарить тебе что-нибудь хорошее.	I just really wanted to give you a nice gift, you know?
+TALK_ID_GIRL_BIRTHDAY_20_110_5001#1212	Поэтому всё должно было получиться как надо.	So I had to make sure they looked juuust right.
+TALK_ID_GIRL_BIRTHDAY_20_110_5001#1444	Мне будет очень приятно, если	I'd like it if you could decorate your room with them or
+TALK_ID_GIRL_BIRTHDAY_20_110_5001#1508	они украсят твою комнату...	something. That'd make me really happy...
+TALK_ID_GIRL_BIRTHDAY_20_110_5001#1740	Хотя, если честно, мне и так радостно от	Though to be honest, just knowing you're here in Kagatsu
+TALK_ID_GIRL_BIRTHDAY_20_110_5001#1804	того, что ты здесь, в Кагацу. Ведь каждый	is enough to make me smile. I mean, every day's just so
+TALK_ID_GIRL_BIRTHDAY_20_110_5001#1868	день с тобой — сплошное веселье.	much fun with you around.
+TALK_ID_GIRL_BIRTHDAY_20_110_5001#2100	В общем, хорошего тебе дня рождения,	Well, anyway, I hope you have a good birthday,
+TALK_ID_GIRL_BIRTHDAY_20_110_5001#2164	<player>! Ещё увидимся, ладно?	<player>! I'll see you later, okay?
+TALK_ID_GIRL_ROUTINE_WALK_20_110_2801#660	Мне одной кажется, или они похожи на	Is it just me, or do they kinda look like giant pieces
+TALK_ID_GIRL_ROUTINE_WALK_20_110_2801#724	огромные куски сахарной ваты...?	of cotton candy...?
+TALK_ID_GIRL_SPECIAL_20_110_0072#576	Наверное, не стоило спрашивать, да?	I guess I shouldn't have asked, huh?
+TALK_ID_GIRL_SPECIAL_20_110_0072#640	...Ну, увидимся позже, ладно?	...Well, I'll see you later, all right?
+TALK_ID_HUNTER_BIRTHDAY_20_105_5000#364	А, <player>... м-м, у тебя сегодня день рождения, да?	Ah, <player>...um, today's your birthday, right?
+TALK_ID_HUNTER_BIRTHDAY_20_105_5000#660	С днём рождения! Ты всегда мне помогаешь, поэтому	Happy birthday! You're always helping me out,
+TALK_ID_HUNTER_BIRTHDAY_20_105_5000#724	мне захотелось отметить твой праздник.	so I wanted to celebrate you today.
+TALK_ID_HUNTER_BIRTHDAY_20_105_5000#1020	Ничего особенного подарить не смогла,	I couldn't really get anything all that fancy as a
+TALK_ID_HUNTER_BIRTHDAY_20_105_5000#1084	но я сделала это от всего сердца.	present, but I made this for you with all my heart.
+TALK_ID_HUNTER_BIRTHDAY_20_105_5000#1316	Выглядит, может, странновато... но примешь ли ты это...?	It might look a little odd...but will you accept it...?
+TALK_ID_HUNTER_BIRTHDAY_20_105_5001#364	Это деревянная резная рыбка. У нас, охотников, говорят,	It's a carved wooden fish. Among us hunters, it's said
+TALK_ID_HUNTER_BIRTHDAY_20_105_5001#428	что она приносит удачу в большой добыче.	to be a lucky charm to help with big catches.
+TALK_ID_HUNTER_BIRTHDAY_20_105_5001#724	И странное лицо не потому, что я плохо	A-And the weird face isn't because I'm bad at carving!
+TALK_ID_HUNTER_BIRTHDAY_20_105_5001#788	вырезаю! Горному богу нравятся рыбы с	The mountain god likes fish with faces like this.
+TALK_ID_HUNTER_BIRTHDAY_20_105_5001#852	такими лицами. ...Это правда, ясно?	...It's true, okay?
+TALK_ID_HUNTER_BIRTHDAY_20_105_5001#1084	В общем... кажется, только благодаря тому, что	Anyway... I think it's thanks to you being there for me
+TALK_ID_HUNTER_BIRTHDAY_20_105_5001#1148	ты рядом, я могу жить так, как живу сейчас.	that I'm able to live the life I have now.
+TALK_ID_HUNTER_BIRTHDAY_20_105_5001#1380	И поэтому я хочу, чтобы тебе жилось безопаснее	And so, I want you to be safer and happier than anyone
+TALK_ID_HUNTER_BIRTHDAY_20_105_5001#1444	и счастливее, чем кому-либо...	else...
+TALK_ID_HUNTER_BIRTHDAY_20_105_5001#1740	В эту резьбу я вложила и своё желание. Желание, чтобы	I also poured a wish of mine into this carving. A wish
+TALK_ID_HUNTER_BIRTHDAY_20_105_5001#1804	ты больше никогда не оказывался в опасности.	that you won't ever end up in harm's way ever again.
+TALK_ID_HUNTER_BIRTHDAY_20_105_5001#2100	Спасибо, что ты появился на свет,	Thank you for being born, <player>.
+TALK_ID_HUNTER_BIRTHDAY_20_105_5001#2164	<player>. Давай и дальше дружить.	Let's continue to be friends from now on.
+TALK_ID_LUMBERJACK_BIRTHDAY_20_103_5000#364	Эй, <player>. Слышал, у тебя сегодня	Hey, <player>. I hear today's your birthday.
+TALK_ID_LUMBERJACK_BIRTHDAY_20_103_5000#428	день рождения. С днём рождения.	Happy birthday.
+TALK_ID_LUMBERJACK_BIRTHDAY_20_103_5000#724	Рин всем уши прожужжала,	Rin was going around making a big deal about it, telling
+TALK_ID_LUMBERJACK_BIRTHDAY_20_103_5000#788	велела тебя поздравить.	everyone to celebrate you.
+TALK_ID_LUMBERJACK_BIRTHDAY_20_103_5000#1020	Хотя мне и без её подталкиваний хотелось этого.	Not that I needed any push from her to want to do that.
+TALK_ID_LUMBERJACK_BIRTHDAY_20_103_5000#1316	Я попросил Тинану заказать для тебя	I asked Chinana to order something good for you.
+TALK_ID_LUMBERJACK_BIRTHDAY_20_103_5000#1380	что-нибудь хорошее. Вот, держи.	Here, take it.
+TALK_ID_LUMBERJACK_BIRTHDAY_20_103_5001#364	Это кофейный набор. Такой же, как у	It's a coffee set. The same kind I use, actually.
+TALK_ID_LUMBERJACK_BIRTHDAY_20_103_5001#428	меня, кстати. Мне нравится дизайн.	I like the design.
+TALK_ID_LUMBERJACK_BIRTHDAY_20_103_5001#660	Время от времени хорошо сделать перерыв	Every once in a while, it's nice to take a break and
+TALK_ID_LUMBERJACK_BIRTHDAY_20_103_5001#724	и заварить себе чашечку кофе.	make yourself a nice cup of coffee.
+TALK_ID_LUMBERJACK_BIRTHDAY_20_103_5001#956	Могу и хороших кофейных зёрен тебе дать, если хочешь.	I can give you some good coffee beans too, if you like.
+TALK_ID_LUMBERJACK_BIRTHDAY_20_103_5001#1188	...Благодаря тебе в последнее время мне	...Thanks to you, I've found more peace of mind lately.
+TALK_ID_LUMBERJACK_BIRTHDAY_20_103_5001#1252	стало спокойнее. Решил, что стоит отмечать	I figured I should start celebrating more birthdays
+TALK_ID_LUMBERJACK_BIRTHDAY_20_103_5001#1316	не только дни рождения Комако.	besides only Komako's.
+TALK_ID_LUMBERJACK_BIRTHDAY_20_103_5001#1548	Я рад, что ты теперь с нами в деревне.	I'm glad you came to the village.
+TALK_ID_LUMBERJACK_BIRTHDAY_20_103_5001#1612	Думаю, все так считают.	I think everyone feels that way.
+TALK_ID_LUMBERJACK_BIRTHDAY_20_103_5001#1844	Продолжай заходить ко мне. Всегда рад составить	Keep dropping by my place from now on. I'm always happy
+TALK_ID_LUMBERJACK_BIRTHDAY_20_103_5001#1908	компанию, когда нужен перерыв.	to keep you company when you need a break.
+TALK_ID_MULTI_PERSON_20_500_0020#2160	Никто, кроме нас, не знает, что здесь можно мирно устроить	Nobody but us knows that you can still have a peaceful,
+TALK_ID_MULTI_PERSON_20_500_0020#2224	маленький пикник, даже когда льёт как из ведра.	little picnic here, even when it's pouring.
+TALK_ID_MULTI_PERSON_20_500_0020#2604	Пикник на секретной базе...	A picnic at a secret base...
+TALK_ID_MULTI_PERSON_20_500_0020#2668	выходит, он ещё особеннее.	I guess that makes it special-er.
+TALK_ID_MULTI_PERSON_20_500_0020#2984	Правда? И, может, ещё вкуснее.	Right? And maybe even tastier, too.
+TALK_ID_MULTI_PERSON_20_500_0020#3048	Так что давай, налегай.	So go on and dig in.
+TALK_ID_MULTI_PERSON_20_500_0020#3428	Хорошо. Спасибо за обед!	Okay. Thanks for the lunch!
+TALK_ID_MULTI_PERSON_20_500_0020#3744	Место и правда особенное. Но в следующий раз, когда	It definitely is a special spot. But next time, after
+TALK_ID_MULTI_PERSON_20_500_0020#3808	дождь закончится, устроим пикник где-нибудь	the rain clears up, we can have our picnic somewhere
+TALK_ID_MULTI_PERSON_20_500_0020#3872	попросторнее и с ещё более изысканной едой.	roomier, with even fancier food.
+TALK_ID_MULTI_PERSON_20_500_0020#4188	Правда? Клянёшься мизинчиком?	Really? Pinkie-promise?
+TALK_ID_MULTI_PERSON_20_500_0020#4504	Клянусь мизинчиком. Тебе понравится.	Pinkie-promise. You're gonna love it.
+TALK_ID_OLD_MAN_BIRTHDAY_20_107_5000#364	О, <player>! У тебя сегодня день	Oh, <player>! Today's your birthday, isnt it?
+TALK_ID_OLD_MAN_BIRTHDAY_20_107_5000#428	рождения, да? С днём рождения!	Happy birthday!
+TALK_ID_OLD_MAN_BIRTHDAY_20_107_5000#724	Главное для таких детишек, как ты, — хорошо	Most important thing for kids like yourself is to eat
+TALK_ID_OLD_MAN_BIRTHDAY_20_107_5000#788	питаться и вырасти большим и сильным, вот	right and grow up big and strong, so I thought about
+TALK_ID_OLD_MAN_BIRTHDAY_20_107_5000#852	я и подумал угостить тебя обедом, но...	treating you to a meal, but...
+TALK_ID_OLD_MAN_BIRTHDAY_20_107_5000#1084	В этот раз давай я подарю тебе что-нибудь, кроме еды.	This time around, lemme give you something besides food.
+TALK_ID_OLD_MAN_BIRTHDAY_20_107_5000#1380	Вот, держи, возьми. Я решил подарить то,	Here you go, please take it. I settled on getting you
+TALK_ID_OLD_MAN_BIRTHDAY_20_107_5000#1444	чем можно пользоваться каждый день.	something you can use every day.
+TALK_ID_OLD_MAN_BIRTHDAY_20_107_5001#364	Альбом для рисования и хорошие цветные мелки.	A drawing notebook and some nice crayons.
+TALK_ID_OLD_MAN_BIRTHDAY_20_107_5001#428	Ведь у тебя такого набора ещё не было?	Didn't have a set already, did you?
+TALK_ID_OLD_MAN_BIRTHDAY_20_107_5001#660	Такой же набор я недавно купил	I bought the same set for Yoh a while back, and she was
+TALK_ID_OLD_MAN_BIRTHDAY_20_107_5001#724	Йо, и ей очень понравилось.	really happy with it.
+TALK_ID_OLD_MAN_BIRTHDAY_20_107_5001#1020	Им можно всякое делать — рисовать картинки, писать	Can use it for all sorts of things—drawing pictures,
+TALK_ID_OLD_MAN_BIRTHDAY_20_107_5001#1084	письма, даже вести дневник, если хочешь.	writing letters, can even make it a diary if you like.
+TALK_ID_OLD_MAN_BIRTHDAY_20_107_5001#1316	Дай волю воображению и	Just let that imagination of yours run wild and use them
+TALK_ID_OLD_MAN_BIRTHDAY_20_107_5001#1380	пользуйся на здоровье.	to your heart's content.
+TALK_ID_OLD_MAN_BIRTHDAY_20_107_5001#1612	...Только не думай, что	...You're not thinking the food would've been the better
+TALK_ID_OLD_MAN_BIRTHDAY_20_107_5001#1676	лучше бы была еда, а?	option, are you?
+TALK_ID_OLD_MAN_BIRTHDAY_20_107_5001#1908	Ну, если захочешь, заходи в закусочную	Well, if you want that, you can swing by the diner
+TALK_ID_OLD_MAN_BIRTHDAY_20_107_5001#1972	в любое время. Там всегда найдётся свободное	anytime. There'll always be an open seat there with your
+TALK_ID_OLD_MAN_BIRTHDAY_20_107_5001#2036	место с твоим именем, <player>.	name on it, <player>.
+TALK_ID_OLD_MAN_SPECIAL_20_107_0060#1952	У меня тут все шаги записаны, так что если	I got all the steps written down here, so you ever get
+TALK_ID_OLD_MAN_SPECIAL_20_107_0060#2016	тебе достанется такой гриб и захочешь вкусно	your hands on one of those shrooms and want to cook it
+TALK_ID_OLD_MAN_SPECIAL_20_107_0060#2080	его приготовить, знаешь, что делать.	up nice, you know what to do.
+TALK_ID_OLD_MAN_SPECIAL_20_107_0060#2312	Всё-таки это же мацутакэ, понимаешь?	I mean, it's matsutake we're talking about, right?
+TALK_ID_OLD_MAN_SPECIAL_20_107_0060#2376	Мацутакэ! Если достанется такая роскошь,	Matsutake! You get something that fancy, you gotta make
+TALK_ID_OLD_MAN_SPECIAL_20_107_0060#2440	надо выжать из неё всё, а?	the most of it, y'know?
+TALK_ID_ORPHAN_BIRTHDAY_20_101_5000#364	О, <player>. Есть минутка?	Oh, <player>. Got a moment?
+TALK_ID_ORPHAN_BIRTHDAY_20_101_5000#660	Сегодня твой день рождения,	Today's your birthday, right?
+TALK_ID_ORPHAN_BIRTHDAY_20_101_5000#724	да? Видишь, я запомнила.	See? I remembered.
+TALK_ID_ORPHAN_BIRTHDAY_20_101_5000#956	Не могла же я пропустить его мимо,	I couldn't just let it come and go, so I went and made
+TALK_ID_ORPHAN_BIRTHDAY_20_101_5000#1020	вот и сделала тебе кое-что. К	you a little something. Besides, you've helped me out
+TALK_ID_ORPHAN_BIRTHDAY_20_101_5000#1084	тому же ты мне здорово помогал.	a bunch.
+TALK_ID_ORPHAN_BIRTHDAY_20_101_5000#1316	Считай это небольшим знаком благодарности.	So think of this as a little token of my appreciation.
+TALK_ID_ORPHAN_BIRTHDAY_20_101_5000#1380	Давай, открывай.	Go ahead and open it.
+TALK_ID_ORPHAN_BIRTHDAY_20_101_5001#364	Это домашнее печенье — я сама испекла.	They're homemade cookies—I baked them myself.
+TALK_ID_ORPHAN_BIRTHDAY_20_101_5001#428	Неплохо получилось, правда?	They turned out pretty nice, huh?
+TALK_ID_ORPHAN_BIRTHDAY_20_101_5001#660	Решила, что ребёнку вроде тебя будет веселее, если	I figured they'd be more fun for a kid like you if they
+TALK_ID_ORPHAN_BIRTHDAY_20_101_5001#724	всё будет миленьким, поэтому постаралась с украшением.	were all cute, so I went all out with the decoration.
+TALK_ID_ORPHAN_BIRTHDAY_20_101_5001#788	Знаю, это не в моём стиле, но... да.	I know it's not really my style, but...yeah.
+TALK_ID_ORPHAN_BIRTHDAY_20_101_5001#1020	И всё же печь сладости для кого-то	Still, making sweets for someone else feels pretty nice,
+TALK_ID_ORPHAN_BIRTHDAY_20_101_5001#1084	— на самом деле приятно.	actually.
+TALK_ID_ORPHAN_BIRTHDAY_20_101_5001#1316	Ах да. Не говори Рин, что я сделала это для тебя.	Oh, right. Don't let Rin find out I made those for you.
+TALK_ID_ORPHAN_BIRTHDAY_20_101_5001#1676	Она наверняка начнёт и мне надоедать, чтобы я	She'd probably start nagging me to bake for her, too...
+TALK_ID_ORPHAN_BIRTHDAY_20_101_5001#1740	и для неё пекла... Когда меня к чему-то принуждают,	When someone tries to force me to do something,
+TALK_ID_ORPHAN_BIRTHDAY_20_101_5001#1804	всякое желание это делать пропадает.	it really kills my motivation to actually do it.
+TALK_ID_ORPHAN_BIRTHDAY_20_101_5001#2036	Но для тебя, если найдёт настроение, я, может,	But if it's for you, I might just make something
+TALK_ID_ORPHAN_BIRTHDAY_20_101_5001#2100	снова что-нибудь испеку. С днём рождения.	again when the mood strikes. Happy birthday.
+TALK_ID_SECRETARY_BIRTHDAY_20_108_5000#364	Что ж, что ж, юный <player>. Как благородно с твоей	Well, well, young <player>. How noble of you, to visit
+TALK_ID_SECRETARY_BIRTHDAY_20_108_5000#428	стороны навестить меня в столь знаменательный день.	me on such an auspicious day.
+TALK_ID_SECRETARY_BIRTHDAY_20_108_5000#724	Ха, да, я в курсе. Сегодня ведь твой день рождения, не так ли?	Hah, yes, I'm aware. Today's your birthday, is it not?
+TALK_ID_SECRETARY_BIRTHDAY_20_108_5000#1020	Полагаю, ты пришёл ко мне в надежде, что я отпраздную	I gather you've come to me in hopes that I might
+TALK_ID_SECRETARY_BIRTHDAY_20_108_5000#1084	его с тобой? Что ж, если придётся...	celebrate with you, yes? Well, if I must...
+TALK_ID_SECRETARY_BIRTHDAY_20_108_5000#1380	Хорошо, что я предусмотрительно подготовил	I'm grateful I had the forethought to prepare a gift in
+TALK_ID_SECRETARY_BIRTHDAY_20_108_5000#1444	подарок на случай подобного.	the event such an occasion would arise. Now, here: my
+TALK_ID_SECRETARY_BIRTHDAY_20_108_5000#1508	Итак, вот: мой дар тебе.	tribute to you.
+TALK_ID_SECRETARY_BIRTHDAY_20_108_5001#364	Ну и как тебе? Великолепная фигурка	So, what are you thoughts? Quite the splendid Lucky Cat
+TALK_ID_SECRETARY_BIRTHDAY_20_108_5001#428	Счастливого кота, не правда ли?	figure, is it not?
+TALK_ID_SECRETARY_BIRTHDAY_20_108_5001#724	Говорят, Счастливый кот с поднятой правой лапой	A Lucky Cat with its right paw raised is said to bring
+TALK_ID_SECRETARY_BIRTHDAY_20_108_5001#788	приносит богатство своему владельцу.	wealth to its owner, you know.
+TALK_ID_SECRETARY_BIRTHDAY_20_108_5001#1020	Словом, если ты разбогатеешь,	Suffice to say, if you were to make a fortune, the
+TALK_ID_SECRETARY_BIRTHDAY_20_108_5001#1084	деревня тоже выиграет. А мои	village would benefit as well. And my pockets would grow
+TALK_ID_SECRETARY_BIRTHDAY_20_108_5001#1148	карманы станут ещё теплее.	all the warmer.
+TALK_ID_SECRETARY_BIRTHDAY_20_108_5001#1380	Я даже наложил на него особое благословение, чтобы	I've even placed a special blessing on it, so as to
+TALK_ID_SECRETARY_BIRTHDAY_20_108_5001#1444	ты начал хорошо зарабатывать как можно скорее. С	ensure you'll begin earning handsomely as soon as
+TALK_ID_SECRETARY_BIRTHDAY_20_108_5001#1508	нетерпением жду дня, когда мы пожнём его плоды.	possible. Eagerly do I await the day we reap its
+TALK_ID_SECRETARY_BIRTHDAY_20_108_5001#1804	Однако никакие деньги не спасут от нехватки	That being said, all the money in the world will not
+TALK_ID_SECRETARY_BIRTHDAY_20_108_5001#1868	обаяния. Быть может, возьми пример	save one from a lack of charm. Perhaps you might try
+TALK_ID_SECRETARY_BIRTHDAY_20_108_5001#1932	с фигурки и немного улыбайся?	taking a page from the figure's book and smile a little?
+TALK_ID_SECRETARY_BIRTHDAY_20_108_5001#2164	Хотя, полагаю, твоё вечно безмятежное лицо	Though I suppose that ever-placid face of yours is what
+TALK_ID_SECRETARY_BIRTHDAY_20_108_5001#2228	— часть тебя, не так ли? ...Что ж, так или	makes you who you are, doesn't it? ...Well, at any
+TALK_ID_SECRETARY_BIRTHDAY_20_108_5001#2292	иначе, с днём рождения, юный <player>.	rate, happy birthday, young <player>.
+TALK_ID_SECRETARY_ROUTINE_20_108_1114#724	Но когда же будет самое подходящее	When would be the most optimal time to do so,
+TALK_ID_SECRETARY_ROUTINE_20_108_1114#788	время для этого...?	however...?
+TALK_ID_SECRETARY_ROUTINE_20_108_4102#660	Впрочем, уверен, что чем бы она ни занималась,	Though I'm sure whatever it is she's attending to must
+TALK_ID_SECRETARY_ROUTINE_20_108_4102#724	это достаточно важно, чтобы оправдать	be important enough to warrant these still-remaining
+TALK_ID_SECRETARY_ROUTINE_20_108_4102#788	эти всё ещё не убранные кучи снега.	piles of snow.
+TALK_ID_STREET_VENDOR_BIRTHDAY_20_114_5000#364	Ну-ну, <player> собственной персоной. Неужели	Well, well, if it isn't <player>.
+TALK_ID_STREET_VENDOR_BIRTHDAY_20_114_5000#428	я могла забыть, какой сегодня день?	Did you think I'd forgotten what day today is?
+TALK_ID_STREET_VENDOR_BIRTHDAY_20_114_5000#724	Ха-ха-ха, конечно, помню. С днём рождения,	Hahaha, of course I remember. Happy birthday,
+TALK_ID_STREET_VENDOR_BIRTHDAY_20_114_5000#788	<player>. Спасибо, что с	<player>.
+TALK_ID_STREET_VENDOR_BIRTHDAY_20_114_5000#852	тобой всегда приятно поболтать.	Thanks for always being a friendly face to chat with.
+TALK_ID_STREET_VENDOR_BIRTHDAY_20_114_5000#1084	Хотела подарить тебе кое-что особенное,	I wanted to give you a special little something that I
+TALK_ID_STREET_VENDOR_BIRTHDAY_20_114_5000#1148	что раздобыла за пределами деревни.	snagged from outside the village.
+TALK_ID_STREET_VENDOR_BIRTHDAY_20_114_5000#1380	Вот. Надеюсь, понравится.	Here it is. I hope you like it.
+TALK_ID_STREET_VENDOR_BIRTHDAY_20_114_5001#364	Славное радио, правда? С ним можно	It's a nice little radio, huh? With this, you can listen
+TALK_ID_STREET_VENDOR_BIRTHDAY_20_114_5001#428	слушать музыку из далёких городов	to music from faraway cities and stories from all kinds
+TALK_ID_STREET_VENDOR_BIRTHDAY_20_114_5001#492	и рассказы самых разных людей.	of people.
+TALK_ID_STREET_VENDOR_BIRTHDAY_20_114_5001#724	Когда я подолгу бывала вне деревни из-за	Whenever I was away from the village for long periods
+TALK_ID_STREET_VENDOR_BIRTHDAY_20_114_5001#788	закупок, мой любимый способ расслабиться	of time on inventory runs, my favorite way to unwind
+TALK_ID_STREET_VENDOR_BIRTHDAY_20_114_5001#852	— откинуться и слушать радио.	was kicking back and listening to the radio.
+TALK_ID_STREET_VENDOR_BIRTHDAY_20_114_5001#1084	...Обычно я так часто в разъездах, что очень	...Since I'd typically be out and about so often, I'm
+TALK_ID_STREET_VENDOR_BIRTHDAY_20_114_5001#1148	рада, что оказалась рядом и смогла вручить	really glad I'm around to give you a birthday present on
+TALK_ID_STREET_VENDOR_BIRTHDAY_20_114_5001#1212	тебе подарок именно в твой день рождения.	your actual birthday.
+TALK_ID_STREET_VENDOR_BIRTHDAY_20_114_5001#1444	Беззаботные поездки за товаром — это приятно,	Going on a carefree inventory run is enjoyable, but I've
+TALK_ID_STREET_VENDOR_BIRTHDAY_20_114_5001#1508	но мне по-настоящему полюбилось проводить	really come to like spending time in this village with
+TALK_ID_STREET_VENDOR_BIRTHDAY_20_114_5001#1572	время в этой деревне с тобой.	you too.
+TALK_ID_STREET_VENDOR_BIRTHDAY_20_114_5001#1804	...О-хо? По твоему лицу видно,	...Oho? That look on your face tells me you already knew
+TALK_ID_STREET_VENDOR_BIRTHDAY_20_114_5001#1868	что ты и так это знаешь, да?	that, didn't you?
+TALK_ID_STREET_VENDOR_BIRTHDAY_20_114_5001#2164	Мне хотелось бы отпраздновать вместе и в следующем	Well, I'd like to celebrate with you again next year
+TALK_ID_STREET_VENDOR_BIRTHDAY_20_114_5001#2228	году, так что — за долгую дружбу.	too, so here's to a long friendship.
+TALK_ID_VILLAGE_HEAD_BIRTHDAY_20_104_5000#364	О, <player>. Уж не сегодня	Oh, <player>. Today wouldn't happen to be your
+TALK_ID_VILLAGE_HEAD_BIRTHDAY_20_104_5000#428	ли твой день рождения?	birthday, would it?
+TALK_ID_VILLAGE_HEAD_BIRTHDAY_20_104_5000#724	Что ж, с днём рождения самому	Well then, happy birthday to our village's most
+TALK_ID_VILLAGE_HEAD_BIRTHDAY_20_104_5000#788	важному жителю нашей деревни!	instrumental members!
+TALK_ID_VILLAGE_HEAD_BIRTHDAY_20_104_5000#1020	Так... Надеюсь, ты явился сюда не для того,	Now... I don't suppose you came all this way to solicit
+TALK_ID_VILLAGE_HEAD_BIRTHDAY_20_104_5000#1084	чтобы выпрашивать у меня подарок?	a present from me, did you?
+TALK_ID_VILLAGE_HEAD_BIRTHDAY_20_104_5000#1380	Что ж, не беспокойся, просить	Well, rest assured, you've no need for solicitation—
+TALK_ID_VILLAGE_HEAD_BIRTHDAY_20_104_5000#1444	не нужно — подарок для тебя	after all, I have your present ready and waiting for you
+TALK_ID_VILLAGE_HEAD_BIRTHDAY_20_104_5000#1508	уже готов, вот он. Бери.	right here. Go on, take it.
+TALK_ID_VILLAGE_HEAD_BIRTHDAY_20_104_5001#364	Ну как тебе? Прелесть, правда?	So, what are your thoughts? Adorable, isn't it? Whenever
+TALK_ID_VILLAGE_HEAD_BIRTHDAY_20_104_5001#428	Когда понадобится отдых, просто	you find yourself in need of a bit of rest, all you need
+TALK_ID_VILLAGE_HEAD_BIRTHDAY_20_104_5001#492	обними его, и сразу уснёшь.	to do is hug it and you'll go drifting right off.
+TALK_ID_VILLAGE_HEAD_BIRTHDAY_20_104_5001#724	Что ж, рада, что он тебе пришёлся по	Well, pleased am I to see you've taken a liking to it. I
+TALK_ID_VILLAGE_HEAD_BIRTHDAY_20_104_5001#788	душе. Похожий я подарила и Тобари,	gave something similar to Tobari as well, but she
+TALK_ID_VILLAGE_HEAD_BIRTHDAY_20_104_5001#852	но ей, увы, не очень понравилось...	unfortunately wasn't very pleased with it...
+TALK_ID_VILLAGE_HEAD_BIRTHDAY_20_104_5001#1084	Как бы то ни было, хотела сказать, что	Anyhow, I wanted to mention that your presence here in
+TALK_ID_VILLAGE_HEAD_BIRTHDAY_20_104_5001#1148	с твоим появлением в Кагацу деревня	Kagatsu has made the village much more lively
+TALK_ID_VILLAGE_HEAD_BIRTHDAY_20_104_5001#1212	стала куда оживлённее обычного.	than usual.
+TALK_ID_VILLAGE_HEAD_BIRTHDAY_20_104_5001#1444	Поэтому мне хочется выразить тебе благодарность...	Which is why I'd like to express my gratitude to you...
+TALK_ID_VILLAGE_HEAD_BIRTHDAY_20_104_5001#1508	Твой день рождения и впрямь повод для праздника.	Your birthday is an occasion for celebration indeed.
+TALK_ID_VILLAGE_HEAD_BIRTHDAY_20_104_5001#1804	...Н-ну что ж — пожалуй, мне пора! Я столько	...W-Well then—I suppose I should be off! I spent so
+TALK_ID_VILLAGE_HEAD_BIRTHDAY_20_104_5001#1868	времени думала, что тебе подарить,	much time contemplating what gift to give you, my work's
+TALK_ID_VILLAGE_HEAD_BIRTHDAY_20_104_5001#1932	что работа накопилась до небес!	piled sky-high!
+TALK_ID_VILLAGE_HEAD_BIRTHDAY_20_104_5001#2164	Рассчитываю на наше дальнейшее сотрудничество, <player>.	I look forward to our continued partnership, <player>.
+TALK_ID_VILLAGE_HEAD_BIRTHDAY_20_104_5001#2228	И, как всегда, Кагацу на твоём попечении.	And as ever, Kagatsu is in your care.
+TALK_ID_VILLAGE_HEAD_HOLIDAY_20_104_0101#660	Но позволю себе заметить, что оценка проделанной	But if I may, I'd argue that having your hard work
+TALK_ID_VILLAGE_HEAD_HOLIDAY_20_104_0101#724	работы — полезный опыт для любого.	evaluated is a good experience for anyone to undergo.
+TALK_ID_VILLAGE_HEAD_HOLIDAY_20_104_0156#1020	К следующей оценке постарайтесь, чтобы и ты, и твоя	Come next evaluation, ensure that both you and your
+TALK_ID_VILLAGE_HEAD_HOLIDAY_20_104_0156#1084	лошадь были в отличной форме и готовы к новым	horse are in top form, and ready to face the challenges
+TALK_ID_VILLAGE_HEAD_HOLIDAY_20_104_0156#1148	испытаниям. Я многого от вас жду, знаешь ли.	ahead. I have high expectations, you know.
+TALK_ID_VILLAGE_HEAD_ROUTINE_20_104_2111#724	Там для тебя нет ничего интересного,	We've nothing of interest to you in there, do you
+TALK_ID_VILLAGE_HEAD_ROUTINE_20_104_2111#788	понимаешь? Так что оставь это и продолжай	understand? So leave it be and continue on with
+TALK_ID_VILLAGE_HEAD_ROUTINE_20_104_2111#852	заниматься своими делами.	your day.
+TALK_ID_VILLAGE_HEAD_ROUTINE_WALK_20_104_4821#724	Давай оба постараемся изо всех сил!	Let's both give it our all!
+TALK_ID_YOUNG_MAN_BIRTHDAY_20_111_5000#364	Эй, <player>! Сегодня празднуем твой	Hey, <player>! You ready to celebrate your special day
+TALK_ID_YOUNG_MAN_BIRTHDAY_20_111_5000#428	особенный день! Я-то уж точно готов!	today? 'Cause I sure am!
+TALK_ID_YOUNG_MAN_BIRTHDAY_20_111_5000#660	Честно говоря, я ждал этого давно.	Been waiting for this for a while now, actually.
+TALK_ID_YOUNG_MAN_BIRTHDAY_20_111_5000#724	Практически с тех пор, как узнал,	Practically ever since I learned when your birthday
+TALK_ID_YOUNG_MAN_BIRTHDAY_20_111_5000#788	когда у тебя день рождения...	was...
+TALK_ID_YOUNG_MAN_BIRTHDAY_20_111_5000#1020	Не мог перестать думать о том, как	I just couldn't stop thinking about how I wanted to gift
+TALK_ID_YOUNG_MAN_BIRTHDAY_20_111_5000#1084	хочу подарить тебе подарок.	you a present of some kind.
+TALK_ID_YOUNG_MAN_BIRTHDAY_20_111_5000#1380	В итоге решил сделать что-нибудь	Eventually, I landed on making something from scratch
+TALK_ID_YOUNG_MAN_BIRTHDAY_20_111_5000#1444	с нуля — чертежи, эскизы,	for you—drew up plans, sketched out designs, the whole
+TALK_ID_YOUNG_MAN_BIRTHDAY_20_111_5000#1508	всё как положено!	shebang! 
+TALK_ID_YOUNG_MAN_BIRTHDAY_20_111_5001#364	Конечно, по пути были препятствия... Но	Course, I ran into a few roadblocks along the way... But
+TALK_ID_YOUNG_MAN_BIRTHDAY_20_111_5001#428	я успел закончить в последний момент!	I managed to finish it in the nick of time! Tad-da! It's
+TALK_ID_YOUNG_MAN_BIRTHDAY_20_111_5001#492	Та-дам! Это чаша для чайной церемонии!	a bowl for a tea ceremony!
+TALK_ID_YOUNG_MAN_BIRTHDAY_20_111_5001#724	Посмотри на цвет — разве не красота? Я из кожи вон лез, чтобы получить	Look at this color—isn't it beautiful? I worked my butt
+TALK_ID_YOUNG_MAN_BIRTHDAY_20_111_5001#788	именно такой оттенок. Хотел, чтобы всё было в самый раз.	of to get it that shade. I wanted it to be juuust right.
+TALK_ID_YOUNG_MAN_BIRTHDAY_20_111_5001#1084	Хотелось бы, чтобы ею иногда заваривали	I'd love for you to use it to make tea or something
+TALK_ID_YOUNG_MAN_BIRTHDAY_20_111_5001#1148	чай. Хотя, э-э... кажется, она всё-таки	sometime. Though, uh... I think it might actually be a
+TALK_ID_YOUNG_MAN_BIRTHDAY_20_111_5001#1212	великовата для чайной церемонии, да?	little too big for a tea ceremony bowl, huh?
+TALK_ID_YOUNG_MAN_BIRTHDAY_20_111_5001#1444	Ну, если размер смущает, можно использовать	Well, if the size bothers you, you could always use it
+TALK_ID_YOUNG_MAN_BIRTHDAY_20_111_5001#1508	её как суповую миску.	as a soup bowl, I guess.
+TALK_ID_YOUNG_MAN_BIRTHDAY_20_111_5001#1804	Как бы то ни было, делай с ней что хочешь. Если	Either way, what you do with it is totally up to you. As
+TALK_ID_YOUNG_MAN_BIRTHDAY_20_111_5001#1868	пользуешься ею так, что тебе радостно, то	long as you use it in a way that makes you happy, I'm
+TALK_ID_YOUNG_MAN_BIRTHDAY_20_111_5001#1932	радуюсь и я! И, наверное, сама чаша тоже.	happy! And so's the bowl, probably.
+TALK_ID_YOUNG_MAN_BIRTHDAY_20_111_5001#2164	В общем, за ещё один год совместной деревенской	Anyway, here's to another year of enjoying the village
+TALK_ID_YOUNG_MAN_BIRTHDAY_20_111_5001#2228	жизни. С днём рождения, <player>!	life together. Happy birthday, <player>!
+TALK_ID_YOUNG_MAN_ROUTINE_20_111_1104#724	Честно, смотрел бы часами... Помогает	Honestly, I could look at it for hours... Helps to keep
+TALK_ID_YOUNG_MAN_ROUTINE_20_111_1104#788	унять нервы, знаешь ли.	the nerves at bay, y'know.
+TALK_ID_YOUNG_MAN_ROUTINE_20_111_2202#660	Уф, как жжёт...	Ugh, that stings...
+TALK_ID_YOUNG_MAN_ROUTINE_20_111_2202#956	Но если помнить, что это знак отличия,	Well, as long as I remember to think of it as a badge of
+TALK_ID_YOUNG_MAN_ROUTINE_20_111_2202#1020	то не так уж и страшно...	honor, it won't so bad...
+TALK_ID_YOUNG_MAN_ROUTINE_20_111_4004#660	Мы с землёй немного отдыхаем	The soil and I are getting a little R&R in preparation
+TALK_ID_YOUNG_MAN_ROUTINE_20_111_4004#724	перед весной.	for the spring.

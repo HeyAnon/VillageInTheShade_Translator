@@ -1,0 +1,8 @@
+# updatetext.dat: хвосты многострочных реплик (русский перенесён в предыдущую строку)
+@table updatetext
+@slot en
+UPDATE_TEXT_1_20#972		     Tobari has given her request to restore the hokora and all additional farmland has been purchased.
+UPDATE_TEXT_1_20#1084		     Nago has taken up residence in the village and all additional farmland has been purchased.
+UPDATE_TEXT_1_20#1252		     Reach Autumn of the 1st year and purchase at least one piece of furniture from either the General
+UPDATE_TEXT_1_20#1420		*The events that unlock these new features will not trigger during certain sections of the main story 
+UPDATE_TEXT_1_20#1476		or on days with thunderstorms.

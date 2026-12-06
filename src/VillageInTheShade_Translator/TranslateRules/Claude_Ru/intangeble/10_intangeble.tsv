@@ -1,0 +1,425 @@
+# intangeble.dat: КЛЮЧ#смещение EN-пары<TAB>ru<TAB>оригинал EN
+@table intangeble
+@slot en
+INTANGEBLE_ID_CRAFT_RECIPE_00#16	Получен чертёж: «Деревянный сундук»!	Obtained the Wooden Chest blueprint!
+INTANGEBLE_ID_CRAFT_RECIPE_01#16	Получен чертёж: «Маленький факел»!	Obtained the Small Torch blueprint!
+INTANGEBLE_ID_CRAFT_RECIPE_02#16	Получен чертёж: «Деревянное садовое покрытие»!	Obtained the Wooden Path blueprint!
+INTANGEBLE_ID_CRAFT_RECIPE_03#16	Получен чертёж: «Каменное садовое покрытие»!	Obtained the Stone Path blueprint!
+INTANGEBLE_ID_CRAFT_RECIPE_04#16	Получен чертёж: «Деревянная ограда»!	Obtained the Wooden Fence blueprint!
+INTANGEBLE_ID_CRAFT_RECIPE_05#16	Получен чертёж: «Деревянные ворота»!	Obtained the Wooden Gate blueprint!
+INTANGEBLE_ID_CRAFT_RECIPE_06#16	Получен чертёж: «Сборщик древесного сока»!	Obtained the Tapper blueprint!
+INTANGEBLE_ID_CRAFT_RECIPE_07#16	Получен чертёж: «Вязанка дров»!	Obtained the Firewood Bundle blueprint!
+INTANGEBLE_ID_CRAFT_RECIPE_08#16	Получен саженец дерева для укрытия!	Obtained the Hidden Tree Sapling!
+INTANGEBLE_ID_CRAFT_RECIPE_09#16	Получен чертёж: «Бочка для солений»!	Obtained the Preserving Barrel blueprint!
+INTANGEBLE_ID_CRAFT_RECIPE_10#16	Получен чертёж: «Улей»!	Obtained the Beehive Box blueprint!
+INTANGEBLE_ID_CRAFT_RECIPE_11#16	Получен чертёж: «Лисья маска»!	Obtained the Kitsune Mask blueprint!
+INTANGEBLE_ID_CRAFT_RECIPE_12#16	Получен чертёж: «Японская кукла»!	Obtained the Japanese Doll blueprint!
+INTANGEBLE_ID_CRAFT_RECIPE_13#16	Получен чертёж: «Походный котелок»!	Obtained the Mess Kit blueprint!
+INTANGEBLE_ID_CRAFT_RECIPE_14#16	Получен чертёж: «Прикормка»!	Obtained the Fish Bait blueprint!
+INTANGEBLE_ID_CRAFT_RECIPE_15#16	Получен чертёж: «Плавильная печь»!	Obtained the Blast Furnace blueprint!
+INTANGEBLE_ID_CRAFT_RECIPE_16#16	Получен чертёж: «Походные шарики»!	Obtained the Hyorogan blueprint!
+INTANGEBLE_ID_CRAFT_RECIPE_17#16	Получен чертёж: «Машина для майонеза»!	Obtained the Mayo Processor blueprint!
+INTANGEBLE_ID_CRAFT_RECIPE_18#16	Получен чертёж: «Серия деревянной мебели»!	Obtained the Wooden series furniture blueprint set!
+INTANGEBLE_ID_CRAFT_RECIPE_19#16	Получен чертёж: «Маленький плюшевый мишка»!	Obtained the Small Teddy Bear blueprint!
+INTANGEBLE_ID_CRAFT_RECIPE_20#16	Получен чертёж: «Тележка с цветами»!	Obtained the Flower Wagon blueprint!
+INTANGEBLE_ID_CRAFT_RECIPE_21#16	Получен чертёж: «Сухоцветы»!	Obtained the Dried Flowers blueprint!
+INTANGEBLE_ID_CRAFT_RECIPE_22#16	Получен чертёж: «Маленькая картина»!	Obtained the Small Painting blueprint!
+INTANGEBLE_ID_CRAFT_RECIPE_23#16	Получен чертёж: «Ручной бумажный фонарь»!	Obtained the Paper Lantern blueprint!
+INTANGEBLE_ID_CRAFT_RECIPE_24#16	Получен чертёж: «Ваза»!	Obtained the Vase blueprint!
+INTANGEBLE_ID_CRAFT_RECIPE_25#16	Получен чертёж: «Резной деревянный медведь»!	Obtained the Carved Wooden Bear blueprint!
+INTANGEBLE_ID_CRAFT_RECIPE_26#16	Получен чертёж: «Вязаный шарф»!	Obtained the Handknit Muffler blueprint!
+INTANGEBLE_ID_CRAFT_RECIPE_27#16	Получен чертёж: «Кокэдама»!	Obtained the Kokedama blueprint!
+INTANGEBLE_ID_CRAFT_RECIPE_28#16	Получен чертёж: «Мокугё»!	Obtained the Wooden Fish Bell blueprint!
+INTANGEBLE_ID_CRAFT_RECIPE_29#16	Получен чертёж: «Соробан»!	Obtained the Abacus blueprint!
+INTANGEBLE_ID_CRAFT_RECIPE_30#16	Получен чертёж: «Бамбуковая стрекоза»!	Obtained the Bamboo Dragonfly blueprint!
+INTANGEBLE_ID_CRAFT_RECIPE_31#16	Получен чертёж: «Кувшин»!	Obtained the Pot blueprint!
+INTANGEBLE_ID_CRAFT_RECIPE_32#16	Получен чертёж: «Сложенный футон»!	Obtained the Folded Futon blueprint!
+INTANGEBLE_ID_CRAFT_RECIPE_33#16	Получен чертёж: «Утопленный очаг ирори»!	Obtained the Sunken Hearth blueprint!
+INTANGEBLE_ID_CRAFT_RECIPE_34#16	Получен чертёж: «Пасхальное яйцо»!	Obtained the Easter Eggs blueprint!
+INTANGEBLE_ID_CRAFT_RECIPE_35#16	Получен чертёж: «Бамбуковая пугалка сиси-одоси»!	Obtained the Deer Scarer blueprint!
+INTANGEBLE_ID_CRAFT_RECIPE_36#16	Получен чертёж: «Куча веток»!	Obtained the Pile of Branches blueprint!
+INTANGEBLE_ID_CRAFT_RECIPE_37#16	Получен чертёж: «Цветочный горшок»!	Obtained the Flowerpot blueprint!
+INTANGEBLE_ID_CRAFT_RECIPE_38#16	Получен чертёж: «Корзина для урожая»!	Obtained the Harvest Basket blueprint!
+INTANGEBLE_ID_CRAFT_RECIPE_39#16	Получен чертёж: «Пирамидка из камней»!	Obtained the Stacked Stones blueprint!
+INTANGEBLE_ID_CRAFT_RECIPE_40#16	Получен чертёж: «Садовый камень»!	Obtained the Garden Stones blueprint!
+INTANGEBLE_ID_CRAFT_RECIPE_41#16	Получен чертёж: «Чаша с кувшинками»!	Obtained the Water Lily Pot blueprint!
+INTANGEBLE_ID_CRAFT_RECIPE_42#16	Получен чертёж: «Табличка»!	Obtained the Signboard blueprint!
+INTANGEBLE_ID_CRAFT_RECIPE_43#16	Получен чертёж: «Фонарь из камней»!	Obtained the Rustic Rock Lantern blueprint!
+INTANGEBLE_ID_CRAFT_RECIPE_44#16	Получен чертёж: «Замшелый камень»!	Obtained the Mossy Stones blueprint!
+INTANGEBLE_ID_CRAFT_RECIPE_45#16	Получен чертёж: «Стопка ящиков»!	Obtained the Box Pile blueprint!
+INTANGEBLE_ID_CRAFT_RECIPE_46#16	Получен чертёж: «Большой камень для дорожки»!	Obtained the Large Stepping Stones blueprint!
+INTANGEBLE_ID_CRAFT_RECIPE_47#16	Получен чертёж: «Маленький камень для дорожки»!	Obtained the Small Stepping Stones blueprint!
+INTANGEBLE_ID_CRAFT_RECIPE_48#16	Получен чертёж: «Куст и камень»!	Obtained the Shrub & Rock blueprint!
+INTANGEBLE_ID_CRAFT_RECIPE_49#16	Получен чертёж: «Садовая скамья»!	Obtained the Teahouse Bench blueprint!
+INTANGEBLE_ID_CRAFT_RECIPE_50#16	Получен чертёж: «Стопка рулонов сена»!	Obtained the Hay Bale Heap blueprint!
+INTANGEBLE_ID_CRAFT_RECIPE_51#16	Получен чертёж: «Качели»!	Obtained the Swing blueprint!
+INTANGEBLE_ID_CRAFT_RECIPE_52#16	Получен чертёж: «Ванночка для ног»!	Obtained the Foot Bath blueprint!
+INTANGEBLE_ID_CRAFT_RECIPE_53#16	Получен чертёж: «Сад камней»!	Obtained the Rock Garden blueprint!
+INTANGEBLE_ID_CRAFT_RECIPE_54#16	Получен чертёж: «Биотоп»!	Obtained the Biotope blueprint!
+INTANGEBLE_ID_CRAFT_RECIPE_55#16	Получен чертёж: «Коричневый гобелен»!	Obtained the Tapestry blueprint!
+INTANGEBLE_ID_CRAFT_RECIPE_56#16	Получен чертёж: «Коричневый венок»!	Obtained the Wreath blueprint!
+INTANGEBLE_ID_CRAFT_RECIPE_57#16	Получен чертёж: «Коричневая горизонтальная картина»!	Obtained the Oblong Painting blueprint!
+INTANGEBLE_ID_CRAFT_RECIPE_58#16	Получен чертёж: «Коричневая гирлянда»!	Obtained the Pennant Banner blueprint!
+INTANGEBLE_ID_CRAFT_RECIPE_59#16	Получен чертёж: «Коричневый стильный ковёр»!	Obtained the Cool Rug blueprint!
+INTANGEBLE_ID_CRAFT_RECIPE_60#16	Получен чертёж: «Коричневый современный ковёр»!	Obtained the Modern Rug blueprint!
+INTANGEBLE_ID_CRAFT_RECIPE_61#16	Получен чертёж: «Коричневый плетёный ковёр»!	Obtained the Rattan Rug blueprint!
+INTANGEBLE_ID_CRAFT_RECIPE_62#16	Получен чертёж: «Коричневый элегантный ковёр»!	Obtained the Mature Rug blueprint!
+INTANGEBLE_ID_CRAFT_RECIPE_63#16	Получен чертёж: «Медный кубок»!	Obtained the Bronze Trophy blueprint!
+INTANGEBLE_ID_CRAFT_RECIPE_64#16	Получен чертёж: «Серебряный кубок»!	Obtained the Silver Trophy blueprint!
+INTANGEBLE_ID_CRAFT_RECIPE_65#16	Получен чертёж: «Золотой кубок»!	Obtained the Gold Trophy blueprint!
+INTANGEBLE_ID_CRAFT_RECIPE_66#16	Получен чертёж: «Большой факел»!	Obtained the Large Torch blueprint!
+INTANGEBLE_ID_CRAFT_RECIPE_67#16	Получен чертёж: «Стильная мебель»!	Obtained the Cool series furniture blueprint set!
+INTANGEBLE_ID_CRAFT_RECIPE_68#16	Получен чертёж: «Современная мебель»!	Obtained the Modern series furniture blueprint set!
+INTANGEBLE_ID_CRAFT_RECIPE_69#16	Получен чертёж: «Плетёная мебель»!	Obtained the Rattan series furniture blueprint set!
+INTANGEBLE_ID_CRAFT_RECIPE_70#16	Получен чертёж: «Элегантная мебель»!	Obtained the Mature Furnishings blueprint set!
+INTANGEBLE_ID_CRAFT_RECIPE_71#16	Получен чертёж: «Очаг»!	Obtained the Stove blueprint!
+INTANGEBLE_ID_CRAFT_RECIPE_72#16	Получен чертёж: «Жаровня ситирин»!	Obtained the Charcoal Grill blueprint!
+INTANGEBLE_ID_CRAFT_RECIPE_73#16	Получен чертёж: «Костёр»!	Obtained the Campfire blueprint!
+INTANGEBLE_ID_CRAFT_RECIPE_74#16	Получен чертёж: «Настенная лисья маска»!	Obtained the Hanging Kitsune Mask blueprint!
+INTANGEBLE_ID_CRAFT_RECIPE_75#16	Получен чертёж: «Настенная маска тэнгу»!	Obtained the Hanging Tengu Mask blueprint!
+INTANGEBLE_ID_CRAFT_RECIPE_76#16	Получен чертёж: «Настенная маска ханья»!	Obtained the Hanging Hannya Mask blueprint!
+INTANGEBLE_ID_CRAFT_RECIPE_77#16	Получен чертёж: «Настенная маска окамэ»!	Obtained the Hanging Okame Mask blueprint!
+INTANGEBLE_ID_CRAFT_RECIPE_78#16	Получен чертёж: «Лисья маска»!	Obtained the Kitsune Mask blueprint!
+INTANGEBLE_ID_CRAFT_RECIPE_79#16	Получен чертёж: «Маска ханья»!	Obtained the Hannya Mask blueprint!
+INTANGEBLE_ID_CRAFT_RECIPE_80#16	Получен чертёж: «Маска окамэ»!	Obtained the Okame Mask blueprint!
+INTANGEBLE_ID_CRAFT_RECIPE_81#16	Получен чертёж: «Маска тэнгу»!	Obtained the Tengu Mask blueprint!
+INTANGEBLE_ID_RECIPE_01#16	Получен рецепт: «Простой завтрак»!	Obtained the Rustic Breakfast recipe!
+INTANGEBLE_ID_RECIPE_02#16	Получен рецепт: «Омлет-рулет с даси»!	Obtained the Rolled Omelet recipe!
+INTANGEBLE_ID_RECIPE_03#16	Получен рецепт: «Варёное яйцо»!	Obtained the Boiled Eggs recipe!
+INTANGEBLE_ID_RECIPE_04#16	Получен рецепт: «Яичница-болтунья»!	Obtained the Scrambled Eggs recipe!
+INTANGEBLE_ID_RECIPE_05#16	Получен рецепт: «Колбаски на гриле»!	Obtained the Grilled Sausages recipe!
+INTANGEBLE_ID_RECIPE_06#16	Получен рецепт: «Тост с маслом и вареньем»!	Obtained the Jam 'n' Butter Toast recipe!
+INTANGEBLE_ID_RECIPE_07#16	Получен рецепт: «Круассан»!	Obtained the Croissants recipe!
+INTANGEBLE_ID_RECIPE_08#16	Получен рецепт: «Пицца „Маргарита“»!	Obtained the Margherita Pizza recipe!
+INTANGEBLE_ID_RECIPE_09#16	Получен рецепт: «Очадзукэ с умэ»!	Obtained the Plum Ochazuke recipe!
+INTANGEBLE_ID_RECIPE_10#16	Получен рецепт: «Обед с онигири и соленьями»!	Obtained the Rice Balls with Pickles recipe!
+INTANGEBLE_ID_RECIPE_11#16	Получен рецепт: «Жареная рыба»!	Obtained the Grilled Fish recipe!
+INTANGEBLE_ID_RECIPE_12#16	Получен рецепт: «Спаржа в беконе»!	Obtained the Aspara-Bacon recipe!
+INTANGEBLE_ID_RECIPE_13#16	Получен рецепт: «Луковый суп»!	Obtained the French Onion Soup recipe!
+INTANGEBLE_ID_RECIPE_14#16	Получен рецепт: «Потофё с луком»!	Obtained the Onion Pot-Au-Feu recipe!
+INTANGEBLE_ID_RECIPE_15#16	Получен рецепт: «Горох в даси»!	Obtained the Boiled Green Peas recipe!
+INTANGEBLE_ID_RECIPE_16#16	Получен рецепт: «Репа с мясным соусом»!	Obtained the Turnip 'n' Meat Ankake recipe!
+INTANGEBLE_ID_RECIPE_17#16	Получен рецепт: «Картофельный гратен»!	Obtained the Potato Gratin recipe!
+INTANGEBLE_ID_RECIPE_18#16	Получен рецепт: «Картофель фри»!	Obtained the French Fries recipe!
+INTANGEBLE_ID_RECIPE_19#16	Получен рецепт: «Карри для взрослых»!	Obtained the Grown-Up Curry recipe!
+INTANGEBLE_ID_RECIPE_20#16	Получен рецепт: «Детский карри»!	Obtained the Kids' Curry recipe!
+INTANGEBLE_ID_RECIPE_21#16	Получен рецепт: «Салат с редисом»!	Obtained the Radish Salad recipe!
+INTANGEBLE_ID_RECIPE_22#16	Получен рецепт: «Голубцы»!	Obtained the Cabbage Rolls recipe!
+INTANGEBLE_ID_RECIPE_23#16	Получен рецепт: «Тонкацу»!	Obtained the Tonkatsu recipe!
+INTANGEBLE_ID_RECIPE_24#16	Получен рецепт: «Жареные овощи»!	Obtained the Vegetable Stir-Fry recipe!
+INTANGEBLE_ID_RECIPE_25#16	Получен рецепт: «Салат „Цезарь“»!	Obtained the Caesar Salad recipe!
+INTANGEBLE_ID_RECIPE_26#16	Получен рецепт: «Минестроне»!	Obtained the Minestrone recipe!
+INTANGEBLE_ID_RECIPE_27#16	Получен рецепт: «Котлета из тофу»!	Obtained the Tofu Hamburg Steak recipe!
+INTANGEBLE_ID_RECIPE_28#16	Получен рецепт: «Капрезе»!	Obtained the Caprese Salad recipe!
+INTANGEBLE_ID_RECIPE_29#16	Получен рецепт: «Гора помидоров»!	Obtained the Tomato Tower recipe!
+INTANGEBLE_ID_RECIPE_30#16	Получен рецепт: «Баклажанное изобилие»!	Obtained the Eggplant Platter recipe!
+INTANGEBLE_ID_RECIPE_31#16	Получен рецепт: «Перец с мясной начинкой»!	Obtained the Stuffed Bell Peppers recipe!
+INTANGEBLE_ID_RECIPE_32#16	Получен рецепт: «Тыквенный суп»!	Obtained the Pumpkin Soup recipe!
+INTANGEBLE_ID_RECIPE_33#16	Получен рецепт: «Тушёная тыква»!	Obtained the Simmered Pumpkin recipe!
+INTANGEBLE_ID_RECIPE_34#16	Получен рецепт: «Темпура из дикоросов»!	Obtained the Forager's Tempura recipe!
+INTANGEBLE_ID_RECIPE_35#16	Получен рецепт: «Целый огурец»!	Obtained the Whole Cucumbers recipe!
+INTANGEBLE_ID_RECIPE_36#16	Получен рецепт: «Кукурузный суп»!	Obtained the Corn Soup recipe!
+INTANGEBLE_ID_RECIPE_37#16	Получен рецепт: «Жареная кукуруза»!	Obtained the Grilled Corn recipe!
+INTANGEBLE_ID_RECIPE_38#16	Получен рецепт: «Мясо и овощи на шпажках»!	Obtained the Meat 'n' Veggie Kabobs recipe!
+INTANGEBLE_ID_RECIPE_39#16	Получен рецепт: «Спринг-роллы»!	Obtained the Spring Rolls recipe!
+INTANGEBLE_ID_RECIPE_40#16	Получен рецепт: «Мясо с имбирём»!	Obtained the Ginger Pork recipe!
+INTANGEBLE_ID_RECIPE_41#16	Получен рецепт: «Чеснок в фольге»!	Obtained the Foil-Roasted Garlic recipe!
+INTANGEBLE_ID_RECIPE_42#16	Получен рецепт: «Стейк»!	Obtained the Steak recipe!
+INTANGEBLE_ID_RECIPE_43#16	Получен рецепт: «Индейка, запечённая целиком»!	Obtained the Roast Turkey recipe!
+INTANGEBLE_ID_RECIPE_44#16	Получен рецепт: «Бараньи котлеты на косточке»!	Obtained the Lamb Chops recipe!
+INTANGEBLE_ID_RECIPE_45#16	Получен рецепт: «Дория с соусом демиглас»!	Obtained the Demi-Glace Doria recipe!
+INTANGEBLE_ID_RECIPE_46#16	Получен рецепт: «Острый жареный корень лотоса»!	Obtained the Spicy Lotus Root Sauté recipe!
+INTANGEBLE_ID_RECIPE_47#16	Получен рецепт: «Закуска из эдамаме»!	Obtained the Side of Edamame recipe!
+INTANGEBLE_ID_RECIPE_48#16	Получен рецепт: «Холодная соба»!	Obtained the Zaru Soba recipe!
+INTANGEBLE_ID_RECIPE_49#16	Получен рецепт: «Тануки-соба»!	Obtained the Tanuki Soba recipe!
+INTANGEBLE_ID_RECIPE_50#16	Получен рецепт: «Холодный удон»!	Obtained the Zaru Udon recipe!
+INTANGEBLE_ID_RECIPE_51#16	Получен рецепт: «Кицунэ-удон»!	Obtained the Kitsune Udon recipe!
+INTANGEBLE_ID_RECIPE_52#16	Получен рецепт: «Обед как дома»!	Obtained the "Taste of Home" Meal recipe!
+INTANGEBLE_ID_RECIPE_53#16	Получен рецепт: «Тяванмуси с дарами гор»!	Obtained the Montane Chawanmushi recipe!
+INTANGEBLE_ID_RECIPE_54#16	Получен рецепт: «Жареные мацутакэ»!	Obtained the Roasted Matsutakes recipe!
+INTANGEBLE_ID_RECIPE_55#16	Получен рецепт: «Согревающее набэ»!	Obtained the Warm 'n' Cozy Hotpot recipe!
+INTANGEBLE_ID_RECIPE_56#16	Получен рецепт: «Древесные грибы с яйцом»!	Obtained the Wood Ear 'n' Egg Sauté recipe!
+INTANGEBLE_ID_RECIPE_57#16	Получен рецепт: «Пинчос»!	Obtained the Pinchos recipe!
+INTANGEBLE_ID_RECIPE_58#16	Получен рецепт: «Куриные шашлычки»!	Obtained the Yakitori Skewers recipe!
+INTANGEBLE_ID_RECIPE_59#16	Получен рецепт: «Гёдза»!	Obtained the Gyoza recipe!
+INTANGEBLE_ID_RECIPE_60#16	Получен рецепт: «Омурайсу»!	Obtained the Omurice recipe!
+INTANGEBLE_ID_RECIPE_61#16	Получен рецепт: «Рагу с говядиной»!	Obtained the Beef Stew recipe!
+INTANGEBLE_ID_RECIPE_62#16	Получен рецепт: «Сливочное рагу»!	Obtained the White Stew recipe!
+INTANGEBLE_ID_RECIPE_63#16	Получен рецепт: «Сукияки»!	Obtained the Sukiyaki recipe!
+INTANGEBLE_ID_RECIPE_64#16	Получен рецепт: «Банья кауда»!	Obtained the Bagna Càuda recipe!
+INTANGEBLE_ID_RECIPE_65#16	Получен рецепт: «Аю, жаренная с солью»!	Obtained the Salt-Grilled Sweetfish recipe!
+INTANGEBLE_ID_RECIPE_66#16	Получен рецепт: «Фирменный рамэн»!	Obtained the Signature Ramen recipe!
+INTANGEBLE_ID_RECIPE_67#16	Получен рецепт: «Мясной пирог»!	Obtained the Meat Pie recipe!
+INTANGEBLE_ID_RECIPE_68#16	Получен рецепт: «Спагетти»!	Obtained the Spaghetti recipe!
+INTANGEBLE_ID_RECIPE_69#16	Получен рецепт: «Никуман»!	Obtained the Meat Buns recipe!
+INTANGEBLE_ID_RECIPE_70#16	Получен рецепт: «Жареный рис»!	Obtained the Fried Rice recipe!
+INTANGEBLE_ID_RECIPE_71#16	Получен рецепт: «Дзони»!	Obtained the Zoni recipe!
+INTANGEBLE_ID_RECIPE_72#16	Получен рецепт: «Рисовая каша с семью травами»!	Obtained the Seven-Herb Porridge recipe!
+INTANGEBLE_ID_RECIPE_73#16	Получен рецепт: «Рис с угрём»!	Obtained the Unaju recipe!
+INTANGEBLE_ID_RECIPE_74#16	Получен рецепт: «Салат со спаржей»!	Obtained the Asparagus Salad recipe!
+INTANGEBLE_ID_RECIPE_75#16	Получен рецепт: «Касива-моти»!	Obtained the Kashiwa Mochi recipe!
+INTANGEBLE_ID_RECIPE_76#16	Получен рецепт: «Ассорти лесных плодов»!	Obtained the Mountain Fruit Mix recipe!
+INTANGEBLE_ID_RECIPE_77#16	Получен рецепт: «Пудинг»!	Obtained the Flan recipe!
+INTANGEBLE_ID_RECIPE_78#16	Получен рецепт: «Арбуз для летнего дня»!	Obtained the Summery Watermelon recipe!
+INTANGEBLE_ID_RECIPE_79#16	Получен рецепт: «Дыня мечты»!	Obtained the Reverie Melon recipe!
+INTANGEBLE_ID_RECIPE_80#16	Получен рецепт: «Персиковое желе»!	Obtained the White Peach Jelly recipe!
+INTANGEBLE_ID_RECIPE_81#16	Получен рецепт: «Ягодная панна-котта»!	Obtained the Berry Panna Cotta recipe!
+INTANGEBLE_ID_RECIPE_82#16	Получен рецепт: «Очень ягодное парфе»!	Obtained the Very Berry Parfait recipe!
+INTANGEBLE_ID_RECIPE_83#16	Получен рецепт: «Парфе с манго»!	Obtained the Mango Parfait recipe!
+INTANGEBLE_ID_RECIPE_84#16	Получен рецепт: «Клубничный торт»!	Obtained the Strawberry Cake recipe!
+INTANGEBLE_ID_RECIPE_85#16	Получен рецепт: «Фруктовый торт»!	Obtained the Fresh Fruit Cake recipe!
+INTANGEBLE_ID_RECIPE_86#16	Получен рецепт: «Десерт „Монблан“»!	Obtained the Mont Blanc recipe!
+INTANGEBLE_ID_RECIPE_87#16	Получен рецепт: «Тарт с виноградом»!	Obtained the Grape Tart recipe!
+INTANGEBLE_ID_RECIPE_88#16	Получен рецепт: «Яблочный пирог»!	Obtained the Apple Pie recipe!
+INTANGEBLE_ID_RECIPE_89#16	Получен рецепт: «Молочное желе на агаре»!	Obtained the Agar Milk Jelly recipe!
+INTANGEBLE_ID_RECIPE_90#16	Получен рецепт: «Миндальное желе»!	Obtained the Almond Tofu recipe!
+INTANGEBLE_ID_RECIPE_91#16	Получен рецепт: «Шоколадное ассорти»!	Obtained the Assorted Chocolates recipe!
+INTANGEBLE_ID_RECIPE_92#16	Получен рецепт: «Хурма в сиропе»!	Obtained the Persimmon Compote recipe!
+INTANGEBLE_ID_RECIPE_93#16	Получен рецепт: «Лимон в мёде»!	Obtained the Honeyed Lemons recipe!
+INTANGEBLE_ID_RECIPE_94#16	Получен рецепт: «Лимонный торт»!	Obtained the Lemon Cake recipe!
+INTANGEBLE_ID_RECIPE_95#16	Получен рецепт: «Шоколадный гато»!	Obtained the Gâteau au Chocolat recipe!
+INTANGEBLE_ID_RECIPE_96#16	Получен рецепт: «Десерт из батата»!	Obtained the Sweet Potato Cakes recipe!
+INTANGEBLE_ID_RECIPE_97#16	Получен рецепт: «Чайное мороженое»!	Obtained the Three-Tea Ice Cream recipe!
+INTANGEBLE_ID_RECIPE_98#16	Получен рецепт: «Банановый йогурт»!	Obtained the Banana Yogurt recipe!
+INTANGEBLE_ID_RECIPE_99#16	Получен рецепт: «Банан в шоколаде»!	Obtained the Chocolate Bananas recipe!
+INTANGEBLE_ID_RECIPE_100#16	Получен рецепт: «Чайный набор»!	Obtained the Tea Set recipe!
+INTANGEBLE_ID_RECIPE_101#16	Получен рецепт: «Набор зелёного чая»!	Obtained the Green Tea Set recipe!
+INTANGEBLE_ID_RECIPE_102#16	Получен рецепт: «Набор улуна»!	Obtained the Oolong Tea Set recipe!
+INTANGEBLE_ID_RECIPE_103#16	Получен рецепт: «Набор ходзитя»!	Obtained the Hojicha Tea Set recipe!
+INTANGEBLE_ID_RECIPE_104#16	Получен рецепт: «Набор маття»!	Obtained the Matcha Tea Set recipe!
+INTANGEBLE_ID_RECIPE_105#16	Получен рецепт: «Фруктовый сок-микс»!	Obtained the Mixed Juice recipe!
+INTANGEBLE_ID_RECIPE_106#16	Получен рецепт: «Торт на день рождения»!	Obtained the Birthday Cake recipe!
+INTANGEBLE_ID_RECIPE_107#16	Получен рецепт: «Онигири с солью»!	Obtained the Salted Rice Balls recipe!
+INTANGEBLE_ID_RECIPE_108#16	Получен рецепт: «Тираси-суси с золотой пудрой»!	Obtained the Gold Leaf Chirashi recipe!
+INTANGEBLE_ID_RECIPE_109#16	Получен рецепт: «Пудинг с соевым соусом»!	Obtained the Soy Sauce Flan recipe!
+INTANGEBLE_ID_RECIPE_110#16	Получен рецепт: «Молочный чай с тапиокой»!	Obtained the Boba Milk Tea recipe!
+INTANGEBLE_ID_RECIPE_111#16	Получен рецепт: «Обед с жареным лососем»!	Obtained the Grilled Salmon Meal recipe!
+INTANGEBLE_ID_RECIPE_112#16	Получен рецепт: «Мясной суп с тофу»!	Obtained the Meat and Tofu Soup recipe!
+INTANGEBLE_ID_RECIPE_113#16	Получен рецепт: «Картофельные моти»!	Obtained the Potato Mochi recipe!
+INTANGEBLE_ID_RECIPE_114#16	Получен рецепт: «Котлета мэнти-кацу»!	Obtained the Menchi-Katsu recipe!
+INTANGEBLE_ID_RECIPE_115#16	Получен рецепт: «Лимонад»!	Obtained the Sparkling Lemonade recipe!
+INTANGEBLE_ID_RECIPE_116#16	Получен рецепт: «Мелкая рыба во фритюре»!	Obtained the Small-Fry Fritters recipe!
+INTANGEBLE_ID_RECIPE_117#16	Получен рецепт: «Якисоба»!	Obtained the Yakisoba recipe!
+INTANGEBLE_ID_RECIPE_118#16	Получен рецепт: «Яблоко в карамели»!	Obtained the Candy Apple recipe!
+INTANGEBLE_ID_RECIPE_119#16	Получен рецепт: «Газировка с мороженым»!	Obtained the Ice Cream Float recipe!
+INTANGEBLE_ID_RECIPE_120#16	Печёный батат (без рецепта)	Roasted Sweet Potato (No Recipe)
+INTANGEBLE_ID_WHISTLE_SONG_05#16	Выучена мелодия «Песнь чуда?»!	Learned the Miracle Whistle...?
+INTANGEBLE_ID_WHISTLE_SONG_10#16	Выучена мелодия «Свист дождя»!	Learned the Rain Whistle!
+INTANGEBLE_ID_WHISTLE_SONG_02#16	Выучена мелодия «Позвать скот»!	Learned the Livestock Whistle!
+INTANGEBLE_ID_SHRINE_REPAIR_01#16	Ветхое святилище отремонтировано!	Repaired the dilapidated hokora!
+INTANGEBLE_ID_SHRINE_REPAIR_02#16	Ремонт святилища продвинулся дальше!	Further repaired the hokora!
+INTANGEBLE_ID_SHRINE_REPAIR_03#16	Ремонт святилища продвинулся дальше!	Further repaired the hokora!
+INTANGEBLE_ID_SHRINE_REPAIR_04#16	Ремонт святилища продвинулся дальше!	Further repaired the hokora!
+INTANGEBLE_ID_SHRINE_REPAIR_05#16	Великолепное святилище готово!	The splendid hokora has been completed!
+INTANGEBLE_ID_SACRED_ITEM_SONG#16	Священная реликвия «Песнь чуда»: мелодия выучена.	Learned the sacred treasure "Miracle Call Whistle"!
+INTANGEBLE_ID_SACRED_ITEM_SKIN#16	Получена священная реликвия «Шкура нуэ».	Obtained the sacred treasure "Nue Pelt"!
+INTANGEBLE_ID_SACRED_ITEM_HATCHET_1#16	Получена священная реликвия «Щербатый тесак».	Obtained the sacred treasure "Chipped Machete"!
+INTANGEBLE_ID_SACRED_ITEM_HATCHET_2#16	Получена священная реликвия «Камнерезный тесак».	Obtained the sacred treasure "Rockrending Machete"!
+INTANGEBLE_ID_SECRET_QUEST_AXE_00#16	Рубка деревьев: 10 раз!	Chopped down 10 trees or logs!
+INTANGEBLE_ID_SECRET_QUEST_AXE_01#16	Рубка деревьев: 50 раз!	Chopped down 50 trees or logs!
+INTANGEBLE_ID_SECRET_QUEST_AXE_02#16	Рубка деревьев: 100 раз!	Chopped down 100 trees or logs!
+INTANGEBLE_ID_SECRET_QUEST_AXE_03#16	Рубка деревьев: 500 раз!	Chopped down 500 trees or logs!
+INTANGEBLE_ID_SECRET_QUEST_AXE_04#16	Рубка деревьев: 1000 раз!	Chopped down 1,000 trees or logs!
+INTANGEBLE_ID_SECRET_QUEST_PICKAXE_00#16	Разбивание камней: 10 раз!	Broke 10 stones!
+INTANGEBLE_ID_SECRET_QUEST_PICKAXE_01#16	Разбивание камней: 50 раз!	Broke 50 stones!
+INTANGEBLE_ID_SECRET_QUEST_PICKAXE_02#16	Разбивание камней: 100 раз!	Broke 100 stones!
+INTANGEBLE_ID_SECRET_QUEST_PICKAXE_03#16	Разбивание камней: 500 раз!	Broke 500 stones!
+INTANGEBLE_ID_SECRET_QUEST_PICKAXE_04#16	Разбивание камней: 1000 раз!	Broke 1,000 stones!
+INTANGEBLE_ID_SECRET_QUEST_SICKLE_00#16	Скашивание сорняков: 100 раз!	Cut 100 bushels of grass!
+INTANGEBLE_ID_SECRET_QUEST_SICKLE_01#16	Скашивание сорняков: 500 раз!	Cut 500 bushels of grass!
+INTANGEBLE_ID_SECRET_QUEST_SICKLE_02#16	Скашивание сорняков: 1000 раз!	Cut 1,000 bushels of grass!
+INTANGEBLE_ID_SECRET_QUEST_SICKLE_03#16	Скашивание сорняков: 5000 раз!	Cut 5,000 bushels of grass!
+INTANGEBLE_ID_SECRET_QUEST_SICKLE_04#16	Скашивание сорняков: 10000 раз!	Cut 10,000 bushels of grass!
+INTANGEBLE_ID_SECRET_QUEST_HOE_00#16	Вспашка грядок: 10 раз!	Tilled soil 10 times!
+INTANGEBLE_ID_SECRET_QUEST_HOE_01#16	Вспашка грядок: 50 раз!	Tilled soil 50 times!
+INTANGEBLE_ID_SECRET_QUEST_HOE_02#16	Вспашка грядок: 100 раз!	Tilled soil 100 times!
+INTANGEBLE_ID_SECRET_QUEST_HOE_03#16	Вспашка грядок: 500 раз!	Tilled soil 500 times!
+INTANGEBLE_ID_SECRET_QUEST_HOE_04#16	Вспашка грядок: 1000 раз!	Tilled soil 1,000 times!
+INTANGEBLE_ID_SECRET_QUEST_PLOW_00#16	Вспашка рисового поля: 10 раз!	Dug 10 paddies!
+INTANGEBLE_ID_SECRET_QUEST_PLOW_01#16	Вспашка рисового поля: 50 раз!	Dug 50 paddies!
+INTANGEBLE_ID_SECRET_QUEST_PLOW_02#16	Вспашка рисового поля: 100 раз!	Dug 100 paddies!
+INTANGEBLE_ID_SECRET_QUEST_PLOW_03#16	Вспашка рисового поля: 500 раз!	Dug 500 paddies!
+INTANGEBLE_ID_SECRET_QUEST_PLOW_04#16	Вспашка рисового поля: 1000 раз!	Dug 1,000 paddies!
+INTANGEBLE_ID_SECRET_QUEST_FISHING_00#16	Рыбалка: 10 раз!	Caught 10 fish!
+INTANGEBLE_ID_SECRET_QUEST_FISHING_01#16	Рыбалка: 25 раз!	Caught 25 fish!
+INTANGEBLE_ID_SECRET_QUEST_FISHING_02#16	Рыбалка: 50 раз!	Caught 50 fish!
+INTANGEBLE_ID_SECRET_QUEST_FISHING_03#16	Рыбалка: 100 раз!	Caught 100 fish!
+INTANGEBLE_ID_SECRET_QUEST_FISHING_04#16	Рыбалка: 300 раз!	Caught 300 fish!
+INTANGEBLE_ID_SECRET_QUEST_HUNTING_00#16	Охота с луком: 3 раза!	Hunted 3 times with a bow!
+INTANGEBLE_ID_SECRET_QUEST_HUNTING_01#16	Охота с луком: 10 раз!	Hunted 10 times with a bow!
+INTANGEBLE_ID_SECRET_QUEST_HUNTING_02#16	Охота с луком: 25 раз!	Hunted 25 times with a bow!
+INTANGEBLE_ID_SECRET_QUEST_HUNTING_03#16	Охота с луком: 50 раз!	Hunted 50 times with a bow!
+INTANGEBLE_ID_SECRET_QUEST_HUNTING_04#16	Охота с луком: 100 раз!	Hunted 100 times with a bow!
+INTANGEBLE_ID_SECRET_QUEST_TRAP_00#16	Охота с ловушками: 3 раза!	Trapped 3 wild animals!
+INTANGEBLE_ID_SECRET_QUEST_TRAP_01#16	Охота с ловушками: 10 раз!	Trapped 10 wild animals!
+INTANGEBLE_ID_SECRET_QUEST_TRAP_02#16	Охота с ловушками: 25 раз!	Trapped 25 wild animals!
+INTANGEBLE_ID_SECRET_QUEST_TRAP_03#16	Охота с ловушками: 50 раз!	Trapped 50 wild animals!
+INTANGEBLE_ID_SECRET_QUEST_TRAP_04#16	Охота с ловушками: 100 раз!	Trapped 100 wild animals!
+INTANGEBLE_ID_SECRET_QUEST_COLLECTION_00#16	Сбор дикоросов: 10 раз!	Gathered 10 forageables!
+INTANGEBLE_ID_SECRET_QUEST_COLLECTION_01#16	Сбор дикоросов: 30 раз!	Gathered 30 forageables!
+INTANGEBLE_ID_SECRET_QUEST_COLLECTION_02#16	Сбор дикоросов: 100 раз!	Gathered 100 forageables!
+INTANGEBLE_ID_SECRET_QUEST_COLLECTION_03#16	Сбор дикоросов: 250 раз!	Gathered 250 forageables!
+INTANGEBLE_ID_SECRET_QUEST_COLLECTION_04#16	Сбор дикоросов: 500 раз!	Gathered 500 forageables!
+INTANGEBLE_ID_SECRET_QUEST_HARVEST_00#16	Сбор урожая: 5 раз!	Harvested 5 crops!
+INTANGEBLE_ID_SECRET_QUEST_HARVEST_01#16	Сбор урожая: 20 раз!	Harvested 20 crops!
+INTANGEBLE_ID_SECRET_QUEST_HARVEST_02#16	Сбор урожая: 100 раз!	Harvested 100 crops!
+INTANGEBLE_ID_SECRET_QUEST_HARVEST_03#16	Сбор урожая: 500 раз!	Harvested 500 crops!
+INTANGEBLE_ID_SECRET_QUEST_HARVEST_04#16	Сбор урожая: 1000 раз!	Harvested 1,000 crops!
+INTANGEBLE_ID_SECRET_QUEST_HARVEST_05#16	Сбор урожая: 10000 раз!	Harvested 10,000 crops!
+INTANGEBLE_ID_SECRET_QUEST_LIVESTOCK_00#16	Сбор животноводческой продукции: 5 раз!	Harvested 5 animal products!
+INTANGEBLE_ID_SECRET_QUEST_LIVESTOCK_01#16	Сбор животноводческой продукции: 20 раз!	Harvested 20 animal products!
+INTANGEBLE_ID_SECRET_QUEST_LIVESTOCK_02#16	Сбор животноводческой продукции: 100 раз!	Harvested 100 animal products!
+INTANGEBLE_ID_SECRET_QUEST_LIVESTOCK_03#16	Сбор животноводческой продукции: 500 раз!	Harvested 500 animal products!
+INTANGEBLE_ID_SECRET_QUEST_LIVESTOCK_04#16	Сбор животноводческой продукции: 1000 раз!	Harvested 1,000 animal products!
+INTANGEBLE_ID_SECRET_QUEST_ANIMAL_00#16	Общение с животными: 20 раз!	Interacted with animals 20 times!
+INTANGEBLE_ID_SECRET_QUEST_ANIMAL_01#16	Общение с животными: 50 раз!	Interacted with animals 50 times!
+INTANGEBLE_ID_SECRET_QUEST_ANIMAL_02#16	Общение с животными: 100 раз!	Interacted with animals 100 times!
+INTANGEBLE_ID_SECRET_QUEST_ANIMAL_03#16	Общение с животными: 300 раз!	Interacted with animals 300 times!
+INTANGEBLE_ID_SECRET_QUEST_ANIMAL_04#16	Общение с животными: 500 раз!	Interacted with animals 500 times!
+INTANGEBLE_ID_SECRET_QUEST_CRAFT_00#16	Изготовление предметов на верстаке: 10 раз!	Crafted 10 items at the workbench!
+INTANGEBLE_ID_SECRET_QUEST_CRAFT_01#16	Изготовление предметов на верстаке: 25 раз!	Crafted 25 items at the workbench!
+INTANGEBLE_ID_SECRET_QUEST_CRAFT_02#16	Изготовление предметов на верстаке: 50 раз!	Crafted 50 items at the workbench!
+INTANGEBLE_ID_SECRET_QUEST_CRAFT_03#16	Изготовление предметов на верстаке: 100 раз!	Crafted 100 items at the workbench!
+INTANGEBLE_ID_SECRET_QUEST_CRAFT_04#16	Изготовление предметов на верстаке: 500 раз!	Crafted 500 items at the workbench!
+INTANGEBLE_ID_SECRET_QUEST_COOKING_00#16	Готовка: 1 раз!	Cooked for the first time!
+INTANGEBLE_ID_SECRET_QUEST_COOKING_01#16	Готовка: 5 раз!	Cooked 5 dishes!
+INTANGEBLE_ID_SECRET_QUEST_COOKING_02#16	Готовка: 20 раз!	Cooked 20 dishes!
+INTANGEBLE_ID_SECRET_QUEST_COOKING_03#16	Готовка: 50 раз!	Cooked 50 dishes!
+INTANGEBLE_ID_SECRET_QUEST_COOKING_04#16	Готовка: 100 раз!	Cooked 100 dishes!
+INTANGEBLE_ID_SECRET_QUEST_PROCESSING_MACHINE_00#16	Изготовление продукции: 5 раз!	Created 5 processed goods!
+INTANGEBLE_ID_SECRET_QUEST_PROCESSING_MACHINE_01#16	Изготовление продукции: 15 раз!	Created 15 processed goods!
+INTANGEBLE_ID_SECRET_QUEST_PROCESSING_MACHINE_02#16	Изготовление продукции: 30 раз!	Created 30 processed goods!
+INTANGEBLE_ID_SECRET_QUEST_PROCESSING_MACHINE_03#16	Изготовление продукции: 50 раз!	Created 50 processed goods!
+INTANGEBLE_ID_SECRET_QUEST_PROCESSING_MACHINE_04#16	Изготовление продукции: 100 раз!	Created 100 processed goods!
+INTANGEBLE_ID_SECRET_QUEST_ENCYCLOPEDIA_00#16	В энциклопедии уже 50 записей!	Registered 50 entries in the field guide!
+INTANGEBLE_ID_SECRET_QUEST_ENCYCLOPEDIA_01#16	В энциклопедии уже 150 записей!	Registered 150 entries in the field guide!
+INTANGEBLE_ID_SECRET_QUEST_ENCYCLOPEDIA_02#16	В энциклопедии уже 300 записей!	Registered 300 entries in the field guide!
+INTANGEBLE_ID_SECRET_QUEST_ENCYCLOPEDIA_03#16	В энциклопедии уже 500 записей!	Registered 500 entries in the field guide!
+INTANGEBLE_ID_SECRET_QUEST_ENCYCLOPEDIA_04#16	В энциклопедии уже 1000 записей!	Registered 1,000 entries in the field guide!
+INTANGEBLE_ID_SECRET_QUEST_ENCYCLOPEDIA_05#16	Энциклопедия заполнена полностью!	Registered all entries in the field guide!
+INTANGEBLE_ID_SECRET_QUEST_BIRD_DROP_00#16	Сбор птичьих находок: 3 раза!	Picked up 3 dropped items from wild birds!
+INTANGEBLE_ID_SECRET_QUEST_BIRD_DROP_01#16	Сбор птичьих находок: 10 раз!	Picked up 10 dropped items from wild birds!
+INTANGEBLE_ID_SECRET_QUEST_BIRD_DROP_02#16	Сбор птичьих находок: 20 раз!	Picked up 20 dropped items from wild birds!
+INTANGEBLE_ID_SECRET_QUEST_BIRD_DROP_03#16	Сбор птичьих находок: 50 раз!	Picked up 50 dropped items from wild birds!
+INTANGEBLE_ID_SECRET_QUEST_BIRD_DROP_04#16	Сбор птичьих находок: 100 раз!	Picked up 100 dropped items from wild birds!
+INTANGEBLE_ID_SECRET_QUEST_CLINIC_00#16	Обращение в клинику: 1 раз!	Visited the clinic for the first time!
+INTANGEBLE_ID_SECRET_QUEST_CLINIC_01#16	Обращение в клинику: 2 раза!	Visited the clinic for a second time!
+INTANGEBLE_ID_SECRET_QUEST_CLINIC_02#16	Обращение в клинику: 4 раза!	Visited the clinic 4 times!
+INTANGEBLE_ID_SECRET_QUEST_CLINIC_03#16	Обращение в клинику: 7 раз!	Visited the clinic 7 times!
+INTANGEBLE_ID_SECRET_QUEST_CLINIC_04#16	Обращение в клинику: 10 раз!	Visited the clinic 10 times!
+INTANGEBLE_ID_SECRET_QUEST_VILLAGER_00#16	Дружба с жителями: 1 человек!	Became friends with 1 resident!
+INTANGEBLE_ID_SECRET_QUEST_VILLAGER_01#16	Дружба с жителями: 3 человека!	Became friends with 3 residents!
+INTANGEBLE_ID_SECRET_QUEST_VILLAGER_02#16	Дружба с жителями: 6 человек!	Became friends with 6 residents!
+INTANGEBLE_ID_SECRET_QUEST_VILLAGER_03#16	Дружба с жителями: 10 человек!	Became friends with 10 residents!
+INTANGEBLE_ID_SECRET_QUEST_VILLAGER_04#16	Дружба с жителями: 14 человек!	Became friends with 14 residents!
+INTANGEBLE_ID_SECRET_QUEST_CONSTRUCTION_00#16	Строительство в саду: 1 раз!	Built a structure in the garden!
+INTANGEBLE_ID_SECRET_QUEST_CONSTRUCTION_01#16	Строительство в саду: 5 раз!	Built 5 structures in the garden!
+INTANGEBLE_ID_SECRET_QUEST_CONSTRUCTION_02#16	Строительство в саду: 15 раз!	Built 15 structures in the garden!
+INTANGEBLE_ID_SECRET_QUEST_CONSTRUCTION_03#16	Строительство в саду: 25 раз!	Built 25 structures in the garden!
+INTANGEBLE_ID_SECRET_QUEST_CONSTRUCTION_04#16	Строительство в саду: 50 раз!	Built 50 structures in the garden!
+INTANGEBLE_ID_SECRET_QUEST_SUB_QUEST_00#16	Поручения жителей: 5 раз!	Completed 5 requests from residents!
+INTANGEBLE_ID_SECRET_QUEST_SUB_QUEST_01#16	Поручения жителей: 15 раз!	Completed 15 requests from residents!
+INTANGEBLE_ID_SECRET_QUEST_SUB_QUEST_02#16	Поручения жителей: 30 раз!	Completed 30 requests from residents!
+INTANGEBLE_ID_SECRET_QUEST_SUB_QUEST_03#16	Поручения жителей: 50 раз!	Completed 50 requests from residents!
+INTANGEBLE_ID_SECRET_QUEST_SUB_QUEST_04#16	Поручения жителей: 100 раз!	Completed 100 requests from residents!
+INTANGEBLE_ID_SECRET_QUEST_ANVIL_00#16	Все инструменты улучшены до медных или выше!	Upgraded all tools to copper or higher!
+INTANGEBLE_ID_SECRET_QUEST_ANVIL_01#16	Все инструменты улучшены до стальных или выше!	Upgraded all tools to steel or higher!
+INTANGEBLE_ID_SECRET_QUEST_ANVIL_02#16	Все инструменты улучшены до золотых или выше!	Upgraded all tools to gold or higher!
+INTANGEBLE_ID_SECRET_QUEST_ANVIL_03#16	Все инструменты улучшены до метеоритных!	Upgraded all tools with meteoric iron!
+INTANGEBLE_ID_SECRET_QUEST_HOLIDAY_SPRING#16	На празднике цветения волан отбит 15 раз подряд!	Returned 15 shots in one rally at the Cherry Blossom Festival!
+INTANGEBLE_ID_SECRET_QUEST_HOLIDAY_SUMMER#16	Покупки на летней ярмарке: 10 раз!	Made 10 purchases at the Summer Festival!
+INTANGEBLE_ID_SECRET_QUEST_HOLIDAY_AUTUMN#16	На празднике урожая отлично испечён батат!	Successfully roasted sweet potatoes at the Harvest Festival!
+INTANGEBLE_ID_SECRET_QUEST_HOLIDAY_WINTER#16	На празднике конца года удалось как следует истолочь моти!	Successfully made mochi at the New Year's Festival!
+INTANGEBLE_ID_RELEASE_CLOTHING_02#16	Теперь доступно: «Комбинезон»!	I can now wear overalls!
+INTANGEBLE_ID_RELEASE_CLOTHING_03#16	Теперь доступно: «Юбка»!	I can now wear a school skirt!
+INTANGEBLE_ID_RELEASE_CLOTHING_04#16	Теперь доступно: «Дафлкот»!	I can now wear a duffle coat!
+INTANGEBLE_ID_RELEASE_CLOTHING_05#16	Теперь доступно: «Вязаный жилет»!	I can now wear a sweater vest!
+INTANGEBLE_ID_RELEASE_CLOTHING_06#16	Теперь доступно: «Пижама»!	I can now wear pajamas!
+INTANGEBLE_ID_RELEASE_CLOTHING_07#16	Теперь доступно: «Пончо»!	I can now wear a poncho!
+INTANGEBLE_ID_RELEASE_CLOTHING_08#16	Теперь доступно: «Дождевик»!	I can now wear a raincoat!
+INTANGEBLE_ID_RELEASE_CLOTHING_09#16	Теперь доступно: «Платье»!	I can now wear a one-piece dress!
+INTANGEBLE_ID_RELEASE_CLOTHING_10#16	Теперь доступно: «Мужской траурный костюм»!	I can now wear a funeral suit!
+INTANGEBLE_ID_RELEASE_CLOTHING_11#16	Теперь доступно: «Женский траурный наряд»!	I can now wear a funeral dress!
+INTANGEBLE_ID_RELEASE_CLOTHING_12#16	Теперь доступно: «Дзимбэй»!	I can now wear a jinbei!
+INTANGEBLE_ID_RELEASE_CLOTHING_13#16	Теперь доступно: «Тренчкот»!	I can now wear a trench coat!
+INTANGEBLE_ID_RELEASE_COLLAR_02#16	Теперь доступно: «Шарф»!	I can now wear a muffler!
+INTANGEBLE_ID_RELEASE_COLLAR_03#16	Теперь доступно: «Пушистый воротник»!	I can now wear a fluffy scarf!
+INTANGEBLE_ID_RELEASE_ACCESSORY_01#16	Теперь доступно: «Соломенная шляпа»!	I can now wear a straw hat!
+INTANGEBLE_ID_RELEASE_ACCESSORY_02#16	Теперь доступно: «Берет»!	I can now wear a beret!
+INTANGEBLE_ID_RELEASE_ACCESSORY_03#16	Теперь доступно: «Ковбойская шляпа»!	I can now wear a cowboy hat!
+INTANGEBLE_ID_RELEASE_ACCESSORY_04#16	Теперь доступно: «Шляпа сыщика»!	I can now wear a detective hat!
+INTANGEBLE_ID_RELEASE_ACCESSORY_05#16	Теперь доступно: «Ночной колпак»!	I can now wear a nightcap!
+INTANGEBLE_ID_RELEASE_ACCESSORY_06#16	Теперь доступно: «Весенний венок»!	I can now wear a spring flower crown!
+INTANGEBLE_ID_RELEASE_ACCESSORY_07#16	Теперь доступно: «Летний венок»!	I can now wear a summer flower crown!
+INTANGEBLE_ID_RELEASE_ACCESSORY_08#16	Теперь доступно: «Осенний венок»!	I can now wear an autumn flower crown!
+INTANGEBLE_ID_RELEASE_ACCESSORY_09#16	Теперь доступно: «Зимний венок»!	I can now wear a winter flower crown!
+INTANGEBLE_ID_RELEASE_ACCESSORY_10#16	Теперь доступно: «Шляпа волшебника»!	I can now wear a witch hat!
+INTANGEBLE_ID_RELEASE_ACCESSORY_11#16	Теперь доступно: «Кепка»!	I can now wear a cap!
+INTANGEBLE_ID_RELEASE_ACCESSORY_12#16	Теперь доступно: «Коническая шляпа»!	I can now wear a sedge hat!
+INTANGEBLE_ID_RELEASE_ACCESSORY_30#16	Теперь доступно: «Лисья маска»!	I can now wear a kitsune mask!
+INTANGEBLE_ID_RELEASE_ACCESSORY_31#16	Теперь доступно: «Маска ханья»!	I can now wear a hannya mask!
+INTANGEBLE_ID_RELEASE_ACCESSORY_32#16	Теперь доступно: «Маска окамэ»!	I can now wear an okame mask!
+INTANGEBLE_ID_RELEASE_ACCESSORY_33#16	Теперь доступно: «Корона»!	I can now wear a crown!
+INTANGEBLE_ID_RELEASE_ACCESSORY_34#16	Теперь доступно: «Значок с нотой»!	I can now wear a music note badge!
+INTANGEBLE_ID_RELEASE_ACCESSORY_35#16	Теперь доступно: «Заколка-бабочка»!	I can now wear a butterfly pin!
+INTANGEBLE_ID_RELEASE_ACCESSORY_36#16	Теперь доступно: «Заколка-цветок»!	I can now wear a flower pin!
+INTANGEBLE_ID_RELEASE_ACCESSORY_37#16	Теперь доступно: «Маска тэнгу»!	I can now wear a tengu mask!
+INTANGEBLE_ID_RELEASE_ACCESSORY_50#16	Теперь доступно: «Бантик»!	I can now wear a ribbon!
+INTANGEBLE_ID_RELEASE_ACCESSORY_51#16	Теперь доступно: «Бантик из шнурка»!	I can now wear a ribbon tie!
+INTANGEBLE_ID_RELEASE_ACCESSORY_52#16	Теперь доступно: «Заколка с бубенчиком»!	I can now wear a bell hair ornament!
+INTANGEBLE_ID_RELEASE_ACCESSORY_53#16	Теперь доступно: «Помпон»!	I can now wear a pom pom hair tie!
+INTANGEBLE_ID_RELEASE_ACCESSORY_60#16	Теперь доступно: «Бантик с заячьими ушами»!	I can now wear a bunny ear ribbon!
+INTANGEBLE_ID_RELEASE_ACCESSORY_62#16	Теперь доступно: «Чепчик»!	I can now wear a frilly headband!
+INTANGEBLE_ID_RELEASE_ACCESSORY_63#16	Теперь доступно: «Наушники»!	I can now wear headphones!
+INTANGEBLE_ID_RELEASE_ACCESSORY_70#16	Теперь доступно: «Маска для сна»!	I can now wear an eye mask!
+INTANGEBLE_ID_RELEASE_ACCESSORY_71#16	Теперь доступно: «Защитные очки»!	I can now wear goggles!
+INTANGEBLE_ID_RELEASE_ACCESSORY_72#16	Теперь доступно: «Очки»!	I can now wear glasses!
+INTANGEBLE_ID_RELEASE_ACCESSORY_73#16	Теперь доступно: «Солнцезащитные очки»!	I can now wear sunglasses!
+INTANGEBLE_ID_RELEASE_ACCESSORY_74#16	Теперь доступно: «Монокль»!	I can now wear a monocle!
+INTANGEBLE_ID_RELEASE_BAG_01#16	Теперь доступно: «Школьный ранец»!	I can now wear a school backpack!
+INTANGEBLE_ID_RELEASE_BAG_02#16	Теперь доступно: «Рюкзак»!	I can now wear a backpack!
+INTANGEBLE_ID_RELEASE_BAG_03#16	Теперь доступно: «Кошачий рюкзак»!	I can now wear a cat bag!
+INTANGEBLE_ID_RELEASE_BAG_04#16	Теперь доступно: «Заплечная рама»!	I can now wear a shoiko
+INTANGEBLE_ID_RELEASE_BAG_05#16	Теперь доступно: «Корзина»!	I can now wear a backpack basket!
+INTANGEBLE_ID_RELEASE_FRONT_HAIRSTYLE_05#16	Чёлка: открыт вариант «Чёлка, зачёсанная набок»!	Learned how to style Sidesweep bangs!
+INTANGEBLE_ID_RELEASE_FRONT_HAIRSTYLE_08#16	Чёлка: открыт вариант «Прямой пробор с загнутыми концами»!	Learned how to style Center Part bangs!
+INTANGEBLE_ID_RELEASE_FRONT_HAIRSTYLE_10#16	Чёлка: открыт вариант «Зачёс назад»!	Learned how to style Slicked-back bangs!
+INTANGEBLE_ID_RELEASE_FRONT_HAIRSTYLE_11#16	Чёлка: открыт вариант «Прямой пробор и волны»!	Learned how to style Center Wavy bangs!
+INTANGEBLE_ID_RELEASE_FRONT_HAIRSTYLE_12#16	Чёлка: открыт вариант «Естественный прямой пробор»!	Learned how to style Blunt-cut Center Part bangs!
+INTANGEBLE_ID_RELEASE_FRONT_HAIRSTYLE_14#16	Чёлка: открыт вариант «Короткая ровная чёлка»!	Learned how to style Blunt-cut Extra Short bangs!
+INTANGEBLE_ID_RELEASE_FRONT_HAIRSTYLE_15#16	Чёлка: открыт вариант «Боковой пробор с прядями»!	Learned how to style Side Part bangs!
+INTANGEBLE_ID_RELEASE_FRONT_HAIRSTYLE_16#16	Чёлка: открыт вариант «Косичка сбоку»!	Learned how to style Side Braid bangs!
+INTANGEBLE_ID_RELEASE_FRONT_HAIRSTYLE_17#16	Чёлка: открыт вариант «Пышные волосы»!	Learned how to style Fluffy bangs!
+INTANGEBLE_ID_RELEASE_FRONT_HAIRSTYLE_18#16	Чёлка: открыт вариант «Неровная прямая чёлка»!	Learned how to style Blunt-cut Uneven bangs!
+INTANGEBLE_ID_RELEASE_FRONT_HAIRSTYLE_19#16	Чёлка: открыт вариант «Влажные волны»!	Learned how to style Wet 'n' Wavy bangs!
+INTANGEBLE_ID_RELEASE_BACK_HAIRSTYLE_08#16	Причёска сзади: открыт вариант «Рожки»!	Learned how to style Horn Buns!
+INTANGEBLE_ID_RELEASE_BACK_HAIRSTYLE_10#16	Причёска сзади: открыт вариант «Торчащие ростки»!	Learned how to style Spiky Twin Tails!
+INTANGEBLE_ID_RELEASE_BACK_HAIRSTYLE_12#16	Причёска сзади: открыт вариант «Два полухвоста»!	Learned how to style Half-up Pigtails!
+INTANGEBLE_ID_RELEASE_BACK_HAIRSTYLE_14#16	Причёска сзади: открыт вариант «Хвост сбоку»!	Learned how to style a Side Ponytail!
+INTANGEBLE_ID_RELEASE_BACK_HAIRSTYLE_16#16	Причёска сзади: открыт вариант «Короткие непослушные волосы»!	Learned how to style Messy Short Hair!
+INTANGEBLE_ID_RELEASE_BACK_HAIRSTYLE_17#16	Причёска сзади: открыт вариант «Пучок сбоку»!	Learned how to style a Side Bun!
+INTANGEBLE_ID_RELEASE_BACK_HAIRSTYLE_18#16	Причёска сзади: открыт вариант «Коса»!	Learned how to style a Braid!
+INTANGEBLE_ID_RELEASE_BACK_HAIRSTYLE_19#16	Причёска сзади: открыт вариант «Две косы»!	Learned how to style Twin Braids!
+INTANGEBLE_ID_RELEASE_BACK_HAIRSTYLE_20#16	Причёска сзади: открыт вариант «Два пучка»!	Learned how to style Bubble Braids!
+INTANGEBLE_ID_RELEASE_BACK_HAIRSTYLE_21#16	Причёска сзади: открыт вариант «Два изящных хвоста»!	Learned how to style Drill Curl Pigtails!
+INTANGEBLE_ID_RELEASE_BACK_HAIRSTYLE_22#16	Причёска сзади: открыт вариант «Два пучка в китайском стиле»!	Learned how to style Twin Bun Loops!
+INTANGEBLE_ID_RELEASE_BACK_HAIRSTYLE_24#16	Причёска сзади: открыт вариант «Длинные волнистые волосы»!	Learned how to style Long Waves!
+INTANGEBLE_ID_RELEASE_BACK_HAIRSTYLE_25#16	Причёска сзади: открыт вариант «Афро»!	Learned how to style an Afro!
+INTANGEBLE_ID_RELEASE_BACK_HAIRSTYLE_26#16	Причёска сзади: открыт вариант «Длинные волосы с ровным срезом»!	Learned how to style Blunt-cut Long Hair!
+INTANGEBLE_ID_RELEASE_BACK_HAIRSTYLE_29#16	Причёска сзади: открыт вариант «Самурайский хвост»!	Learned how to style Samurai Ponytail!
+INTANGEBLE_ID_OTHER_00#16	Получена карта деревни.	Received a map of Kagatsu Village
+INTANGEBLE_ID_OTHER_01#16	Получено 100 иен.	Received 100 yen
+INTANGEBLE_ID_OTHER_02#16	Получено 500 иен.	Received 500 yen
+INTANGEBLE_ID_OTHER_03#16	Получена «Чешуя хозяина водоёма»!	Obtained the Lord's Scale!
+INTANGEBLE_ID_OTHER_04#16	Похищен ключ от флигеля.	Stole the key to the guest house
+INTANGEBLE_ID_OTHER_05#16	Получены карандаш и блокнот.	Received a pencil and notebook
+INTANGEBLE_ID_OTHER_06#16	Получено тело Кодамы.	Received Kodama's body
+INTANGEBLE_ID_OTHER_07#16	Получен ключ от библиотеки.	Received the library key
+INTANGEBLE_ID_OTHER_08#16	Получен участок в деревне Кагацу.	Received land in Kagatsu Village
+INTANGEBLE_ID_OTHER_09#16	Получено <gamevalue GAME_VALUE_TALK_NUM> иен.	Received <gamevalue GAME_VALUE_TALK_NUM> yen
+INTANGEBLE_ID_OTHER_10#16	Получено «Лисье абураагэ»!	Obtained the Fox's Fried Tofu!
+INTANGEBLE_ID_OTHER_11#16	Получено 1000 иен.	Received 1,000 yen
+INTANGEBLE_ID_RELEASE_HUNTING_AREA#16	Открыт доступ к новым охотничьим угодьям!	I can now enter a new hunting area!
+INTANGEBLE_ID_RELEASE_SICKLE#16	Получен серп!	Obtained a sickle!
+INTANGEBLE_ID_RELEASE_BAG_LV2#16	Сумка стала вместительнее!	My bag's gotten bigger!
+INTANGEBLE_ID_RELEASE_BAG_LV3#16	Сумка стала ещё вместительнее!	My bag's even bigger than before!
