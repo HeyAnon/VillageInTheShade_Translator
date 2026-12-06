@@ -1,0 +1,4 @@
+# itemtype.dat: КЛЮЧ#смещение EN-пары<TAB>ru<TAB>оригинал EN
+@table itemtype
+@slot en
+ITEM_TYPE_CONSUME#24	Расходные предметы	Single Use

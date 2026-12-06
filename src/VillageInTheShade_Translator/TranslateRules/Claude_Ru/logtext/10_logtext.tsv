@@ -1,0 +1,95 @@
+# logtext.dat: КЛЮЧ#смещение EN-пары<TAB>ru<TAB>оригинал EN
+@table logtext
+@slot en
+LOG_STAMINA_HALF#16	Понемногу наваливается усталость...	I'm starting to feel kind of tired...
+LOG_STAMINA_QUARTER#16	Усталость становится сильнее...	I think I'm on my last legs...
+LOG_STAMINA_ZERO#16	От усталости нет сил двигаться...	 I'm so tired, I can barely stand up straight...
+LOG_WATER_ZERO#16	Лейка пуста...	 My watering can's empty.
+LOG_INVENTORY_FULL#16	В инвентаре нет места, чтобы это достать	 I don't think my bag can fit anything else right now.
+LOG_INVENTORY_FULL_DROP_ITEM#16	В инвентаре нет места, чтобы это подобрать	 I don't think my bag can fit anything else right now.
+LOG_INVENTORY_FULL_BUY#16	В инвентаре нет места для покупки	 I don't think my bag can fit anything else right now.
+LOG_WHISTLED_SONG#16	Исполнен свист: <value 1>	Whistled the <value 1>.
+LOG_ERROR_NO_PUT#16	Здесь нельзя поставить	 I can't place this here.
+LOG_CAN_NOT_SIT#16	Здесь нельзя сесть	 Seat could not be reached.
+LOG_MEMOLIST_FULL#16	Нет места для новых заметок	 My notebook's full.
+LOG_MEMO_COMPLETE#16	Условие заметки выполнено!	Requirements met for noted item!
+LOG_MEMO_INCOMPLETE#16	Условие заметки снова не выполнено	Requirements no longer met for noted item.
+LOG_MEMO_REGISTRATION#16	Добавлено в заметки	Note added.
+LOG_INVENTORY_FULL_GET_ITEM#16	В инвентаре нет места, чтобы это получить	 I don't think my bag can fit anything else right now.
+LOG_FORCE_SLEEP#16	Уже не получается бороться со сном...	 I can't keep my eyes open any longer...
+LOG_ERROR_PRESENT_DAY_LIMIT#16	Можно дарить не больше 1 подарка в день	Only one gift can be given per day.
+LOG_ERROR_PRESENT_WEEK_LIMIT#16	Можно дарить не больше 2 подарков в неделю	Only two gifts can be given per week.
+LOG_SILO_FULL#16	Внутри нет места, чтобы добавить ещё	 It's full.
+LOG_LACK_MONEY#16	Не хватает денег...	 I don't have enough money.
+LOG_NOT_GACHAPON#16	На сегодня попытки закончились...	 I can't spin for any more capsules today.
+LOG_LACK_MATERIAL#16	Не хватает материалов...	 I don't have enough materials.
+LOG_DROP_GENERATE_ITEM#16	То, что не поместилось, осталось на земле	Some items left behind due to insufficient space.
+LOG_LACK_STORE_STOCK#16	Нет в наличии...	 Looks like it's out of stock.
+LOG_NO_BED#16	В доме обязательно должна быть кровать	 I should place this bed down inside the house.
+LOG_NO_BREAK#16	Пока не получается это разрушить...	 Looks like I can't break this yet.
+LOG_SOLD_OUT#16	Всё распродано...	 It's sold out...
+LOG_CAN_NOT_SOWING#16	Похоже, пока нельзя посадить...	 Looks like I can't plant this yet.
+LOG_PUT_OFFERING_FLOWER#16	Нужно прийти завтра...	 I'll come again tomorrow.
+LOG_SALE_LOCK#16	Пока нельзя купить...	 I can't buy this yet.
+LOG_NO_LIVESTOCKPLACE#16	Пока нет подходящего помещения для содержания...	 I don't have a place to keep it in yet.
+LOG_FAIR_CHILD_LIVESTOCK#16	Молодняк нельзя представлять на выставке	 Only adult livestock can be entered.
+LOG_CAN_NOT_SOWING_PLACE#16	Здесь нельзя посадить	 I can't plant this here.
+LOG_NO_COIN#16	Не хватает монет...	 I don't have enough tokens.
+LOG_NOT_PASS#16	Дальше пока не пройти	 I can't get past yet.
+LOG_WHISTLE_DOG_UNREACHABLE#16	Похоже, сюда не получится добраться...	 I guess they can't reach me here.
+LOG_WHISTLE_DOG_UNCALLABLE#16	Сейчас нельзя позвать	 I can't call for them right now.
+LOG_WHISTLE_DOG_LATE_NIGHT#16	Похоже, спит...	 I think they might be sleeping.
+LOG_MEMO_REMOVE#16	Заметка удалена	Note erased.
+LOG_MEMO_ADD#16	Добавлено в заметки: <value 1>	<value 1> noted.
+LOG_NO_PLACEMENT_TREE_GIMMICK#16	Нельзя разместить на растущем дереве	 I can only place this on mature trees.
+LOG_NO_HUNTING_LICENSE_DAMAGED#16	На это животное пока нет охотничьей лицензии	 That animal isn't covered by my hunting permits.
+LOG_NO_HUNTING_LICENSE#16	На это животное ещё не было охотничьей лицензии...	 That animal wasn't covered by my hunting permits...
+LOG_NO_PLACEMENT_STUMP_GIMMICK#16	Нельзя разместить на пне	 I don't think I can place this on a stump.
+LOG_NO_TREE_SHAKE_HARVEST#16	На этом дереве нет плодов	 There's nothing I can shake out of this tree.
+LOG_NO_CERTIFICATE_ITEM#16	Нет ни одного подтверждения охоты	 I don't have any hunting certificates on hand.
+LOG_FULL_HUNT_REWARD_BOX#16	Сначала нужно освободить место в сундуке с наградами	 I should sort out the reward box first.
+LOG_NO_SWEET_POTATO#16	Нет батата...	 I don't have any sweet potatoes on hand.
+LOG_NO_FUEL#16	Не хватает каменного или древесного угля...	 I don't have enough coal or charcoal.
+LOG_NO_DYE_MATERIAL#16	Не хватает костей мелких животных или сосновой смолы...	 I don't have enough small-game bones or pine resin.
+LOG_REMOVAL_ERROR_CHEST#16	Нельзя убрать сундук, пока в нём есть вещи	 I shouldn't remove this chest while there's still stuff inside.
+LOG_REMOVAL_ERROR_LIVESTOCK#16	Нельзя убрать: внутри есть животные	 I shouldn't remove this building while there's still animals inside.
+LOG_REMOVAL_ERROR_CONSTRUCT#16	Нельзя убрать: внутри есть вещи	 I shouldn't remove things when they still have stuff inside.
+LOG_SHOP_CLOSED#16	Сейчас закрыто...	 Looks like they're closed right now.
+LOG_NOT_ENOUGHT_ITEM#16	Не хватает: <value 1>...	 I don't have enough <value 1>...
+LOG_FORBID_RELEASE_ITEM#16	Этот предмет нельзя выбросить	 I probably shouldn't throw this away.
+LOG_FORBID_SELL_ITEM#16	Этот предмет нельзя продать	 I probably shouldn't sell this.
+LOG_TRAP_PLACEMENT_LIMIT_AREA#16	Поблизости есть такая же ловушка	 I shouldn't put two of the same trap nearby.
+LOG_TRAP_PLACEMENT_LIMIT#16	Больше не поместится...	 I can't place any more traps right now.
+LOG_GIMMICK_PLACEMENT_LIMIT#16	Вокруг слишком много вещей...	 It's too cluttered around here.
+LOG_GIMMICK_PLACEMENT_INDOOR#16	Это нужно поставить в помещении	This belongs indoors.
+LOG_GIMMICK_PLACEMENT_OUTDOOR#16	Это нужно поставить снаружи	This belongs outdoors.
+LOG_GIMMICK_PLACEMENT_MYHOSUE#16	Это нужно поставить дома	This belongs in a house.
+LOG_NO_USE#16	Здесь нельзя использовать	 I can't use this here.
+LOG_CONSTRUCTION_IN_PROGRESS#16	Уже идёт строительство другого здания...	 My farm has something under construction already.
+LOG_FORBID_DIVIDE_STOCK#16	Этот предмет нельзя разделить	 I can't split this item.
+LOG_FORBID_ADD_ITEM#16	Больше не унести...	 I can't carry any more of these.
+LOG_FORBID_REVERSE_ARCHITECTURE#16	При переносе это здание нельзя развернуть	 This building cannot be rotated when relocated.
+LOG_SHIPPING_PRICE_MAX#16	Больше денег выплачиваться не будет	 Further payment cannot be made.
+LOG_NOT_DISCARD_CHEST#16	Нельзя забрать: внутри есть вещи, которые нельзя выбросить	 Cannot be removed while non-discardable item is inside.
+LOG_NOT_DISCARD_TABLE#16	Нельзя забрать: сверху есть вещи, которые нельзя выбросить	 Cannot be removed while non-discardable item is on top.
+LOG_CRAFT_NOT_CRAFT_MORE#16	Уже изготовлено	 I already crafted this.
+LOG_NOT_SOWING_FERTILIZER#16	Здесь нельзя внести удобрение	 I can't use fertilizer here.
+LOG_NOT_EQUIP_ACCESSORY#16	С этой причёской надеть не получится...	 I can't wear that with this hairstyle. 
+LOG_DETACH_ACCESSORY#16	Несовместимые аксессуары сняты	Incompatible accessory removed.
+LOG_GIMMICK_PLACEMENT_OBSTACLE_UNIT#16	Нельзя поставить, стоя здесь...	 I can't put this here.
+LOG_HAVE_MEMO#16	Это уже записано в заметках	 I already noted this item.
+LOG_SHIPPING_SLOT_FULL#16	Больше нельзя отгрузить...	 Looks like I can't ship anything else right now.
+LOG_ITEM_LOST_CURSED_RED_CANDLE#16	Красная свеча догорела...	The red candle went out. 
+LOG_ITEM_LOST_CURSED_BLUE_CANDLE#16	Синяя свеча догорела...	The blue candle went out.
+LOG_ITEM_LOST_TRAP#16	Ловушка сломалась...	 Looks like the trap's broken.
+LOG_HORROR_01_TEXT_02#16	Пресле...дуют... Зло... Помо...ги!! Помо...ги!!	@#%!! #@%?? &!!@#% !!%&#@ @#%!!
+LOG_GIMMICK_UNLOCKED#16	Замок открыт	The lock's open.
+LOG_GIMMICK_NO_KEY#16	Заперто на замок...	It's locked.
+LOG_TEST_RESTAURANT_EATING#16	Сцена: приём пищи	Demo_Eating
+LOG_SUBMIT_CERTIFICATE#16	Сдано: <value 1>	Submitted <value 1>.
+LOG_STORY_02_008#16	Уплачено 1000 иен	Paid 1,000 yen.
+LOG_NOT_COOKING#16	Пока неизвестно, как это готовить...	 I don't know how to cook anything.
+LOG_CATALOG_FULL#16	Можно заказать не больше 4 видов...	 I can't order more than 5 types...
+LOG_CATALOG_FORBID_LETTER#16	Похоже, сейчас доставки нет...	 It seems like I can't get deliveries right now...
+LOG_CATALOG_STACK_MAX#16	Больше этой мебели заказать нельзя...	 Looks like I can't order any more of this furniture right now.
+LOG_ITEM_LOST#16	На земле было слишком много вещей, часть исчезла...	 There were too many items on the ground, so they disappeared...

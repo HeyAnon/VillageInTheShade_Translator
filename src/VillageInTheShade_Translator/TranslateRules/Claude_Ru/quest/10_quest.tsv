@@ -1,0 +1,345 @@
+# quest.dat: КЛЮЧ#смещение EN-пары<TAB>ru<TAB>оригинал EN
+@table quest
+@slot en
+QUEST_ID_CHAIN_GRAND_GOAL#20	Стать частью деревни Кагацу	Become a member of Kagatsu Village
+QUEST_ID_CHAIN_GRAND_GOAL#76	Теперь ты часть деревни Кагацу	Became a member of Kagatsu Village
+QUEST_ID_CHAIN_GRAND_GOAL#132	Цель жизни здесь, о которой сказала Рин.	The purpose of living, as told by Rin.
+QUEST_ID_CHAIN_GRAND_GOAL#188	Нужно сделать всё необходимое.	Accomplish what needs to be done.
+QUEST_ID_CHAIN_VILLAGE_RULES_01#20	Правило 1: после 23:00 не выходи из дома	Rule 1: Do not be outside past 11 PM
+QUEST_ID_CHAIN_VILLAGE_RULES_01#76	С 23:00 бродят нечеловеческие существа	After 11 PM, non-human things roam about
+QUEST_ID_CHAIN_VILLAGE_RULES_01#132	Одно из правил деревни Кагацу.	One of the rules that must be followed in Kagatsu Village.
+QUEST_ID_CHAIN_VILLAGE_RULES_01#188	«После одиннадцати вечера не выходи из дома»	"Do not be outside past 11 PM"
+QUEST_ID_CHAIN_VILLAGE_RULES_01#340	Нарушить правило и выйти глубокой ночью	Break the code and go outside at midnight
+QUEST_ID_CHAIN_VILLAGE_RULES_02#20	Правило 2: помогай деревне	Rule 2: Cooperate for the sake of the village
+QUEST_ID_CHAIN_VILLAGE_RULES_02#76	На доверие нужно отвечать делами	Trust must be fostered through action
+QUEST_ID_CHAIN_VILLAGE_RULES_02#132	Одно из правил деревни Кагацу.	One of the rules that must be followed in Kagatsu Village.
+QUEST_ID_CHAIN_VILLAGE_RULES_02#188	«Помогай деревне»	"Cooperate for the sake of the village"
+QUEST_ID_CHAIN_VILLAGE_RULES_02#340	Использовать все талоны помощи	Use up all of the errand coupons
+QUEST_ID_CHAIN_VILLAGE_RULES_02#400	Сообщить Рин, что помощь оказана	Let Rin know all the villagers' errands have been completed
+QUEST_ID_CHAIN_VILLAGE_RULES_02#460	Сдать припасы по списку в доме старосты	Deliver the items to the catalog at Kiki Manor
+QUEST_ID_CHAIN_VILLAGE_RULES_02#520	Доложить Рин, что требуемые припасы собраны	Report to Rin that the requested items are gathered
+QUEST_ID_CHAIN_VILLAGE_RULES_03#20	Правило 3: не подходи к незнакомцам	Rule 3: Keep your distance from strangers
+QUEST_ID_CHAIN_VILLAGE_RULES_03#76	Правила защищают тех, кто живёт в Кагацу	The code is meant to protect those who live in Kagatsu
+QUEST_ID_CHAIN_VILLAGE_RULES_03#132	Одно из правил деревни Кагацу.	One of the rules that must be followed in Kagatsu Village.
+QUEST_ID_CHAIN_VILLAGE_RULES_03#188	«Не подходи к незнакомцам»	"Keep your distance from strangers"
+QUEST_ID_CHAIN_VILLAGE_RULES_03#340	Одолжить у Рин ключ от библиотеки	Borrow the library key from Rin
+QUEST_ID_CHAIN_VILLAGE_RULES_03#400	Собрать кислый древесный сок: 2 шт.	Collect 2 containers of sour tree sap
+QUEST_ID_CHAIN_VILLAGE_RULES_03#460	Отдать Хасуми кислый древесный сок: 2 шт.	Give the sour tree sap to Hasumi
+QUEST_ID_CHAIN_VILLAGE_RULES_03#520	Поискать кошелёк Наго в ночной тьме	Find Nago's wallet late at night
+QUEST_ID_CHAIN_VILLAGE_RULES_03#580	Пойти за курицей вместе с Тобари и Комако	Chase the chicken with Tobari and Komako
+QUEST_ID_CHAIN_VILLAGE_RULES_03#640	Сходить в библиотеку	Go to the library
+QUEST_ID_CHAIN_VILLAGE_RULES_03#700	Глубокой ночью найти потерянную книгу и отдать Наго	Find lost books late at night and give them to Nago
+QUEST_ID_CHAIN_VILLAGE_RULES_03#760	Сходить к часовой башне	Meet up with Tobari and Komako at the clock tower tomorrow
+QUEST_ID_CHAIN_VILLAGE_RULES_03#820	Опробовать «Песнь чуда?»	Try performing the Miracle Whistle?
+QUEST_ID_CHAIN_VILLAGE_RULES_03#880	Исполнить «Песнь чуда?» для курицы	Perform the Miracle Whistle for the chicken
+QUEST_ID_CHAIN_VILLAGE_RULES_03#940	Глубокой ночью прийти к персиковому дереву	Visit the peach tree late at night
+QUEST_ID_CHAIN_VILLAGE_RULES_03#1000	Срубить дерево Кодамы	Cut down Kodama's tree
+QUEST_ID_CHAIN_VILLAGE_RULES_03#1060	Вернуть Наго кошелёк	Return Nago's wallet
+QUEST_ID_CHAIN_VILLAGE_RULES_03#1120	Прийти к Наго за благодарностью	Go receive a thank-you gift from Nago
+QUEST_ID_CHAIN_VILLAGE_RULES_04#20	Правило 4: не раскрывай чужих тайн	Rule 4: Do not expose other people's secrets
+QUEST_ID_CHAIN_VILLAGE_RULES_04#76	Раскрыть тайну — значит рискнуть всем	Once a secret is revealed, there's no going back
+QUEST_ID_CHAIN_VILLAGE_RULES_04#132	Одно из правил деревни Кагацу.	One of the rules that must be followed in Kagatsu Village.
+QUEST_ID_CHAIN_VILLAGE_RULES_04#188	«Не раскрывай чужих тайн»	"Do not expose other people's secrets"
+QUEST_ID_CHAIN_VILLAGE_RULES_04#340	Украсть ключ из комнаты Конно	Take the key from Konno's room
+QUEST_ID_CHAIN_VILLAGE_RULES_04#400	Навестить Тобари дома глубокой ночью	Visit Tobari's house late at night
+QUEST_ID_CHAIN_VILLAGE_RULES_04#460	Раскрыть тайну Рин	Uncover Rin's secret
+QUEST_ID_CHAIN_VILLAGE_RULES_04#520	Осмотреть коридор, где исчезла Рин	Investigate the hallway where Rin disappeared
+QUEST_ID_CHAIN_VILLAGE_RULES_04#580	Жить как обычно	Spend the day as usual
+QUEST_ID_CHAIN_VILLAGE_RULES_04#640	Пойти за лисьим духом	Catch the fox
+QUEST_ID_CHAIN_VILLAGE_RULES_04#700	Сходить в клинику, где находится Рин	Go to the clinic where Rin is
+QUEST_ID_CHAIN_VILLAGE_RULES_04#760	Побыть рядом с Рин	Stay by Rin's side
+QUEST_ID_CHAIN_VILLAGE_RULES_05#20	Правило 5: не покидай деревню	Rule 5: Do not leave the village
+QUEST_ID_CHAIN_VILLAGE_RULES_05#76	Без шкуры нуэ из деревни не выйти	Unless you wear the nue pelt, you cannot leave the village
+QUEST_ID_CHAIN_VILLAGE_RULES_05#132	Одно из правил деревни Кагацу.	One of the rules that must be followed in Kagatsu Village.
+QUEST_ID_CHAIN_VILLAGE_RULES_05#188	«Не покидай деревню»	"Do not leave the village"
+QUEST_ID_CHAIN_VILLAGE_RULES_05#340	Глубокой ночью исследовать перевал с бумажным фонарём	Take a paper lantern to the mountain pass late at night
+QUEST_ID_CHAIN_VILLAGE_RULES_05#400	Глубокой ночью найти Сумирэ в конце перевала	Meet Sumire deep in the pass late at night
+QUEST_ID_CHAIN_VILLAGE_RULES_05#460	Сходить в клинику и расспросить о случившемся	Go to the clinic to hear the story
+QUEST_ID_CHAIN_VILLAGE_RULES_05#520	Помочь Сумирэ	Help Sumire
+QUEST_ID_CHAIN_VILLAGE_RULES_06#20	Правило 6: не отвечай на голоса с гор	Rule 6: Do not respond to voices from the mountains
+QUEST_ID_CHAIN_VILLAGE_RULES_06#76	Голос из гор оказался пением попугая	The "voices from the mountains" belonged to a parrot
+QUEST_ID_CHAIN_VILLAGE_RULES_06#132	Одно из правил деревни Кагацу.	One of the rules that must be followed in Kagatsu Village.
+QUEST_ID_CHAIN_VILLAGE_RULES_06#188	«Не отвечай на голоса с гор»	"Do not respond to voices from the mountains"
+QUEST_ID_CHAIN_VILLAGE_RULES_06#340	Проверить, есть ли Йо у дальнего моста в горах	Search for Yoh at the bridge deep in the mountains
+QUEST_ID_CHAIN_VILLAGE_RULES_06#400	Снова пойти за большой мост в глубине гор	Cross the bridge deep in the mountains once more
+QUEST_ID_CHAIN_VILLAGE_RULES_06#460	Найти в заброшенном доме источник голоса	Search the abandoned house for the source of the voice
+QUEST_ID_CHAIN_VILLAGE_RULES_06#520	Послушать Роккаку в закусочной	Go to the diner to hear Rokkaku's story
+QUEST_ID_CHAIN_VILLAGE_RULES_06#580	Пойти за большой мост и найти источник голоса	Cross the large bridge to search for the source of the voice
+QUEST_ID_CHAIN_VILLAGE_RULES_07#20	Правило 7: не ищи утраченного	Rule 7: Do not search for what has been lost
+QUEST_ID_CHAIN_VILLAGE_RULES_07#76	Камнерезный тесак утрачен из-за договора с лисьим духом	The Rockrending Machete had been given to a fox
+QUEST_ID_CHAIN_VILLAGE_RULES_07#132	Одно из правил деревни Кагацу.	One of the rules that must be followed in Kagatsu Village.
+QUEST_ID_CHAIN_VILLAGE_RULES_07#188	«Не ищи утраченного»	"Do not search for what has been lost"
+QUEST_ID_CHAIN_VILLAGE_RULES_07#340	Улучшить топор с помощью золотого слитка	Upgrade the axe with gold ingots
+QUEST_ID_CHAIN_VILLAGE_RULES_07#400	Прийти в Проклятые заросли до 17:00	Go to the Haunted Thicket by 5:00 PM
+QUEST_ID_CHAIN_VILLAGE_RULES_07#460	Пройти через заросли с Сазанкой	Go through the thicket with Sazanka
+QUEST_ID_CHAIN_VILLAGE_RULES_07#520	Прийти в Проклятые заросли до 17:00	Go to the Haunted Thicket by 5:00 PM
+QUEST_ID_CHAIN_VILLAGE_RULES_07#580	Пройти через заросли с Комако	Go through the thicket with Komako
+QUEST_ID_CHAIN_VILLAGE_RULES_07#640	Прийти в Проклятые заросли до 17:00	Go to the Haunted Thicket by 5:00 PM
+QUEST_ID_CHAIN_VILLAGE_RULES_07#700	Поискать священную реликвию в зарослях	Search for the sacred treasure in the thicket
+QUEST_ID_CHAIN_VILLAGE_RULES_08#20	Правило 8: за желание — должная плата	Rule 8: Every request requires appropriate compensation
+QUEST_ID_CHAIN_VILLAGE_RULES_08#76	Отпусти что-то, чтобы обрести желаемое	Any wish can be grasped by letting go of something equal
+QUEST_ID_CHAIN_VILLAGE_RULES_08#132	Одно из правил деревни Кагацу.	One of the rules that must be followed in Kagatsu Village.
+QUEST_ID_CHAIN_VILLAGE_RULES_08#188	«За желания нужна соразмерная плата»	"Every request requires appropriate compensation"
+QUEST_ID_CHAIN_VILLAGE_RULES_08#340	Вернуться в деревню Кагацу	Return to Kagatsu Village
+QUEST_ID_CHAIN_VILLAGE_RULES_08#400	Помочь Кисукэ защитить деревню Кагацу?	Work with Kisuke to protect Kagatsu Village?
+QUEST_ID_CHAIN_VILLAGE_RULES_08#460	Глубокой ночью прийти к большой яме	Head to the chasm late at night
+QUEST_ID_CHAIN_VILLAGE_RULES_08#520	Убить божество земли	Kill the local god
+QUEST_ID_CHAIN_CONTROLLED_VILLAGER_01#132	! У этого задания нет такого текста !	! There is no text for this quest!
+QUEST_ID_CHAIN_CONTROLLED_VILLAGER_01#188	! Если вы видите это, сообщите об ошибке !	! If you can see this, it's a bug!
+QUEST_ID_HUNTER_01#20	Помочь Комако	Komako's Errand
+QUEST_ID_HUNTER_01#132	Талон помощи отдан Комако. Задание принято.	I gave Komako an errand coupon.
+QUEST_ID_HUNTER_01#188	Она просит восстановить святилище на перепутье.	She wants me to fix the hokora at the crossroads.
+QUEST_ID_HUNTER_01#340	Собрать материалы и починить святилище	Repair the hokora
+QUEST_ID_HUNTER_01#400	Сообщить Комако, что святилище восстановлено	Report to Komako
+QUEST_ID_HUNTER_01#460	Помолиться в святилище на перепутье	Pray at the repaired hokora
+QUEST_ID_ORPHAN_01#20	Помочь Тобари	Tobari's Errand
+QUEST_ID_ORPHAN_01#132	Талон помощи отдан Тобари. Задание принято.	I gave Tobari an errand coupon.
+QUEST_ID_ORPHAN_01#188	Убрать мусор из кладовой вместо Тобари.	She wants me to clean the Kiki's storehouse for her.
+QUEST_ID_ORPHAN_01#340	Убраться в кладовой старосты	Clean Kiki Storehouse
+QUEST_ID_ORPHAN_01#400	Сообщить Тобари, что уборка закончена	Report to Tobari
+QUEST_ID_ORPHAN_01#460	Снова сходить в кладовую	Return to the storehouse
+QUEST_ID_BOY_01#20	Помочь Сумирэ	Sumire's Errand
+QUEST_ID_BOY_01#132	Талон помощи отдан Сумирэ. Задание принято.	I gave Sumire an errand coupon.
+QUEST_ID_BOY_01#188	Ему нужен фиолетовый цветок, растущий в горах.	He wants me to gather a plant with purple flowers.
+QUEST_ID_BOY_01#340	Принести фиолетовый цветок из гор	Find a plant with purple flowers near the mountains
+QUEST_ID_BOY_01#400	Отдать Сумирэ фиолетовый цветок	Give the plant to Sumire
+QUEST_ID_BOY_01#460	Сходить к Сумирэ домой	Go to Sumire's house
+QUEST_ID_STREET_VENDOR_01#20	Помочь Тинане	Chinana's Errand
+QUEST_ID_STREET_VENDOR_01#132	Талон помощи отдан Тинане. Задание принято.	I gave Chinana an errand coupon.
+QUEST_ID_STREET_VENDOR_01#188	Она ищет серый камень в чёрную крапинку.	She wants me to find a gray stone with black spots.
+QUEST_ID_STREET_VENDOR_01#340	Найти камень Тинаны на дороге к перевалу	Search for the stone on the road south of Kagatsu
+QUEST_ID_STREET_VENDOR_01#400	Принести камень Тинане	Bring the stone to Chinana
+QUEST_ID_STREET_VENDOR_01#460	Навестить Тинану	Visit Chinana
+QUEST_ID_GIRL_01#20	Помочь Йо	Yoh's Errand
+QUEST_ID_GIRL_01#132	Талон помощи отдан Йо. Задание принято.	I gave Yoh an errand coupon.
+QUEST_ID_GIRL_01#188	Она просит поймать ямамэ.	She wants me to catch a yamame trout for her.
+QUEST_ID_GIRL_01#340	Поймать ямамэ для Йо	Catch a yamame trout for Yoh
+QUEST_ID_GIRL_01#400	Отдать ямамэ Йо	Give the yamame trout to Yoh
+QUEST_ID_GIRL_01#460	Встретить Роккаку в закусочной	Visit Rokkaku at the diner
+QUEST_ID_GENERAL_STORE_MASTER_01#20	Помочь Сазанке	Sazanka's Errand
+QUEST_ID_GENERAL_STORE_MASTER_01#132	Талон помощи отдан Сазанке. Задание принято.	I gave Sazanka an errand coupon.
+QUEST_ID_GENERAL_STORE_MASTER_01#188	Она просит найти медную руду в каменоломне.	She wants me to bring her 5 copper ores.
+QUEST_ID_GENERAL_STORE_MASTER_01#340	Принести медную руду: 5 шт.	Acquire 5 copper ores
+QUEST_ID_GENERAL_STORE_MASTER_01#400	Отдать Сазанке медную руду: 5 шт.	Deliver the 5 copper ores to Sazanka
+QUEST_ID_GENERAL_STORE_MASTER_01#460	Навестить Сазанку	Talk to Sazanka
+QUEST_ID_YOUNG_MAN_01#20	Помочь Юте	Yuta's Errand
+QUEST_ID_YOUNG_MAN_01#132	Талон помощи отдан Юте. Задание принято.	I gave Yuta an errand coupon.
+QUEST_ID_YOUNG_MAN_01#188	Похоже, он ищет медоносных пчёл для пасеки.	He wants me to catch 5 honeybees.
+QUEST_ID_YOUNG_MAN_01#340	Поймать в горах медоносных пчёл: 5 шт.	Catch 5 honeybees near the mountains
+QUEST_ID_YOUNG_MAN_01#400	Отдать Юте медоносных пчёл: 5 шт.	Give the 5 honeybees to Yuta
+QUEST_ID_YOUNG_MAN_01#460	Сходить к Юте домой	Go to Yuta's house
+QUEST_ID_OLD_MAN_01#20	Помочь Роккаку	Rokkaku's Errand
+QUEST_ID_OLD_MAN_01#132	Талон помощи отдан Роккаку. Задание принято.	I gave Rokkaku an errand coupon.
+QUEST_ID_OLD_MAN_01#188	Он просит доставить Рин обед.	He wants me to deliver a bento to Rin.    
+QUEST_ID_OLD_MAN_01#340	Доставить обед Рин	Deliver Rin's bento
+QUEST_ID_OLD_MAN_01#400	Сообщить Роккаку, что обед доставлен	Report back to Rokkaku
+QUEST_ID_SECRETARY_01#20	Помочь Конно	Konno's Errand
+QUEST_ID_SECRETARY_01#132	Талон помощи отдан Конно. Задание принято.	I gave Konno an errand coupon.
+QUEST_ID_SECRETARY_01#188	Он велел изготовить и принести вязанку дров.	He wants me to bring him a bundle of firewood.
+QUEST_ID_SECRETARY_01#340	Изготовить вязанку дров	Make a bundle of firewood
+QUEST_ID_SECRETARY_01#400	Принести вязанку дров в комнату Конно	Take the bundle of firewood to Konno's room
+QUEST_ID_SECRETARY_01#460	Сходить в комнату Конно	Go to Konno's room
+QUEST_ID_FEMALE_DOCTOR_01#20	Помочь Хасуми	Hasumi's Errand
+QUEST_ID_FEMALE_DOCTOR_01#132	Талон помощи отдан Хасуми. Задание принято.	I gave Hasumi an errand coupon.
+QUEST_ID_FEMALE_DOCTOR_01#188	Она ищет токи — сырьё для травяного лекарства.	She wants me to find a toki plant for her.
+QUEST_ID_FEMALE_DOCTOR_01#340	Собрать токи в горах	Find a toki plant somewhere in the mountains
+QUEST_ID_FEMALE_DOCTOR_01#400	Отдать токи Хасуми в клинике «Кусуноки»	Give the toki plant to Hasumi at Kusunoki Clinic
+QUEST_ID_FEMALE_DOCTOR_01#460	Сходить в клинику «Кусуноки»	Visit Kusunoki Clinic
+QUEST_ID_CARPENTER_01#20	Помочь Кисукэ	Kisuke's Errand
+QUEST_ID_CARPENTER_01#132	Талон помощи отдан Кисукэ. Задание принято.	I gave Kisuke an errand coupon.
+QUEST_ID_CARPENTER_01#188	Он просит разбить камень медной киркой.	He wants me to destroy a boulder.
+QUEST_ID_CARPENTER_01#340	Разбить упавший камень возле горного лагеря	Destroy the boulder near the campsite
+QUEST_ID_CARPENTER_01#400	Сообщить Кисукэ, что камень разбит	Tell Kisuke the boulder has been destroyed
+QUEST_ID_CARPENTER_01#460	Прийти к мастерской «Кики»	Visit Kiki Construction
+QUEST_ID_WOODCUTTER_01#20	Помочь Сиродзи	Shiroji's Errand
+QUEST_ID_WOODCUTTER_01#132	Талон помощи отдан Сиродзи. Задание принято.	I gave Shiroji an errand coupon.
+QUEST_ID_WOODCUTTER_01#188	Он просит помочь с охотой при помощи ловушек.	He wants me to help him with his hunting traps.
+QUEST_ID_WOODCUTTER_01#340	Проверить ловушку	Check on the traps
+QUEST_ID_WOODCUTTER_01#400	Доложить Сиродзи	Report to Shiroji
+QUEST_ID_WOODCUTTER_01#460	Положить подтверждение охоты в ящик в Охотничьем домике	Put the hunting certificate in the box at the hunter's lodge
+QUEST_ID_WOODCUTTER_01#520	Пойти в глубину гор	Head back into the mountains
+QUEST_ID_TUTORIAL_01#20	<cmd CMD_UNIT_MOVE_STICK>Движение	<cmd CMD_UNIT_MOVE_STICK> Move
+QUEST_ID_TUTORIAL_01#132	! У этого задания нет такого текста !	!This quest does not have this text!
+QUEST_ID_TUTORIAL_01#188	! Если вы видите это, сообщите об ошибке !	!If this is displayed, it's a bug, so please report it!
+QUEST_ID_TUTORIAL_02#20	<cmd CMD_INTERACTION_HARVEST>Действие	<cmd CMD_INTERACTION_HARVEST> Action
+QUEST_ID_TUTORIAL_02#132	! У этого задания нет такого текста !	!This quest does not have this text!
+QUEST_ID_TUTORIAL_02#188	! Если вы видите это, сообщите об ошибке !	!If this is displayed, it's a bug, so please report it!
+QUEST_ID_TUTORIAL_03#20	<cmd CMD_UNIT_MOVE_STICK>＋<cmd CMD_UNIT_JUMP>Прыжок	<cmd CMD_UNIT_MOVE_STICK>＋<cmd CMD_UNIT_JUMP> Jump
+QUEST_ID_TUTORIAL_03#132	! У этого задания нет такого текста !	!This quest does not have this text!
+QUEST_ID_TUTORIAL_03#188	! Если вы видите это, сообщите об ошибке !	!If this is displayed, it's a bug, so please report it!
+QUEST_ID_TUTORIAL_04#20	<cmd CMD_UNIT_MOVE_ANGLE>＋<cmd CMD_UNIT_MOVE_STICK>Поворот на месте	<cmd CMD_UNIT_MOVE_ANGLE>＋<cmd CMD_UNIT_MOVE_STICK> Rotate in place
+QUEST_ID_TUTORIAL_04#132	! У этого задания нет такого текста !	!This quest does not have this text!
+QUEST_ID_TUTORIAL_04#188	! Если вы видите это, сообщите об ошибке !	!If this is displayed, it's a bug, so please report it!
+QUEST_ID_TUTORIAL_05#20	<cmd CMD_UNIT_MOVE_PARALLEL>＋<cmd CMD_UNIT_MOVE_STICK>Движение боком	<cmd CMD_UNIT_MOVE_PARALLEL>＋<cmd CMD_UNIT_MOVE_STICK> Sidestep
+QUEST_ID_TUTORIAL_05#132	! У этого задания нет такого текста !	!This quest does not have this text!
+QUEST_ID_TUTORIAL_05#188	! Если вы видите это, сообщите об ошибке !	!If this is displayed, it's a bug, so please report it!
+QUEST_ID_TUTORIAL_06#20	<cmd CMD_UNIT_MOVE_STICK>＋<cmd CMD_UNIT_JUMP>Прыжок 2	<cmd CMD_UNIT_MOVE_STICK>＋<cmd CMD_UNIT_JUMP> Jump 2
+QUEST_ID_TUTORIAL_06#132	! У этого задания нет такого текста !	!This quest does not have this text!
+QUEST_ID_TUTORIAL_06#188	! Если вы видите это, сообщите об ошибке !	!If this is displayed, it's a bug, so please report it!
+QUEST_ID_TUTORIAL_07#20	<cmd CMD_UNIT_MOVE_STICK>＋<cmd CMD_UNIT_JUMP>Прыжок 3	<cmd CMD_UNIT_MOVE_STICK>＋<cmd CMD_UNIT_JUMP> Jump 3
+QUEST_ID_TUTORIAL_07#132	! У этого задания нет такого текста !	!This quest does not have this text!
+QUEST_ID_TUTORIAL_07#188	! Если вы видите это, сообщите об ошибке !	!If this is displayed, it's a bug, so please report it!
+QUEST_ID_TUTORIAL_10#20	<cmd CMD_UNIT_MAIN_MENU>Посмотреть карту	<cmd CMD_UNIT_MAIN_MENU> View the map
+QUEST_ID_TUTORIAL_10#132	! У этого задания нет такого текста !	!This quest does not have this text!
+QUEST_ID_TUTORIAL_10#188	! Если вы видите это, сообщите об ошибке !	!If this is displayed, it's a bug, so please report it!
+QUEST_ID_CHAPTER_01_01#20	<cmd CMD_UNIT_MOVE_STICK>Подойти к дереву	<cmd CMD_UNIT_MOVE_STICK> Move to the tree
+QUEST_ID_CHAPTER_01_01#132	! У этого задания нет такого текста !	!This quest does not have this text!
+QUEST_ID_CHAPTER_01_01#188	! Если вы видите это, сообщите об ошибке !	!If this is displayed, it's a bug, so please report it!
+QUEST_ID_CHAPTER_01_02#20	<cmd CMD_UNIT_ACTION>Срубить дерево топором	<cmd CMD_UNIT_ACTION> Use the axe to cut down the tree
+QUEST_ID_CHAPTER_01_02#132	! У этого задания нет такого текста !	!This quest does not have this text!
+QUEST_ID_CHAPTER_01_02#188	! Если вы видите это, сообщите об ошибке !	!If this is displayed, it's a bug, so please report it!
+QUEST_ID_CHAPTER_01_03#20	<cmd CMD_UNIT_ACTION>Разбить все камни киркой	<cmd CMD_UNIT_ACTION> Break all the rocks with the pickaxe
+QUEST_ID_CHAPTER_01_03#132	! У этого задания нет такого текста !	!This quest does not have this text!
+QUEST_ID_CHAPTER_01_03#188	! Если вы видите это, сообщите об ошибке !	!If this is displayed, it's a bug, so please report it!
+QUEST_ID_CHAPTER_01_04#20	<cmd CMD_UNIT_MOVE_STICK>Подойти к грядкам	<cmd CMD_UNIT_MOVE_STICK> Move to the field
+QUEST_ID_CHAPTER_01_04#132	! У этого задания нет такого текста !	!This quest does not have this text!
+QUEST_ID_CHAPTER_01_04#188	! Если вы видите это, сообщите об ошибке !	!If this is displayed, it's a bug, so please report it!
+QUEST_ID_CHAPTER_01_05#20	<cmd CMD_UNIT_ACTION>Вспахать землю мотыгой	<cmd CMD_UNIT_ACTION> Use the hoe to till the soil
+QUEST_ID_CHAPTER_01_05#132	! У этого задания нет такого текста !	!This quest does not have this text!
+QUEST_ID_CHAPTER_01_05#188	! Если вы видите это, сообщите об ошибке !	!If this is displayed, it's a bug, so please report it!
+QUEST_ID_CHAPTER_01_06#20	<cmd CMD_UNIT_MOVE_PARALLEL>＋<cmd CMD_UNIT_MOVE_STICK>Выбрать место для вспашки, двигаясь боком	Hold <cmd CMD_UNIT_MOVE_PARALLEL> to strafe and <cmd CMD_UNIT_MOVE_STICK> to choose where to till
+QUEST_ID_CHAPTER_01_06#132	! У этого задания нет такого текста !	!This quest does not have this text!
+QUEST_ID_CHAPTER_01_06#188	! Если вы видите это, сообщите об ошибке !	!If this is displayed, it's a bug, so please report it!
+QUEST_ID_CHAPTER_01_07#20	<cmd CMD_INTERACTION_TRIANGLE>Посеять семена	<cmd CMD_INTERACTION_TRIANGLE> Sow seeds
+QUEST_ID_CHAPTER_01_07#132	! У этого задания нет такого текста !	!This quest does not have this text!
+QUEST_ID_CHAPTER_01_07#188	! Если вы видите это, сообщите об ошибке !	!If this is displayed, it's a bug, so please report it!
+QUEST_ID_CHAPTER_01_08#20	<cmd CMD_UNIT_MOVE_STICK>Подойти к воде	<cmd CMD_UNIT_MOVE_STICK> Move to the water
+QUEST_ID_CHAPTER_01_08#132	! У этого задания нет такого текста !	!This quest does not have this text!
+QUEST_ID_CHAPTER_01_08#188	! Если вы видите это, сообщите об ошибке !	!If this is displayed, it's a bug, so please report it!
+QUEST_ID_CHAPTER_01_09#20	<cmd CMD_UNIT_ACTION>Наполнить лейку	<cmd CMD_UNIT_ACTION> Fill the watering can with water
+QUEST_ID_CHAPTER_01_09#132	! У этого задания нет такого текста !	!This quest does not have this text!
+QUEST_ID_CHAPTER_01_09#188	! Если вы видите это, сообщите об ошибке !	!If this is displayed, it's a bug, so please report it!
+QUEST_ID_CHAPTER_01_10#20	<cmd CMD_UNIT_MOVE_STICK>Вернуться к грядкам	<cmd CMD_UNIT_MOVE_STICK> Return to the field
+QUEST_ID_CHAPTER_01_10#132	! У этого задания нет такого текста !	!This quest does not have this text!
+QUEST_ID_CHAPTER_01_10#188	! Если вы видите это, сообщите об ошибке !	!If this is displayed, it's a bug, so please report it!
+QUEST_ID_CHAPTER_01_11#20	<cmd CMD_UNIT_ACTION>Полить семена из лейки	<cmd CMD_UNIT_ACTION> Use the watering can to water the seeds
+QUEST_ID_CHAPTER_01_11#132	! У этого задания нет такого текста !	!This quest does not have this text!
+QUEST_ID_CHAPTER_01_11#188	! Если вы видите это, сообщите об ошибке !	!If this is displayed, it's a bug, so please report it!
+QUEST_ID_CHAPTER_01_12#20	Беречь посаженные овощи	Take care of the vegetables
+QUEST_ID_CHAPTER_01_12#132	Об этом попросил Кисукэ.	Kisuke told me to.
+QUEST_ID_CHAPTER_01_12#188	Обещание, которое нужно сдержать.	!If this is displayed, it's a bug, so please report it!
+QUEST_ID_CHAPTER_01_13#20	Полить грядки	Water the field
+QUEST_ID_CHAPTER_01_13#132	! У этого задания нет такого текста !	!This quest does not have this text!
+QUEST_ID_CHAPTER_01_13#188	! Если вы видите это, сообщите об ошибке !	!If this is displayed, it's a bug, so please report it!
+QUEST_ID_CHAPTER_01_14#20	Собрать урожай	Harvest the crops
+QUEST_ID_CHAPTER_01_14#132	! У этого задания нет такого текста !	!This quest does not have this text!
+QUEST_ID_CHAPTER_01_14#188	! Если вы видите это, сообщите об ошибке !	!If this is displayed, it's a bug, so please report it!
+QUEST_ID_CHAPTER_01_15#20	Поднести овощи на алтарь	Offer the vegetables at the altar
+QUEST_ID_CHAPTER_01_15#132	! У этого задания нет такого текста !	!This quest does not have this text!
+QUEST_ID_CHAPTER_01_15#188	! Если вы видите это, сообщите об ошибке !	!If this is displayed, it's a bug, so please report it!
+QUEST_ID_TUTORIAL_11#20	Опробовать свист в пальцы	Try whistling
+QUEST_ID_TUTORIAL_11#132	! У этого задания нет такого текста !	!This quest does not have this text!
+QUEST_ID_TUTORIAL_11#188	! Если вы видите это, сообщите об ошибке !	!If this is displayed, it's a bug, so please report it!
+QUEST_ID_TUTORIAL_12#20	Свистеть в пальцы по партитуре	Try whistling the song from the sheet music
+QUEST_ID_TUTORIAL_12#132	! У этого задания нет такого текста !	!This quest does not have this text!
+QUEST_ID_TUTORIAL_12#188	! Если вы видите это, сообщите об ошибке !	!If this is displayed, it's a bug, so please report it!
+QUEST_ID_FIRST_MEETING_00#20	Познакомиться с односельчанами: 0/8	Greet the villagers 0/8
+QUEST_ID_FIRST_MEETING_00#132	! У этого задания нет такого текста !	!This quest does not have this text!
+QUEST_ID_FIRST_MEETING_00#188	! Если вы видите это, сообщите об ошибке !	!If this is displayed, it's a bug, so please report it!
+QUEST_ID_FIRST_MEETING_01#20	Познакомиться с односельчанами: 1/8	Greet the villagers 1/8
+QUEST_ID_FIRST_MEETING_01#132	! У этого задания нет такого текста !	!This quest does not have this text!
+QUEST_ID_FIRST_MEETING_01#188	! Если вы видите это, сообщите об ошибке !	!If this is displayed, it's a bug, so please report it!
+QUEST_ID_FIRST_MEETING_02#20	Познакомиться с односельчанами: 2/8	Greet the villagers 2/8
+QUEST_ID_FIRST_MEETING_02#132	! У этого задания нет такого текста !	!This quest does not have this text!
+QUEST_ID_FIRST_MEETING_02#188	! Если вы видите это, сообщите об ошибке !	!If this is displayed, it's a bug, so please report it!
+QUEST_ID_FIRST_MEETING_03#20	Познакомиться с односельчанами: 3/8	Greet the villagers 3/8
+QUEST_ID_FIRST_MEETING_03#132	! У этого задания нет такого текста !	!This quest does not have this text!
+QUEST_ID_FIRST_MEETING_03#188	! Если вы видите это, сообщите об ошибке !	!If this is displayed, it's a bug, so please report it!
+QUEST_ID_FIRST_MEETING_04#20	Познакомиться с односельчанами: 4/8	Greet the villagers 4/8
+QUEST_ID_FIRST_MEETING_04#132	! У этого задания нет такого текста !	!This quest does not have this text!
+QUEST_ID_FIRST_MEETING_04#188	! Если вы видите это, сообщите об ошибке !	!If this is displayed, it's a bug, so please report it!
+QUEST_ID_FIRST_MEETING_05#20	Познакомиться с односельчанами: 5/8	Greet the villagers 5/8
+QUEST_ID_FIRST_MEETING_05#132	! У этого задания нет такого текста !	!This quest does not have this text!
+QUEST_ID_FIRST_MEETING_05#188	! Если вы видите это, сообщите об ошибке !	!If this is displayed, it's a bug, so please report it!
+QUEST_ID_FIRST_MEETING_06#20	Познакомиться с односельчанами: 6/8	Greet the villagers 6/8
+QUEST_ID_FIRST_MEETING_06#132	! У этого задания нет такого текста !	!This quest does not have this text!
+QUEST_ID_FIRST_MEETING_06#188	! Если вы видите это, сообщите об ошибке !	!If this is displayed, it's a bug, so please report it!
+QUEST_ID_FIRST_MEETING_07#20	Познакомиться с односельчанами: 7/8	Greet the villagers 7/8
+QUEST_ID_FIRST_MEETING_07#132	! У этого задания нет такого текста !	!This quest does not have this text!
+QUEST_ID_FIRST_MEETING_07#188	! Если вы видите это, сообщите об ошибке !	!If this is displayed, it's a bug, so please report it!
+QUEST_ID_FIRST_MEETING_08#20	Познакомиться с односельчанами: 8/8	Greet the villagers 8/8
+QUEST_ID_FIRST_MEETING_08#132	! У этого задания нет такого текста !	!This quest does not have this text!
+QUEST_ID_CHAPTER_01_18#20	Съесть побег хвоща	Eat the horsetail
+QUEST_ID_CHAPTER_01_18#132	! У этого задания нет такого текста !	!This quest does not have this text!
+QUEST_ID_CHAPTER_01_18#188	! Если вы видите это, сообщите об ошибке !	!If this is displayed, it's a bug, so please report it!
+QUEST_ID_CHAPTER_01_19#20	Посмотреть товары	Look at the merchandise
+QUEST_ID_CHAPTER_01_19#132	! У этого задания нет такого текста !	!This quest does not have this text!
+QUEST_ID_CHAPTER_01_19#188	! Если вы видите это, сообщите об ошибке !	!If this is displayed, it's a bug, so please report it!
+QUEST_ID_CHAPTER_01_20#20	Добавить нужный товар в заметки	Note down an item to purchase
+QUEST_ID_CHAPTER_01_20#132	! У этого задания нет такого текста !	!This quest does not have this text!
+QUEST_ID_CHAPTER_01_20#188	! Если вы видите это, сообщите об ошибке !	!If this is displayed, it's a bug, so please report it!
+QUEST_ID_CHAPTER_01_21#20	Проверить запись в заметках	Check the notebook
+QUEST_ID_CHAPTER_01_21#132	! У этого задания нет такого текста !	!This quest does not have this text!
+QUEST_ID_CHAPTER_02_03#20	Привести кладбище в порядок	Cemetery Cleanup
+QUEST_ID_CHAPTER_02_03#132	! У этого задания нет такого текста !	! There is no text for this quest!
+QUEST_ID_CHAPTER_02_03#188	! Если вы видите это, сообщите об ошибке !	! If you can see this, it's a bug!
+QUEST_ID_CHAPTER_02_03#340	Скосить все сорняки	Remove all the weeds
+QUEST_ID_CHAPTER_02_03#400	Доложить Рин	Report to Rin
+QUEST_ID_CHAPTER_04_09#20	Защити Тобари, когда ей грозит опасность	Protect Tobari
+QUEST_ID_CHAPTER_04_09#132	! У этого задания нет такого текста !	!There is no text for this quest!
+QUEST_ID_CHAPTER_04_09#188	! Если вы видите это, сообщите об ошибке !	!If this is displayed, it's a bug, so please report it!
+QUEST_ID_CHAPTER_04_10#20	Ещё улучшить святилище	Make further repairs to the shrine
+QUEST_ID_CHAPTER_04_10#132	Сделать святилище на перепутье ещё лучше.	Make the shrine on the crossroads even more splendid
+QUEST_ID_CHAPTER_04_10#188	За добрые дела полагается добрая награда!	Good deeds should bring good rewards!
+QUEST_ID_CHAPTER_05_00_01#20	Опробовать шкуру нуэ	Test the nue pelt
+QUEST_ID_CHAPTER_05_00_01#132	! У этого задания нет такого текста !	!This quest does not have this text!
+QUEST_ID_CHAPTER_05_00_01#188	! Если вы видите это, сообщите об ошибке !	!If this is displayed, it's a bug, so please report it!
+QUEST_ID_TUTORIAL_16#20	<cmd CMD_INTERACTION_LONG_CANCEL>＋<cmd CMD_UNIT_MOVE_STICK> Бег в шкуре нуэ	<cmd CMD_INTERACTION_LONG_CANCEL>＋<cmd CMD_UNIT_MOVE_STICK> Dash with the nue pelt
+QUEST_ID_TUTORIAL_16#132	! У этого задания нет такого текста !	!This quest does not have this text!
+QUEST_ID_TUTORIAL_16#188	! Если вы видите это, сообщите об ошибке !	!If this is displayed, it's a bug, so please report it!
+QUEST_ID_CHAPTER_05_00_02#20	<cmd CMD_INTERACTION_SQUARE>Опробовать камнерезный тесак	<cmd CMD_INTERACTION_SQUARE> Try the Rockrending Machete
+QUEST_ID_CHAPTER_05_00_02#132	! У этого задания нет такого текста !	!This quest does not have this text!
+QUEST_ID_CHAPTER_05_00_02#188	! Если вы видите это, сообщите об ошибке !	!If this is displayed, it's a bug, so please report it!
+QUEST_ID_CHAPTER_05_00_03#20	Опробовать «Песнь чуда»	Test the Miracle Whistle
+QUEST_ID_CHAPTER_05_00_03#132	! У этого задания нет такого текста !	!This quest does not have this text!
+QUEST_ID_CHAPTER_05_00_04_DREAM#20	Вернуться к большой яме с реликвиями	Return to the chasm with the sacred treasures
+QUEST_ID_CHAPTER_05_00_04_DREAM#132	В памяти всплыло давнее обещание. Прошло	I just remembered my promise.
+QUEST_ID_CHAPTER_05_00_04_DREAM#188	много времени, но наверняка там ещё ждут.	I'm really late, but I'm sure you're still waiting.
+QUEST_ID_CHAPTER_05_00_05#20	<cmd CMD_INTERACTION_SQUARE>Ударить Тобари камнерезным тесаком	<cmd CMD_INTERACTION_SQUARE> Cut Tobari down with the Rockrending Machete
+QUEST_ID_CHAPTER_05_00_05#132	! У этого задания нет такого текста !	! There is no text for this quest!
+QUEST_ID_CHAPTER_05_00_05#188	! Если вы видите это, сообщите об ошибке !	! If you can see this, it's a bug!
+QUEST_ID_CHAPTER_06_01#20	Подойти к тесаку	Pick up the machete
+QUEST_ID_CHAPTER_06_01#132	! У этого задания нет такого текста !	!This quest does not have this text!
+QUEST_ID_CHAPTER_06_01#188	! Если вы видите это, сообщите об ошибке !	!If this is displayed, it's a bug, so please report it!
+QUEST_ID_CHAPTER_06_02#20	Подобрать тесак	Pick up the machete
+QUEST_ID_CHAPTER_06_02#132	! У этого задания нет такого текста !	!This quest does not have this text!
+QUEST_ID_CHAPTER_06_02#188	! Если вы видите это, сообщите об ошибке !	!If this is displayed, it's a bug, so please report it!
+QUEST_ID_CHAPTER_06_07#20	Убрать камень	Move the boulder
+QUEST_ID_CHAPTER_06_07#132	! У этого задания нет такого текста !	!This quest does not have this text!
+QUEST_ID_CHAPTER_06_07#188	! Если вы видите это, сообщите об ошибке !	!If this is displayed, it's a bug, so please report it!
+QUEST_ID_CHAPTER_06_08#20	Убрать камень	Move the boulder
+QUEST_ID_CHAPTER_06_08#132	! У этого задания нет такого текста !	!This quest does not have this text!
+QUEST_ID_CHAPTER_06_08#188	! Если вы видите это, сообщите об ошибке !	!If this is displayed, it's a bug, so please report it!
+QUEST_ID_SUB_001#20	Изготовить сундук	Make a storage chest
+QUEST_ID_SUB_001#132	Рин посоветовала его изготовить: он удобный.	Rin recommended making them because they're convenient.
+QUEST_ID_SUB_001#188	Может, переполненная сумка станет легче.	It might help lighten my bag too.
+QUEST_ID_SUB_001#340	Изготовить сундук на верстаке	Make a storage chest at the workbench
+QUEST_ID_SUB_002#20	Изготовить походные шарики	Try making hyorogan
+QUEST_ID_SUB_002#132	По словам Хасуми, это старинная еда на крайний случай.	Hasumi said they're an old-timey emergency food.
+QUEST_ID_SUB_002#188	Даже один шарик может помочь от усталости.	Even just one piece might come in handy when I'm tired.
+QUEST_ID_SUB_002#340	Изготовить походные шарики на верстаке	Make hyorogan at the workbench
+QUEST_ID_HOLIDAY_NOTICE_FAIR#20	10:00 — Выставка	10:00 AM Evaluation
+QUEST_ID_HOLIDAY_NOTICE_FAIR#132	! У этого задания нет такого текста !	!This quest does not have this text!
+QUEST_ID_HOLIDAY_NOTICE_FAIR#188	! Если вы видите это, сообщите об ошибке !	!If this is displayed, it's a bug, so please report it!
+QUEST_ID_HOLIDAY_NOTICE_SPRING#20	10:00 — Любование цветами	10:00 AM Cherry Blossom Festival
+QUEST_ID_HOLIDAY_NOTICE_SPRING#132	! У этого задания нет такого текста !	!This quest does not have this text!
+QUEST_ID_HOLIDAY_NOTICE_SPRING#188	! Если вы видите это, сообщите об ошибке !	!If this is displayed, it's a bug, so please report it!
+QUEST_ID_HOLIDAY_NOTICE_SUMMER#20	16:00 — Праздничная ярмарка	4:00 PM Summer Festival
+QUEST_ID_HOLIDAY_NOTICE_SUMMER#132	! У этого задания нет такого текста !	!This quest does not have this text!
+QUEST_ID_HOLIDAY_NOTICE_SUMMER#188	! Если вы видите это, сообщите об ошибке !	!If this is displayed, it's a bug, so please report it!
+QUEST_ID_HOLIDAY_NOTICE_AUTUMN#20	10:00 — Праздник урожая	10:00 AM Harvest Festival
+QUEST_ID_HOLIDAY_NOTICE_AUTUMN#132	! У этого задания нет такого текста !	!This quest does not have this text!
+QUEST_ID_HOLIDAY_NOTICE_AUTUMN#188	! Если вы видите это, сообщите об ошибке !	!If this is displayed, it's a bug, so please report it!
+QUEST_ID_HOLIDAY_NOTICE_WINTER#20	20:00 — Праздник конца года	8:00 PM New Year's Festival
+QUEST_ID_HOLIDAY_NOTICE_WINTER#132	! У этого задания нет такого текста !	!This quest does not have this text!
+QUEST_ID_HOLIDAY_NOTICE_WINTER#188	! Если вы видите это, сообщите об ошибке !	!If this is displayed, it's a bug, so please report it!
+QUEST_ID_CHAIN_SHRINE_REPAIR_REQUEST#20	Восстановить святилище на перепутье	Request to repair the hokora at the crossroads
+QUEST_ID_CHAIN_SHRINE_REPAIR_REQUEST#76	Святилище на перепутье восстановлено	The hokora at the crossroads has been completed
+QUEST_ID_CHAIN_SHRINE_REPAIR_REQUEST#132	Восстановить ветхое святилище на перепутье.	Fix the dilapidated hokora on the crossroads.
+QUEST_ID_CHAIN_SHRINE_REPAIR_REQUEST#188	За добрые дела полагается добрая награда!	Good deeds should bring good rewards!
+QUEST_ID_CHAIN_SHRINE_REPAIR_REQUEST#340	Восстановить святилище	Fix the hokora
+QUEST_ID_CHAIN_SHRINE_REPAIR_REQUEST#400	Продолжить восстановление святилища	Fix the hokora some more
+QUEST_ID_CHAIN_SHRINE_REPAIR_REQUEST#460	Ещё улучшить святилище	Fix the hokora even more
+QUEST_ID_CHAIN_FIND_SACRED#20	Найти три священные реликвии	Search for the three sacred treasures
+QUEST_ID_CHAIN_FIND_SACRED#132	Божество земли отгонят три священные реликвии.	The three sacred treasures are needed to fight the local god.
+QUEST_ID_CHAIN_FIND_SACRED#188	Говорят, их прячет кто-то из односельчан.	It's said they can be found somewhere in the village.

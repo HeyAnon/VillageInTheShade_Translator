@@ -1,0 +1,37 @@
+name: Publish to GitHub
+
+on:
+  release:
+    types: [created]
+
+permissions:
+  contents: write
+
+jobs:
+  package:
+    runs-on: windows-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 11.0.x
+          dotnet-quality: preview
+
+      - name: Publish
+        working-directory: ./src/VillageInTheShade_Translator
+        run: dotnet publish -c Release -r win-x64 --self-contained -p:PublishSingleFile=true -o publish
+
+      - name: Create zip archive
+        working-directory: ./src/VillageInTheShade_Translator/publish
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          Compress-Archive -Path vitstranslator.exe, TranslateRules -Destination VillageInTheShade_Translator.zip
+
+      - name: Upload release asset
+        uses: softprops/action-gh-release@v2
+        with:
+          files: ./src/VillageInTheShade_Translator/publish/VillageInTheShade_Translator.zip

@@ -1,0 +1,8 @@
+# Автогенерация из черновика; 3-я колонка — ожидаемый английский оригинал.
+@slot en
+STR_ID_POPUP_SELECT_YES	Ага	Yeah
+STR_ID_GAMECLEAR_005_01	Вы уверены, что хотите продолжить?	Are you sure you would like to proceed?
+STR_ID_GAME_END_MESSAGE_01	Выйти из игры?	Exit the game?
+STR_ID_POPUP_GO_HOME_WITH_DOG	Вернуться домой?	Return home?
+STR_ID_POPUP_NO_IN_VILLAGE	Не знаю, где сейчас этот человек...	I'm not sure where this person is right now...
+STR_ID_PLAYER_DEFAULT_NAME	Амэ	Ame

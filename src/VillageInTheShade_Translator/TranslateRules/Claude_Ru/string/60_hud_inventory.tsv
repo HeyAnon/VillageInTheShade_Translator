@@ -1,0 +1,26 @@
+# Автогенерация из черновика; 3-я колонка — ожидаемый английский оригинал.
+@slot en
+STR_ID_INVENTORY_DISPOSE	Выбросить	Discard
+STR_ID_INVENTORY_DROP	Положить на землю	Drop
+STR_ID_INVENTORY_CANCEL	Отмена	Cancel
+STR_ID_HUD_INVENTORY_HAND_OVER	Передать	Hand Over
+STR_ID_HUD_INVENTORY_TRHOW	Бросить	Throw
+STR_ID_HUD_INVENTORY_DETAIL	Подробнее	Details
+STR_ID_HUD_INVENTORY_USE_ITEM	Использовать	Use
+STR_ID_HUD_INVENTORY_PUT	Поставить	Place
+STR_ID_TOOL_NAME_AXE	Топор	Axe
+STR_ID_TOOL_NAME_PICKAXE	Кирка	Pickaxe
+STR_ID_TOOL_NAME_WATERING_CAN	Лейка	Watering Can
+STR_ID_TOOL_NAME_MULBERRY	Мотыга	Hoe
+STR_ID_TOOL_NAME_SICKLE	Серп	Sickle
+STR_ID_TOOL_NAME_FLASHLIGHT	Фонарик	Flashlight
+STR_ID_TOOL_NAME_BOW	Лук	Bow
+STR_ID_TOOL_NAME_SEEDER	Сеялка	Seeder
+STR_ID_SELECT_QUANTITY_UI_DECIDE_BUY	Купить	Buy
+STR_ID_SELECT_QUANTITY_UI_DECIDE_PRESENT	Передать	Hand Over
+STR_ID_CRAFT_UI_NAME_COOK	Готовка	Cooking
+STR_ID_GENERALSTORE_BUY	Купить	Purchase
+STR_ID_RESTAURANT_ORDER	Заказать	Order
+STR_ID_RESTAURANT_CANCEL	Отмена	Cancel
+STR_ID_FAIR_EXHIBIT	Выставить	Display
+STR_ID_FAIR_CANCEL	Отмена	Cancel

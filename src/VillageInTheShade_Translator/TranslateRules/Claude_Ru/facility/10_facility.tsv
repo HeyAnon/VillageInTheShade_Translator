@@ -1,0 +1,50 @@
+# facility.dat: КЛЮЧ#смещение EN-пары<TAB>ru<TAB>оригинал EN
+@table facility
+@slot en
+FACILITY_ID_GENERAL_STORE#16	Лавка «Тагами»	Tagami General Store
+FACILITY_ID_GENERAL_STORE#72	Часы работы: 9:00–17:00	Business Hours: 9:00 AM - 5:00 PM
+FACILITY_ID_GENERAL_STORE#128	Выходной: пятница	Closed Fridays
+FACILITY_ID_CONSTRUCTION_SHED#16	Мастерская «Кики»	Kiki Construction
+FACILITY_ID_CONSTRUCTION_SHED#72	Часы работы: 10:00–17:00	Business Hours: 10:00 AM - 5:00 PM
+FACILITY_ID_CONSTRUCTION_SHED#128	Выходные: суббота и воскресенье	Closed Weekends
+FACILITY_ID_RESTAURANT#16	Закусочная «Тявантэй»	Chawantei
+FACILITY_ID_RESTAURANT#72	Часы работы: 11:00–22:00	Business Hours: 11:00 AM - 10:00 PM
+FACILITY_ID_RESTAURANT#128	Выходные: четверг и пятница	Closed Thursdays & Fridays
+FACILITY_ID_MAYOR_HOUSE#16	Дом старосты	Kiki Manor
+FACILITY_ID_CLINIC#16	Клиника «Кусуноки»	Kusunoki Clinic
+FACILITY_ID_CLINIC#72	Часы работы: 7:00–21:30	Business Hours: 7:00 AM - 9:30 PM
+FACILITY_ID_LIVRARY#16	Библиотека	Library
+FACILITY_ID_LIVRARY#72	Часы работы: 9:00–17:00	Business Hours: 9:00 AM - 5:00 PM
+FACILITY_ID_LIVRARY#128	Выходные: суббота и воскресенье	Closed Weekends
+FACILITY_ID_HUNTINGLODGE#16	Охотничий домик	Hunting Lodge
+FACILITY_ID_HUNTINGLODGE#72	Часы работы: 10:00–17:00	Business Hours: 10:00 AM - 5:00 PM
+FACILITY_ID_HUNTINGLODGE#128	Выходные: понедельник и вторник	Closed Mondays & Tuesdays
+FACILITY_ID_CARPENTER_HOUSE#16	Дом Кисукэ	Kisuke's House
+FACILITY_ID_GENERAL_STORE_HOUSE#16	Дом Сазанки	Sazanka's House
+FACILITY_ID_HUNTER_AND_LUMBERJACK_HOUSE#16	Дом Комако и Сиродзи	Komako & Shiroji's House
+FACILITY_ID_YOUTH_HOUSE#16	Дом Юты	Yuta's House
+FACILITY_ID_DOCTOR_AND_BOY_HOUSE#16	Дом Хасуми и Сумирэ	Hasumi & Sumire's House
+FACILITY_ID_CITY_HALL_EMPLOYEE_HOUSE#16	Дом Наго	Nago's House
+FACILITY_ID_MAYOR_DETACHED_BUILDING#16	Флигель старосты	Kiki Guest House
+FACILITY_ID_MAYOR_STOREHOUSE#16	Кладовая старосты	Kiki Storehouse
+FACILITY_ID_CLOCK_TOWER#16	Часовая башня	Clock Tower
+FACILITY_ID_STREET_VENDOR#16	Торговка вразнос	Street Vendor
+FACILITY_ID_STREET_VENDOR#72	Часы работы: 7:00–17:00	Business Hours: 7:00 AM - 5:00 PM
+FACILITY_ID_STREET_VENDOR#128	Выходные: вторник, четверг и суббота	Closed Tuesdays, Thursdays, & Saturdays
+FACILITY_ID_SHRINE#16	Святилище на перепутье	Crossroads Hokora
+FACILITY_ID_MYHOUSE_LV1#16	Дом	My House
+FACILITY_ID_MYHOUSE_LV2#16	Дом	My House
+FACILITY_ID_MYHOUSE_LV3#16	Дом	My House
+FACILITY_ID_MYHOUSE_LV4#16	Дом	My House
+FACILITY_ID_AVIARY_01#16	Курятник	Coop
+FACILITY_ID_AVIARY_02#16	Курятник	Coop
+FACILITY_ID_AVIARY_03#16	Курятник	Coop
+FACILITY_ID_AVIARY_04#16	Курятник	Coop
+FACILITY_ID_LIVESTOCK_HOUSE_01#16	Хлев	Barn
+FACILITY_ID_LIVESTOCK_HOUSE_02#16	Хлев	Barn
+FACILITY_ID_LIVESTOCK_HOUSE_03#16	Хлев	Barn
+FACILITY_ID_LIVESTOCK_HOUSE_04#16	Хлев	Barn
+FACILITY_ID_BARN_01#16	Сарай	Storage Shed
+FACILITY_ID_BARN_02#16	Сарай	Storage Shed
+FACILITY_ID_BARN_03#16	Сарай	Storage Shed
+FACILITY_ID_BARN_04#16	Сарай	Storage Shed

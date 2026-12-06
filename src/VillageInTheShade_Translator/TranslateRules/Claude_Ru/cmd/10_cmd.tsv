@@ -1,0 +1,376 @@
+# cmd.dat: КЛЮЧ#смещение EN-пары<TAB>ru<TAB>оригинал EN
+@table cmd
+@slot en
+CMD_REF_ALL#28	Все кнопки	All Buttons
+CMD_REF_OK#28	Кнопка подтверждения	Confirm
+CMD_REF_CANCEL#28	Кнопка отмены	Cancel
+CMD_TALK_BACKLOG_VIEW#28	Журнал диалогов	Text Log
+CMD_ANY#28	Любая кнопка	Any Button
+CMD_UNIT_MOVE_STICK#28	Движение	Move
+CMD_UNIT_MOVE_LEFT#28	Движение (не реализовано)	Move (Not Implemented)
+CMD_UNIT_MOVE_UP#28	Движение (не реализовано)	Move (Not Implemented)
+CMD_UNIT_MOVE_DOWN#28	Движение (не реализовано)	Move (Not Implemented)
+CMD_UNIT_MOVE_RIGHT#28	Движение (не реализовано)	Move (Not Implemented)
+CMD_UNIT_MOVE_STICK_FIRST#28	Движение (не реализовано)	Move (Not Implemented)
+CMD_UNIT_ACTION#28	Использовать	Use
+CMD_UNIT_ACTION_BUFFERING#28	Действие (предварительный ввод)	Action (Queue Input)
+CMD_UNIT_ACTION_PRESS#28	Действие	Action
+CMD_UNIT_ACTION_LEFT#28	Действие слева	Action Left
+CMD_UNIT_ACTION_UP#28	Действие сверху	Action Up
+CMD_UNIT_ACTION_DOWN#28	Действие снизу	Action Down
+CMD_UNIT_ACTION_RIGHT#28	Действие справа	Action Right
+CMD_UNIT_ACTION_CANCEL#28	Отмена действия	Cancel Action
+CMD_UNIT_ITEM#28	Использовать	Use
+CMD_UNIT_ITEM_BUFFERING#28	Использовать (предварительный ввод)	Use (Queue Input)
+CMD_UNIT_ITEM_PRESS#28	Удерживать: использовать предмет	Use Item (Hold)
+CMD_UNIT_NUE_DASH#28	Бег в шкуре нуэ	Nue Pelt Dash
+CMD_UNIT_ACTION_CONTINUS_PLACEMENT#28	Размещать подряд	Place (Continuous)
+CMD_UNIT_ACTION_CONTINUS_PLACEMENT_HELP#28	Размещать подряд	Place (Continuous)
+CMD_UNIT_CHANGE_HANDHELD_PREV#28	Сменить предмет (не реализовано?)	Switch Item (Not Implemented?)
+CMD_UNIT_CHANGE_HANDHELD_NEXT#28	Сменить предмет (не реализовано?)	Switch Item (Not Implemented?)
+CMD_UNIT_JUMP#28	Прыжок	Jump
+CMD_UNIT_MOVE_PARALLEL#28	Движение боком	Sidestep
+CMD_UNIT_MOVE_STICK_PARALLEL#28	Движение боком с помощью стика	Sidestep (Stick)
+CMD_UNIT_MOVE_ANGLE#28	Сменить направление	Rotate
+CMD_UNIT_MOVE_STICK_ANGLE#28	Смена направления с помощью стика	Rotate (Stick)
+CMD_UNIT_DETAIL#28	Показать подробности	Show Details
+CMD_UNIT_ITEM_INVENTORY_LEFT#28	Движение по инвентарю	Move Inventory Cursor
+CMD_UNIT_ITEM_INVENTORY_RIGHT#28	Движение по инвентарю	Move Inventory Cursor
+CMD_UNIT_ITEM_INVENTORY_NEXT#28	Сменить инвентарь	Switch Inventory Row
+CMD_UNIT_ITEM_INVENTORY_DETAIL#28	Подробности	Details
+CMD_UNIT_MAIN_MENU#28	Главное меню	Main Menu
+CMD_UNIT_CHANGE_CAMERA#28	Масштаб камеры	Zoom Camera
+CMD_UNIT_SHORTCUT_MEMO#28	Заметки	Note Function
+CMD_UNIT_SHORTCUT_TOOL#28	Инструменты	Tools
+CMD_UNIT_SHORTCUT_INVENTORY#28	Инвентарь	Inventory
+CMD_UNIT_FLUTTER#28	Вырываться (не реализовано)	Flail (No Implementation)
+CMD_INTERACTION#28	Взаимодействие ×	Interact ✕
+CMD_INTERACTION_INVISIBLE#28	Взаимодействие × (скрыто)	Interact ✕ (Not Displayed)
+CMD_INTERACTION_TRIANGLE#28	Взаимодействие △	Interact △
+CMD_INTERACTION_CANCEL#28	Взаимодействие 〇	Interact 〇
+CMD_INTERACTION_CANCEL_INVISIBLE#28	Взаимодействие ○ (скрыто)	Interact ○ (Not Displayed)
+CMD_INTERACTION_SQUARE#28	Взаимодействие □	Interact □
+CMD_INTERACTION_DOWN#28	Взаимодействие × (нажатие)	Interact ✕ (Press)
+CMD_INTERACTION_TRIANGLE_DOWN#28	Взаимодействие △ (нажатие)	Interact △ (Press)
+CMD_INTERACTION_CANCEL_DOWN#28	Взаимодействие 〇 (нажатие)	Interact 〇 (Press)
+CMD_INTERACTION_SQUARE_DOWN#28	Взаимодействие □ (нажатие)	Interact □ (Press)
+CMD_INTERACTION_L1_INVISIBLE#28	Взаимодействие L1 (скрыто)	Interact L1 (Not Displayed)
+CMD_INTERACTION_PRESS#28	Взаимодействие (удержание)	Interact (Hold)
+CMD_INTERACTION_TRIANGLE_PRESS#28	Взаимодействие △ (удержание)	Interact △ (Hold)
+CMD_INTERACTION_CANCEL_PRESS#28	Взаимодействие 〇 (удержание)	Interact 〇 (Hold)
+CMD_INTERACTION_SQUARE_PRESS#28	Взаимодействие □ (удержание)	Interact □ (Hold)
+CMD_INTERACTION_LONG#28	Удерживать: взаимодействовать	Interact: Hold
+CMD_INTERACTION_LONG_TRIANGLE#28	Удерживать: взаимодействие △	Interaction: Hold △
+CMD_INTERACTION_LONG_CANCEL#28	Удерживать: взаимодействие 〇	Interaction: Hold 〇
+CMD_INTERACTION_LONG_SQUARE#28	Удерживать: взаимодействие □	Interaction: Hold □
+CMD_INTERACTION_ENTER#28	Войти	Enter
+CMD_INTERACTION_EXIT#28	Выйти	Exit
+CMD_INTERACTION_OPEN#28	Открыть	Open
+CMD_INTERACTION_CLOSE#28	Закрыть	Close
+CMD_INTERACTION_SHAKE#28	Потрясти	Shake
+CMD_INTERACTION_HARVEST#28	Собрать урожай	Harvest
+CMD_INTERACTION_HARVEST_BUFFERING#28	Собрать урожай (предварительный ввод)	Harvest (Queue Input)
+CMD_INTERACTION_HARVEST_PRESS#28	Удерживать: собирать урожай	Harvest (Hold)
+CMD_INTERACTION_LIVESTOCK_ACTION#28	Уход за животными	Action (Livestock)
+CMD_INTERACTION_MILKING#28	Подоить	Milk
+CMD_INTERACTION_ON#28	Включить	Turn On
+CMD_INTERACTION_OFF#28	Выключить	Turn Off
+CMD_INTERACTION_SWITCH_ON#28	Включить переключатель	Switch On
+CMD_INTERACTION_SWITCH_OFF#28	Выключить переключатель	Switch Off
+CMD_INTERACTION_ITEM_IN#28	Положить	Insert
+CMD_INTERACTION_ITEM_OUT#28	Достать	Take Out
+CMD_INTERACTION_SLEEP#28	Лечь спать	Sleep
+CMD_INTERACTION_AWAKE#28	Встать	Wake Up
+CMD_INTERACTION_SIT#28	Сесть	Sit
+CMD_INTERACTION_STAND#28	Встать	Stand
+CMD_INTERACTION_SPEAK#28	Поговорить	Talk
+CMD_INTERACTION_LET_GO#28	Отпустить	Release
+CMD_INTERACTION_CHANGE_CLOTHES#28	Переодеться	Change Clothes
+CMD_INTERACTION_CHECK#28	Осмотреть	Examine
+CMD_INTERACTION_PUT_AWAY#28	Убрать	Put Away
+CMD_INTERACTION_PUMP#28	Набрать воды	Draw Water
+CMD_INTERACTION_INSERT_FLOWER#28	Поставить цветы	Insert Flower
+CMD_INTERACTION_ANSWER_PHONE#28	Ответить на звонок	Answer Phone
+CMD_INTERACTION_CONFIRM#28	Проверить	Check
+CMD_INTERACTION_TAKEOUT_LONG#28	Достать	Take Out
+CMD_INTERACTION_OBTAIN#28	Получить	Acquire
+CMD_INTERACTION_PICK_UP#28	Подобрать	Pick Up
+CMD_INTERACTION_PICK_UP_ITEMFULL#28	Подобрать	Pick Up
+CMD_INTERACTION_TAKEOUT#28	Достать	Withdraw
+CMD_INTERACTION_RETURN#28	Положить	Insert
+CMD_INTERACTION_PUT#28	Поставить	Place
+CMD_INTERACTION_AXE#28	Ударить топором	Swing Axe
+CMD_INTERACTION_GENERALSTORE#28	Лавка «Тагами»	Tagami General Store
+CMD_INTERACTION_SHOPPING#28	Посмотреть товары	Browse
+CMD_INTERACTION_ANIMAL_SHOPPING#28	Купить животное	Purchase Livestock
+CMD_INTERACTION_ITEM_SHOPPING#28	Посмотреть товары	Browse
+CMD_INTERACTION_CONSTRUCTION_SHED#28	Мастерская «Кики»	Kiki Construction
+CMD_INTERACTION_RESTAURANT#28	Закусочная «Тявантэй»	Chawantei
+CMD_INTERACTION_FIRST_FLOOR#28	Второй этаж	Second Floor
+CMD_INTERACTION_DINING_ROOM#28	Столовая	Diner
+CMD_INTERACTION_MAYOR_HOUSE#28	Дом старосты	Kiki Manor
+CMD_INTERACTION_CORRIDOR#28	Коридор	Corridor
+CMD_INTERACTION_RIN_ROOM#28	Комната Рин	Rin's Room
+CMD_INTERACTION_KONNO_ROOM#28	Комната Конно	Konno's Room
+CMD_INTERACTION_BACK_ROAD#28	Дорожка за домом	Estate Backroad
+CMD_INTERACTION_CLINIC#28	Клиника «Кусуноки»	Kusunoki Clinic
+CMD_INTERACTION_CLINIC_ENTRANCE#28	Приёмная	Reception
+CMD_INTERACTION_CLINIC_ROOM#28	Палата	Sickroom
+CMD_INTERACTION_LIBRARY#28	Библиотека	Library
+CMD_INTERACTION_HUNTINGLODGE#28	Охотничий домик	Hunting Lodge
+CMD_INTERACTION_CARPENTER_HOUSE#28	Дом Кисукэ	Kisuke's House
+CMD_INTERACTION_GENERALSTORE_HOUSE#28	Дом Сазанки	Sazanka's House
+CMD_INTERACTION_HUNTERS_HOUSE#28	Дом Комако и Сиродзи	Komako & Shiroji's House
+CMD_INTERACTION_KOMAKO_ROOM#28	Комната Комако	Komako's Room
+CMD_INTERACTION_SHIROJI_ROOM#28	Комната Сиродзи	Shiroji's Room
+CMD_INTERACTION_YOUTH_HOUSE#28	Дом Юты	Yuta's House
+CMD_INTERACTION_DOCTOR_AND_BOY_HOUSE#28	Дом Хасуми и Сумирэ	Hasumi & Sumire's House
+CMD_INTERACTION_HASUMI_ROOM#28	Комната Хасуми	Hasumi's Room
+CMD_INTERACTION_SUMIRE_ROOM#28	Комната Сумирэ	Sumire's Room
+CMD_INTERACTION_HALL_EMPLOYEE_HOUSE#28	Дом Наго	Nago's House
+CMD_INTERACTION_MAYOR_DETACHED_BUILDING#28	Флигель старосты	Kiki Guest House
+CMD_INTERACTION_MAYOR_STOREHOUSE#28	Кладовая старосты	Kiki Storehouse
+CMD_INTERACTION_CLOCK_TOWER#28	Часовая башня	Clock Tower
+CMD_INTERACTION_CHINANA_TRUCK#28	Грузовик Тинаны	Chinana's Truck
+CMD_INTERACTION_ROOM_OUT#28	Выйти	Exit
+CMD_INTERACTION_MYHOUSE#28	Дом	My House
+CMD_INTERACTION_MYHOUSE_UNDERGROUND#28	Подвал	Underground
+CMD_INTERACTION_MYHOUSE_GROUND_FLOOR#28	Первый этаж	Ground Floor
+CMD_INTERACTION_AVIARY#28	Курятник	Coop
+CMD_INTERACTION_LIVESTOCKHOUSE#28	Хлев	Barn
+CMD_INTERACTION_BARN#28	Сарай	Storage Shed
+CMD_INTERACTION_GREENHOUSE#28	Теплица	Greenhouse
+CMD_INTERACTION_MAILBOX#28	Почтовый ящик	Mailbox
+CMD_INTERACTION_ONIZUKA#28	Дорожка за домом	Estate Backroad
+CMD_INTERACTION_UNDERGROUND_ROAD#28	Подземный ход	Underground Passage
+CMD_INTERACTION_LOST_HOUSE#28	Заброшенный дом	Deserted House
+CMD_INTERACTION_MOVE_ON#28	Вперёд	Advance
+CMD_INTERACTION_RETURN_MOUNTAIN#28	Назад	Return
+CMD_INTERACTION_MOVE_FORWARD#28	Вперёд	Advance
+CMD_INTERACTION_RETURN_EXIT#28	Назад	Return
+CMD_INTERACTION_DUNGEON#28	Каменоломня	Quarry
+CMD_INTERACTION_BACK#28	Подняться	Ascend
+CMD_INTERACTION_NEXT_FLOOR#28	Спуститься	Descend
+CMD_INTERACTION_ELEVATOR#28	Лифт	Elevator
+CMD_INTERACTION_SHIPPINGBOX#28	Отгрузить	Ship
+CMD_INTERACTION_CHEST#28	Сундук	Storage Chest
+CMD_INTERACTION_REWARD_BOX#28	Сундук с наградами	Reward Box
+CMD_INTERACTION_CONSTRUCTION_BOX#28	Ящик возврата	Collection Box
+CMD_INTERACTION_BOARD#28	Доска объявлений	Bulletin Board
+CMD_INTERACTION_BUNDLE#28	Набор	Bundle
+CMD_INTERACTION_SUBMIT_CERTIFICATE#28	Положить подтверждение охоты	Insert Hunting Certificate
+CMD_INTERACTION_PUSH_ITEM#28	Положить	Insert
+CMD_INTERACTION_PUSH_ITEM_LONG#28	Положить всё	Insert All
+CMD_INTERACTION_TICKET#28	Отдать талон помощи	Hand Over Errand Coupon
+CMD_INTERACTION_SUBMIT_QUEST_ITEM#28	Отдать	Give
+CMD_INTERACTION_PRESENT#28	Подарить	Gift
+CMD_INTERACTION_PRESENT_DISABLE#28	Подарить	Gift
+CMD_INTERACTION_DELIVER_SUBQUEST_ITEM#28	Сдать	Deliver
+CMD_INTERACTION_CARESS#28	Погладить	Pet
+CMD_INTERACTION_FEED#28	Покормить	Feed
+CMD_INTERACTION_RETRIEVE#28	Забрать	Retrieve
+CMD_INTERACTION_RETRIEVE_PRESS#28	Удерживать: забирать	Retrieve (Hold)
+CMD_INTERACTION_COLLECT#28	Собрать	Collect
+CMD_INTERACTION_OBTAIN_CREATURE#28	Забрать	Retrieve
+CMD_INTERACTION_RELEASE_CREATURE#28	Отпустить	Release
+CMD_INTERACTION_PUT_BAIT#28	Положить корм	Place Bait
+CMD_INTERACTION_FISHING#28	Рыбачить	Fish
+CMD_INTERACTION_FISHING_CANCEL#28	Прекратить	Stop
+CMD_INTERACTION_FISHING_HIT#28	Вытащить рыбу	Reel In
+CMD_INTERACTION_GACHAPON#28	Повернуть	Turn
+CMD_INTERACTION_FHONE_BOX#28	Телефонная будка	Phone Booth
+CMD_INTERACTION_HIDE#28	Спрятаться	Hide
+CMD_INTERACTION_HIDE_OUT#28	Выйти	Exit
+CMD_INTERACTION_COVER#28	Осмотреть	Examine
+CMD_INTERACTION_TAKE#28	Взять	Take
+CMD_INTERACTION_PUT_GROUND#28	Положить на землю	Place on Ground
+CMD_INTERACTION_EXPLORE#28	Осмотреть	Explore
+CMD_INTERACTION_PUT_ALTAR#28	Бросить внутрь	Toss in
+CMD_INTERACTION_WRITE_LETTERS#28	Написать	Write
+CMD_INTERACTION_REPAIR#28	Восстановить	Repair
+CMD_INTERACTION_PASS#28	Пройти	Pass
+CMD_INTERACTION_OFFERING#28	Поднести дар	Make Offering
+CMD_INTERACTION_CLEAN_UP#28	Убрать	Clean Up
+CMD_INTERACTION_PULL_OUT#28	Выдернуть	Pull Out
+CMD_INTERACTION_LOOK#28	Посмотреть	Look
+CMD_INTERACTION_CROPS_DEVOTE#28	Поднести урожай	Offer Crops
+CMD_INTERACTION_SOUND_TEST#28	Слушать музыку	Listen to Music
+CMD_INTERACTION_CALENDAR#28	Календарь	Calendar
+CMD_INTERACTION_DUNGEON_MINECART#28	Вагонетка	Minecart
+CMD_INTERACTION_DRESS_UP#28	Переодеться	Change Clothes
+CMD_INTERACTION_PUT_TO_GRAVE#28	Положить младенца	Place Baby
+CMD_INTERACTION_PUT_IN_HAY#28	Положить кормовую траву	Insert Hay
+CMD_INTERACTION_REMOVE_HAY#28	Достать кормовую траву	Withdraw Hay
+CMD_INTERACTION_PRESENT_CHEESE#28	Отдать сыр	Give Cheese
+CMD_INTERACTION_GHOST_RAT#28	Мышь?	Rat?
+CMD_INTERACTION_POUND_MOCHI#28	Толочь моти	Pound Mochi
+CMD_INTERACTION_KAGAMI_MOCHI#28	Приготовить кагами-моти	Make Kagami Mochi
+CMD_INTERACTION_ROAST_POTATO#28	Испечь батат	Roast Sweet Potato
+CMD_INTERACTION_SHOOT_GAME#28	Пострелять в тире	Play Shooting Gallery
+CMD_INTERACTION_RESTAURANT_ORDER#28	Заказать	Order
+CMD_INTERACTION_STORY_04_040#28	Заговорить	Speak To
+CMD_INTERACTION_PULL#28	Потянуть	Pull
+CMD_INTERACTION_STORY_05_036#28	Рубить	Cut
+CMD_INTERACTION_STORY_06_009#28	Прыгнуть внутрь	Jump Down
+CMD_INTERACTION_STORY_06_010#28	Получить	Accept
+CMD_INTERACTION_STORY_06_054#28	Нажать	Push
+CMD_INTERACTION_STORY_06_062#28	Прыгнуть	Jump Down
+CMD_INTERACTION_CRAFT_TABLE#28	Верстак	Workbench
+CMD_INTERACTION_DYEING_MACHINE#28	Красильный стол	Dye Station
+CMD_INTERACTION_ANVIL#28	Наковальня	Anvil
+CMD_INTERACTION_COOKING#28	Готовка	Cook
+CMD_INTERACTION_LIVESTOCK_LIST#28	Список животных	Livestock List
+CMD_PROCESS_MACHINE_CLOSE#28	Закрыть	Close
+CMD_CRAFT_TABLE_FOCUS_DETAIL#28	Подробности	Details
+CMD_CRAFT_TABLE_FOCUS_LIST#28	Назад	Return
+CMD_CRAFT_TABLE_CRAFT#28	Создать	Craft
+CMD_CRAFT_TABLE_CRAFT_KEEP#28	Создавать подряд	Craft (Multi)
+CMD_COOKING_COOK#28	Приготовить	Cooking
+CMD_COOKING_COOK_KEEP#28	Готовить подряд	Cooking (Multi)
+CMD_CRAFT_TABLE_CHANGE_TAB#28	Переключить	Tab
+CMD_CRAFT_TABLE_TOGGLE_FAVORITE#28	Избранное	Favorite
+CMD_STORAGE_MENU_CLOSE#28	Закрыть	Close
+CMD_STORAGE_MENU_PUSH#28	Движение	Move
+CMD_STORAGE_MENU_PUSH_KEEP#28	Перемещать подряд	Move (Continuous)
+CMD_STORAGE_MENU_PUSH_ALL#28	Переместить всё	Move All
+CMD_STORAGE_MENU_SORT#28	Упорядочить	Sort
+CMD_STORAGE_MENU_PUSH_SAME#28	Переместить одинаковые	Group Identical Items
+CMD_STORAGE_MENU_CHANGE_TARGET#28	Переключить	Switch
+CMD_STORAGE_MENU_NAMING#28	Дать имя	Name
+CMD_STORAGE_MENU_CHANGE_BAG#28	Сменить сумку (не реализовано?)	Swap Bag (Not Implemented?)
+CMD_STORAGE_MENU_SHOW_LIST#28	Открыть/закрыть список	Open/Close List
+CMD_STORAGE_MENU_LINK_CHANGE_LEFT#28	Сменить сундук	Switch Storage Chest
+CMD_STORAGE_MENU_LINK_CHANGE_RIGHT#28	Сменить сундук	Switch Storage Chest
+CMD_INTERACTION_PUT_TABLETOP#28	Поставить	Place
+CMD_PUT_TABLETOP_CLOSE#28	Закрыть	Close
+CMD_PUT_TABLETOP_FOCUS_BELONGINGS#28	Подтвердить	Confirm
+CMD_PUT_TABLETOP_FOCUS_TABLETOP#28	Назад	Return
+CMD_PUT_TABLETOP_PUT_ON#28	Поставить	Place
+CMD_PUT_TABLETOP_PUT_AWAY#28	Убрать	Remove
+CMD_PUT_TABLETOP_PUT_ROTATE_R#28	Повернуть	Rotate
+CMD_PUT_TABLETOP_PUT_ROTATE_L#28	Повернуть	Rotate
+CMD_INVENTORY_MENU_BOUND_UP#28	Выбрать	Select
+CMD_INVENTORY_MENU_BOUND_DOWN#28	Выбрать	Select
+CMD_INVENTORY_MENU_BOUND_LEFT#28	Выбрать	Select
+CMD_INVENTORY_MENU_BOUND_RIGHT#28	Выбрать	Select
+CMD_DAIRY_RESULT_CHANGE#28	Переключить	Switch
+CMD_WHISTLE_NOTE_INPUT_1#28	Ввести ноту	Input Musical Note
+CMD_WHISTLE_NOTE_INPUT_2#28	Ввести ноту	Input Musical Note
+CMD_WHISTLE_NOTE_INPUT_STICK#28	Ввести ноту	Input Musical Note
+CMD_WHISTLE_CHANGE_SONG#28	Сменить партитуру	Switch Sheet Music
+CMD_TOOL_CIRCLE_CANCEL#28	Закрыть	Close
+CMD_TOOL_CIRCLE_DECIDE#28	Подтвердить	Confirm
+CMD_TOOL_CIRCLE_WHISTLE#28	Свист в пальцы	Finger Whistle
+CMD_TOOL_CIRCLE_HATCHET#28	Тесак	Machete
+CMD_TOOL_CIRCLE_STICK#28	Выбрать	Select
+CMD_MEMOLIST_REMOVE_PRESS#28	Удалить заметку	Delete Note
+CMD_MEMOLIST_REMOVE_PRESS_KEEP#28	Удалить заметку	Delete Note
+CMD_MEMOLIST_REMOVE_PRESS_HELP#28	Удалить заметку	Delete Note
+CMD_MEMOLIST_REMOVE_RELEASE#28	Отменить удаление	Cancel Deletion
+CMD_STORE_ADD#28	Положить	Add
+CMD_STORE_ADD_KEEP#28	Класть подряд	Add (Continuous)
+CMD_STORE_RETURN#28	Вернуть	Return
+CMD_STORE_RETURN_KEEP#28	Возвращать подряд	Return (Continuous)
+CMD_STORE_CHANGE_TARGET#28	Переключить	Switch
+CMD_STORE_BUY#28	Купить	Purchase
+CMD_STORE_ORDER#28	Заказать	Order
+CMD_INTERACTION_SHRINE#28	Святилище на перепутье	Crossroads Hokora
+CMD_SHRINE_CLOSE#28	Закрыть	Close
+CMD_SHRINE_GENERATE_SPHERE#28	Создать сферу навыка	Generate Skill Sphere
+CMD_SHRINE_CHANGE_SKILLTREE#28	Древо навыков	Skill Tree
+CMD_SKILLTREE_MOVE_STICK#28	Движение	Move
+CMD_SKILLTREE_MOVE_UP#28	Движение	Move
+CMD_SKILLTREE_MOVE_DOWN#28	Движение	Move
+CMD_SKILLTREE_MOVE_LEFT#28	Движение	Move
+CMD_SKILLTREE_MOVE_RIGHT#28	Движение	Move
+CMD_SKILLTREE_RELEASE#28	Открыть навык	Unlock Skill
+CMD_SKILLTREE_CHANGE_SHRINE#28	Назад	Return
+CMD_INTERACTION_CONSTRUCTION#28	Мастерская «Кики»	Kiki Construction
+CMD_CONSTRUCTION_CLOSE#28	Закрыть	Close
+CMD_CONSTRUCTION_DECIDE#28	Подтвердить	Confirm
+CMD_CONSTRUCTION_EDIT_DECIDE#28	Подтвердить	Confirm
+CMD_CONSTRUCTION_EDIT_CANCEL#28	Назад	Return
+CMD_CONSTRUCTION_EDIT_ROTATE#28	Развернуть	Flip
+CMD_CONSTRUCTION_EDIT_CHANGE_TARGET#28	Сменить объект	Change Target
+CMD_CONSTRUCTION_MAP_MOVE_STICK#28	Движение	Move
+CMD_MAINMENU_SHIFT_L#28	Главное меню: вкладка влево	Toggle Main Menu (Left)
+CMD_MAINMENU_SHIFT_R#28	Главное меню: вкладка вправо	Toggle Main Menu (Right)
+CMD_MAINMENU_CLOSE#28	Закрыть	Close
+CMD_MAINMENU_INVENTORY_POP_PUSH#28	Взять/поставить	Grab/Place
+CMD_MAINMENU_INVENTORY_PUSH#28	Положить один	Place One
+CMD_MAINMENU_INVENTORY_POP_CANCEL#28	Вернуть	Return
+CMD_MAINMENU_INVENTORY_PUTAWAY#28	Положить на пол	Place on Floor
+CMD_MAINMENU_INVENTORY_DECIDE#28	Подтвердить	Confirm
+CMD_MAINMENU_INVENTORY_MENU#28	Отпустить	Discard
+CMD_MAINMENU_MAP_DETAIL_NPC#28	Подробности	Details
+CMD_MAINMENU_MAP_STAMP#28	Метка	Stamp
+CMD_MAINMENU_MAP_LIST#28	Список	List
+CMD_MAINMENU_MAP_RETURN#28	Назад	Return
+CMD_MAINMENU_MAP_QUICK#28	Ускорить	Cursor Speed
+CMD_MAINMENU_MAP_MOVE#28	Движение	Move
+CMD_MAINMENU_MAP_SCALE_UP#28	Приблизить	Zoom In
+CMD_MAINMENU_MAP_SCALE_DOWN#28	Отдалить	Zoom Out
+CMD_MAINMENU_QUEST_OPEN#28	Развернуть	Expand
+CMD_MAINMENU_QUEST_CLOSE#28	Свернуть	Collapse
+CMD_MAINMENU_VILLAGER_SEARCH#28	Проверить местонахождение	Check Location
+CMD_MAINMENU_ENCYCLOPEDIA_SKIP#28	Следующая страница	Next Page
+CMD_MAINMENU_QUEST_CHECKLIST_SCROLL#28	Список задач: вверх/вниз	Checklist Up/Down (No translation needed)
+CMD_INPUT_STRING_DELETE#28	Удалить символ	Backspace
+CMD_INPUT_STRING_SPACE#28	Пробел	Space
+CMD_INPUT_STRING_CANCEL#28	Отмена	Cancel
+CMD_INPUT_STRING_OK#28	Подтвердить	Confirm
+CMD_INPUT_STRING_BOUND_DOWN#28	Выбрать	Select
+CMD_INPUT_STRING_BOUND_UP#28	Выбрать	Select
+CMD_IPUNT_STRING_CHAR_FIX#28	Подтвердить ввод	Input confirmed
+CMD_CHARACTERMAKE_BAR_LEFT#28	Вкладка влево	Left Shift
+CMD_CHARACTERMAKE_BAR_RIGHT#28	Вкладка вправо	Right Shift
+CMD_CHARACTERMAKE_BAR_LEFT_KEEP#28	Удерживать: вкладка влево	Left Shift (Hold)
+CMD_CHARACTERMAKE_BAR_RIGHT_KEEP#28	Удерживать: вкладка вправо	Right Shift (Hold)
+CMD_CHARACTERMAKE_ROTATE_PLAYER#28	Сменить направление	Rotate
+CMD_CHARACTERMAKE_CLOSE#28	Готово	Finish
+CMD_CHARACTERMAKE_TAB_CONTROL#28	Переключить	Tab
+CMD_CHARACTERMAKE_CURSOR#28	Движение	Move
+CMD_CHARACTERMAKE_PRESET_COLOR#28	Применить цвет	Apply Color
+CMD_CHARACTERMAKE_RESET_ACCESSORY#28	Снять	Remove
+CMD_NUMBER_SELECT_LEFT#28	Уменьшить	Decrease
+CMD_NUMBER_SELECT_RIGHT#28	Увеличить	Increase
+CMD_NUMBER_SELECT_DECIDE_BUY#28	Купить	Buy
+CMD_NUMBER_SELECT_DECIDE_CRAFT#28	Создать	Craft
+CMD_NUMBER_SELECT_CANCEL#28	Закрыть	Close
+CMD_SOUND_TEST_PLAY#28	Воспроизвести	Play
+CMD_SOUND_TEST_STOP#28	Остановить	Stop
+CMD_SOUND_TEST_CLOSE#28	Закрыть	Close
+CMD_SETTING_RESET#28	Сбросить настройки	Reset to Default
+CMD_DEMO_SKIP#28	Пропустить	Skip
+CMD_TITLE_RIGHTS_NOTATION#28	Сведения об авторских правах	Copyright Notice
+CMD_SAVE_DELETE#28	Удалить сохранение	Delete Save Data
+CMD_SWAP_SELECT#28	Поменять местами	Swap
+CMD_SWAP_CANCEL#28	Прекратить	Cancel
+CMD_BANDLE_SUBMIT#28	Сдать	Deliver
+CMD_POPUP_OK_CLOSE#28	Закрыть	Close (No translation needed)
+CMD_SELECT_CANCEL#28	Прекратить	Cancel
+CMD_OPTION_CLOSE#28	Прекратить	Cancel
+CMD_PLACEMENT_EDITOR_SYSTEM_MENU#28	Системное меню	System Menu
+CMD_PLACEMENT_EDITOR_PLACEMENT_MENU#28	Меню размещения	Placement Menu
+CMD_PLACEMENT_EDITOR_PLACEMENT#28	Разместить	Place
+CMD_PLACEMENT_EDITOR_ERASE#28	Удалить	Delete
+CMD_DEBUG_WORLDMAP_MOVE_STICK#28	Движение	Move
+CMD_DEBUG_WORLDMAP_MOVE_RESET#28	К текущей позиции	To Current Location
+CMD_DEBUG_WORLDMAP_ZOOM_OUT#28	Масштаб	Zoom
+CMD_DEBUG_WORLDMAP_ZOOM_IN#28	Масштаб	Zoom
+CMD_DEBUG_WORLDMAP_ZOOM_RESET#28	Сбросить масштаб	Reset Zoom
+CMD_DEBUG_WORLDMAP_AREA_PREV#28	Переход в другую область	Change Area
+CMD_DEBUG_WORLDMAP_AREA_NEXT#28	Переход в другую область	Change Area
+CMD_DEBUG_EVENTCHART_MENU_OPEN#28	Открыть меню	Open Menu
+CMD_DEBUG_EVENTCHART_SHORTCUT#28	Быстрый доступ	Shortcuts
+CMD_DEBUG_NPC_ENABLE_CHANGE#28	Включить/выключить	Toggle On/Off
+CMD_CHARACTERMAKE_DEFAULT_RETURN#28	Восстановить по умолчанию	Restore to Default
+CMD_INTERACTION_DELIVER_HORROR_ITEM#28	Сдать	Deliver
+CMD_GAME_END#28	Выйти из игры	Exit Game
+CMD_CONSTRUCTION_EDIT_CHANGE_TARGET_L#28	Сменить объект	Change Target
+CMD_CONSTRUCTION_EDIT_CHANGE_TARGET_R#28	Сменить объект	Change Target
+CMD_FISHING#28	Рыбачить	Fish
+CMD_UNIT_WALK_STICK#28	Ходьба с помощью стика	Stick Movement
+CMD_UNIT_WALK_KEY#28	Движение с клавиатуры	Keyboard Movement
+CMD_INTERACTION_CATALOG#28	Каталог мебели	Furniture Catalog
+CMD_SAVEDATA_SELECT#28	Предыдущее сохранение	Previous Save Data

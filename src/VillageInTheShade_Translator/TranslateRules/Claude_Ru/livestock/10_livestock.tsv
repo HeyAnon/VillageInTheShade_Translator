@@ -1,0 +1,39 @@
+# livestock.dat: КЛЮЧ#смещение EN-пары<TAB>ru<TAB>оригинал EN
+@table livestock
+@slot en
+LIVESTOCK_ID_CHICKEN#16	Курица	Chicken
+LIVESTOCK_ID_CHICK#16	Цыплёнок	Chick
+LIVESTOCK_ID_DUCK#16	Утка	Duck
+LIVESTOCK_ID_DUCK_CHICK#16	Утёнок	Duckling
+LIVESTOCK_ID_TURKEY#16	Индейка	Turkey
+LIVESTOCK_ID_TURKEY_CHICK#16	Индюшонок	Poult
+LIVESTOCK_ID_COW#16	Корова	Cow
+LIVESTOCK_ID_CALF#16	Телёнок	Calf
+LIVESTOCK_ID_SHEEP#16	Овца	Sheep
+LIVESTOCK_ID_LAMB#16	Ягнёнок	Lamb
+LIVESTOCK_ID_GOAT#16	Коза	Goat
+LIVESTOCK_ID_BABY_GOAT#16	Козлёнок	Kid
+LIVESTOCK_ID_CASHMERE_GOAT#16	Кашмирская коза	Cashmere Goat
+LIVESTOCK_ID_BABY_CASHMERE_GOAT#16	Кашмирский козлёнок	Cashmere Kid
+LIVESTOCK_ID_PIG#16	Свинья	Pig
+LIVESTOCK_ID_PIGLET#16	Поросёнок	Piglet
+LIVESTOCK_ID_HORSE#16	Лошадь	Horse
+LIVESTOCK_ID_BABY_HORSE#16	Жеребёнок	Foal
+LIVESTOCK_ID_COLOR_CHICK_RED#16	Окрашенный цыплёнок / красный	Dyed Chick (R)
+LIVESTOCK_ID_COLOR_CHICK_ORANGE#16	Окрашенный цыплёнок / оранжевый	Dyed Chick (O)
+LIVESTOCK_ID_COLOR_CHICK_GREEN#16	Окрашенный цыплёнок / зелёный	Dyed Chick (G)
+LIVESTOCK_ID_COLOR_CHICK_LIGHT_BLUE#16	Окрашенный цыплёнок / голубой	Dyed Chick (L. B)
+LIVESTOCK_ID_COLOR_CHICK_BLUE#16	Окрашенный цыплёнок / синий	Dyed Chick (B)
+LIVESTOCK_ID_COLOR_CHICK_PURPLE#16	Окрашенный цыплёнок / фиолетовый	Dyed Chick (P)
+LIVESTOCK_ID_COLOR_CHICK_GRAY#16	Окрашенный цыплёнок / серый	Dyed Chick (Gy)
+LIVESTOCK_ID_ROOSTER#16	Петух	Rooster
+LIVESTOCK_ID_GHOST_COW#16	Призрачная корова	Ghost Cow
+LIVESTOCK_ID_DOG#16	Собака	Dog
+LIVESTOCK_ID_CHICK_SILKIE#16	Цыплёнок шёлковой курицы	Silkie Chick
+LIVESTOCK_ID_CHICKEN_SILKIE#16	Шёлковая курица	Silkie
+LIVESTOCK_ID_DUCK_CHICK_WILD#16	Утёнок дикой утки	Mallard Duckling
+LIVESTOCK_ID_DUCK_WILD#16	Дикая утка	Mallard
+LIVESTOCK_ID_COWCHILD_FLUFFY#16	Пушистый телёнок	Fluffy Calf
+LIVESTOCK_ID_COW_FLUFFY#16	Пушистая корова	Fluffy Cow
+LIVESTOCK_ID_BABY_GOAT_MOTTLED#16	Пятнистый козлёнок	Spotted Kid
+LIVESTOCK_ID_GOAT_MOTTLED#16	Пятнистая коза	Spotted Goat

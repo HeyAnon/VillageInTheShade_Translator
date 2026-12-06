@@ -1,0 +1,22 @@
+# updatetext.dat: КЛЮЧ#смещение EN-пары<TAB>ru<TAB>оригинал EN
+@table updatetext
+@slot en
+UPDATE_TEXT_1_20#20	【Обновление 1.20】	[1.20 Update]
+UPDATE_TEXT_1_20#76	Добавлены новые варианты мебели и домашних животных,	New Furniture and Livestock
+UPDATE_TEXT_1_20#132	расширение полей, каталог мебели и другие возможности.	Additional farmland expansion and furniture catalog added.
+UPDATE_TEXT_1_20#188	Для открытия новых возможностей нужно выполнить определённые условия.	Please note that these new items and animals require certain prerequisites to be met in order to unlock.
+UPDATE_TEXT_1_20#244	Подробности приведены ниже.	See below for details.
+UPDATE_TEXT_1_20#292	<space>	<space>
+UPDATE_TEXT_1_20#356	• Добавлена мебель серии «Кемпинг».	- New Furniture: Camping Series
+UPDATE_TEXT_1_20#412	    Условие: получить охотничью лицензию на фазана.	     Prerequisite:
+UPDATE_TEXT_1_20#468	• Добавлены шёлковые куры и дикие утки.	     Obtain the Pheasant Hunting Permit
+UPDATE_TEXT_1_20#524	    Условие: хотя бы раз дойти до осени первого года или дальше.	- New Livestock: Silkie Chickens and Mallards
+UPDATE_TEXT_1_20#580	• Добавлены пушистые коровы и пятнистые козы.	     Prerequisite: 
+UPDATE_TEXT_1_20#636	    Условие: хотя бы раз купить козу.	     Reach Autumn of the 1st year
+UPDATE_TEXT_1_20#692	• Добавлена возможность расширить поля.	- New Livestock: Fluffy Cows and Spotted Goats
+UPDATE_TEXT_1_20#748	    «Жизнь в сумерках»: получить от Тобари просьбу восстановить святилище и купить все дополнительные участки.	     Prerequisite: 
+UPDATE_TEXT_1_20#804	    «Спокойная жизнь»: Наго живёт в деревне, все дополнительные участки куплены.	     Have purchased at least one goat
+UPDATE_TEXT_1_20#860	• Добавлен предмет мебели «Каталог мебели».	- Additional Farmland Expansion Option
+UPDATE_TEXT_1_20#916	    Условие: хотя бы раз дойти до осени первого года или дальше и купить мебель в лавке либо у торговки вразнос.	     Village in the Shade Mode Prerequisite:
+UPDATE_TEXT_1_20#964	<space>	<space>
+UPDATE_TEXT_1_20#1028	※ Некоторые события не происходят на определённых этапах основного сюжета и в дни с грозой.	     Village in the Sunshine Mode Prerequisite: 

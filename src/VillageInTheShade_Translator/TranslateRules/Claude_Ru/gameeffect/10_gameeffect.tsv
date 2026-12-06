@@ -1,0 +1,11 @@
+# gameeffect.dat: КЛЮЧ#смещение EN-пары<TAB>ru<TAB>оригинал EN
+@table gameeffect
+@slot en
+GAME_EFFECT_ID_NONE#24	Нет	N/A
+GAME_EFFECT_ID_NONE#84	Нет	N/A
+GAME_EFFECT_ID_ITEM_CONSUME_0001_01#24	Восстановление расходными предметами	N/A
+GAME_EFFECT_ID_ITEM_CONSUME_0001_01#84	Нет	N/A
+GAME_EFFECT_ID_STAMINA_REDUCTION_SICKLE#24	Экономия выносливости: серп	N/A
+GAME_EFFECT_ID_STAMINA_REDUCTION_SICKLE#84	Взмахи серпом расходуют меньше выносливости.	N/A
+GAME_EFFECT_ID_ST_DOWN_FIELD#24	Зона потери выносливости	N/A
+GAME_EFFECT_ID_ST_DOWN_FIELD#84	Расход выносливости повышается; она также убывает через определённые промежутки времени.	N/A

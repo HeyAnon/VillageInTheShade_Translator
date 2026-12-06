@@ -1,0 +1,64 @@
+# bundle.dat: КЛЮЧ#смещение EN-пары<TAB>ru<TAB>оригинал EN
+@table bundle
+@slot en
+BUNDLE_ID_SPRING_01#16	Дары весны: съедобные дикоросы	Spring Forageables
+BUNDLE_ID_SPRING_02#16	Дары весны: овощи	Spring Vegetables
+BUNDLE_ID_SPRING_03#16	Дары весны: цветы	Spring Flowers
+BUNDLE_ID_SPRING_04#16	Дары весны: рыба	Spring Fish
+BUNDLE_ID_SUMMER_01#16	Дары лета: съедобные дикоросы	Summer Forageables
+BUNDLE_ID_SUMMER_02#16	Дары лета: овощи	Summer Vegetables
+BUNDLE_ID_SUMMER_03#16	Дары лета: цветы	Summer Flowers
+BUNDLE_ID_SUMMER_04#16	Дары лета: рыба	Summer Fish
+BUNDLE_ID_AUTUMN_01#16	Дары осени: съедобные дикоросы	Autumn Forageables
+BUNDLE_ID_AUTUMN_02#16	Дары осени: овощи	Autumn Vegetables
+BUNDLE_ID_AUTUMN_03#16	Дары осени: цветы	Autumn Flowers
+BUNDLE_ID_AUTUMN_04#16	Дары осени: рыба	Autumn Fish
+BUNDLE_ID_WINTER_01#16	Дары зимы: съедобные дикоросы	Winter Forageables
+BUNDLE_ID_WINTER_02#16	Дары зимы: овощи	Winter Vegetables
+BUNDLE_ID_WINTER_03#16	Дары зимы: цветы	Winter Flowers
+BUNDLE_ID_WINTER_04#16	Дары зимы: рыба	Winter Fish
+BUNDLE_ID_SHRINE_REPAIR_01_01#16	Древесина	Timber
+BUNDLE_ID_SHRINE_REPAIR_01_02#16	Камень	Minerals
+BUNDLE_ID_SHRINE_REPAIR_02_01#16	Древесина	Timber
+BUNDLE_ID_SHRINE_REPAIR_02_02#16	Камень	Minerals
+BUNDLE_ID_SHRINE_REPAIR_03_01#16	Древесина	Timber
+BUNDLE_ID_SHRINE_REPAIR_03_02#16	Камень	Minerals
+BUNDLE_ID_SHRINE_REPAIR_04_01#16	Древесина	Timber
+BUNDLE_ID_SHRINE_REPAIR_04_02#16	Камень	Minerals
+BUNDLE_ID_SHRINE_REPAIR_05_01#16	Древесина	Timber
+BUNDLE_ID_SHRINE_REPAIR_05_02#16	Камень	Minerals
+BUNDLE_ID_VILLAGE_HEAD_01_01#16	Нужна древесина	Timber Request
+BUNDLE_ID_VILLAGE_HEAD_01_02#16	Нужен камень	Mineral Request
+BUNDLE_ID_VILLAGE_HEAD_01_03#16	Нужны продукты	Foodstuff Request
+BUNDLE_ID_VILLAGE_HEAD_02_01#16	Весенние овощи	Spring Vegetables
+BUNDLE_ID_VILLAGE_HEAD_02_02#16	Летние овощи	Summer Vegetables
+BUNDLE_ID_VILLAGE_HEAD_02_03#16	Осенние овощи	Autumn Vegetables
+BUNDLE_ID_VILLAGE_HEAD_02_04#16	Зимние овощи	Winter Vegetables
+BUNDLE_ID_VILLAGE_HEAD_03_01#16	Весенние фрукты	Spring Fruits
+BUNDLE_ID_VILLAGE_HEAD_03_02#16	Летние фрукты	Summer Fruits
+BUNDLE_ID_VILLAGE_HEAD_03_03#16	Осенние фрукты	Autumn Fruits
+BUNDLE_ID_VILLAGE_HEAD_03_04#16	Зимние фрукты	Winter Fruits
+BUNDLE_ID_VILLAGE_HEAD_04_01#16	Весенние цветы	Spring Flowers
+BUNDLE_ID_VILLAGE_HEAD_04_02#16	Летние цветы	Summer Flowers
+BUNDLE_ID_VILLAGE_HEAD_04_03#16	Осенние цветы	Autumn Flowers
+BUNDLE_ID_VILLAGE_HEAD_04_04#16	Зимние цветы	Winter Flowers
+BUNDLE_ID_VILLAGE_HEAD_05_01#16	Соленья	Pickles
+BUNDLE_ID_VILLAGE_HEAD_05_02#16	Алкоголь	Alcohols
+BUNDLE_ID_VILLAGE_HEAD_05_03#16	Приправы	Seasonings
+BUNDLE_ID_VILLAGE_HEAD_05_04#16	Продукты переработки	Processed Products
+BUNDLE_ID_VILLAGE_HEAD_06_01#16	Яйца	Eggs
+BUNDLE_ID_VILLAGE_HEAD_06_02#16	Продукты животноводства	Animal Products
+BUNDLE_ID_VILLAGE_HEAD_06_03#16	Шерсть домашних животных	Animal Fibers
+BUNDLE_ID_VILLAGE_HEAD_06_04#16	Мясо домашних животных	Animal Meats
+BUNDLE_ID_VILLAGE_HEAD_07_01#16	Материалы с мелких животных	Small-Game Spoils
+BUNDLE_ID_VILLAGE_HEAD_07_02#16	Редкие материалы с мелких животных	Rare Small-Game Spoils
+BUNDLE_ID_VILLAGE_HEAD_07_03#16	Материалы с крупных животных	Big-Game Spoils
+BUNDLE_ID_VILLAGE_HEAD_07_04#16	Редкие материалы с крупных животных	Rare Big-Game Spoils
+BUNDLE_ID_VILLAGE_HEAD_08_01#16	Мелкая рыба	Small Fish
+BUNDLE_ID_VILLAGE_HEAD_08_02#16	Средняя рыба	Medium Fish
+BUNDLE_ID_VILLAGE_HEAD_08_03#16	Крупная рыба	Large Fish
+BUNDLE_ID_VILLAGE_HEAD_08_04#16	Легендарная рыба	Mythical Fish
+BUNDLE_ID_VILLAGE_HEAD_09_01#16	Отборный урожай	High-Quality Crops
+BUNDLE_ID_VILLAGE_HEAD_09_02#16	Отборные продукты животноводства	High-Quality Animal Products
+BUNDLE_ID_VILLAGE_HEAD_09_03#16	Отборная шерсть домашних животных	High-Quality Animal Fibers
+BUNDLE_ID_VILLAGE_HEAD_09_04#16	Редкие драгоценные камни	Rare Gemstones

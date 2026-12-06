@@ -1,0 +1,20 @@
+# facilityrelease.dat: КЛЮЧ#смещение EN-пары<TAB>ru<TAB>оригинал EN
+@table facilityrelease
+@slot en
+FACILITY_RELEASE_ID_GENERAL_STORE#16	Теперь можно покупать товары в лавке «Тагами»!	Merchandise may now be purchased at Tagami General Store!
+FACILITY_RELEASE_ID_CONSTRUCTION_SHED#16	Теперь можно заказывать постройки в мастерской «Кики»!	Construction requests may now be made at Kiki Construction!
+FACILITY_RELEASE_ID_RESTAURANT#16	Теперь можно поесть в закусочной «Тявантэй»!	Meals may now be purchased at Chawantei!
+FACILITY_RELEASE_ID_CLINIC#16	Теперь доступна клиника «Кусуноки»!	Kusunoki Clinic is now accessible!
+FACILITY_RELEASE_ID_LIBRARY#16	Теперь доступна библиотека!	The library is now accessible!
+FACILITY_RELEASE_ID_HUNTING_LODGE#16	Теперь доступен охотничий домик!	The hunting lodge is now accessible!
+FACILITY_RELEASE_ID_STREET_VENDOR#16	Теперь можно покупать товары у торговки вразнос!	Merchandise may now be purchased at the street vendor's stall!
+FACILITY_RELEASE_ID_VILLAGE_BUNDLE#16	Сдавайте припасы и получайте награды от Рин!	Fulfill deliveries, and receive rewards from Rin for doing so!
+FACILITY_RELEASE_ID_SHRINE_BUNDLE#16	Святилище на перепутье восстановлено!	The hokora is now fully restored!
+FACILITY_RELEASE_ID_SHRINE_LV2#16	Восстановление святилища продвинулось!	Further repairs have been made to the hokora!
+FACILITY_RELEASE_ID_SHRINE_LV3#16	Восстановление святилища продвинулось!	Further repairs have been made to the hokora!
+FACILITY_RELEASE_ID_SHRINE_LV4#16	Восстановление святилища продвинулось!	Further repairs have been made to the hokora!
+FACILITY_RELEASE_ID_VILLAGE_BUNDLE_COMPLETE#16	Все поручения Рин выполнены!	All of Rin's requests have been completed!
+FACILITY_RELEASE_ID_FARMLAND_EXPANTION_1#16	Приобретён новый сад!	Farmland purchased!
+FACILITY_RELEASE_ID_FARMLAND_EXPANTION_2#16	Приобретён новый сад!	Farmland purchased!
+FACILITY_RELEASE_ID_REMOVE_RUBBLE#16	Задняя дорожка сада открыта!	Now I can access the road behind my farm!
+FACILITY_RELEASE_ID_ADDITIONAL_FARMLAND#16	Приобретён новый сад!	Farmland purchased!

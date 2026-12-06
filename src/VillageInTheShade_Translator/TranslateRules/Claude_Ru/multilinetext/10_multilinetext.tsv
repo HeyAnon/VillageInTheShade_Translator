@@ -1,0 +1,30 @@
+# multilinetext.dat: КЛЮЧ#смещение EN-пары<TAB>ru<TAB>оригинал EN
+@table multilinetext
+@slot en
+MULTILINE_ID_RULES_NOTICE#20	1. Не выходить после 23:00.	Rule 1: Do not be outside past 11 PM
+MULTILINE_ID_RULES_NOTICE#76	2. Трудиться на благо деревни.	Rule 2: Cooperate for the sake of the village
+MULTILINE_ID_RULES_NOTICE#132	3. Не подходить к незнакомцам.	Rule 3: Keep your distance from strangers
+MULTILINE_ID_RULES_NOTICE#188	4. Не раскрывать чужие тайны.	Rule 4: Do not expose other people's secrets
+MULTILINE_ID_RULES_NOTICE#244	5. Не покидать деревню.	Rule 5: Do not leave the village
+MULTILINE_ID_RULES_NOTICE#300	6. Не отвечать голосам с гор.	Rule 6: Do not respond to voices from the mountains
+MULTILINE_ID_RULES_NOTICE#356	7. Не искать утраченные вещи.	Rule 7: Do not search for what has been lost
+MULTILINE_ID_RULES_NOTICE#412	8. Желание требует соразмерной платы.	Rule 8: Every request requires appropriate compensation
+MULTILINE_ID_CLOCK_TOWER_BELL#20	Внемли: бог видит нарушителей правил,	Know this, the god of this land sees all transgressions.
+MULTILINE_ID_CLOCK_TOWER_BELL#76	и во сне тело твоё может быть изранено.	Through our dreams, it enacts its punishment.
+MULTILINE_ID_CLOCK_TOWER_BELL#132	Потому и воздвигнута эта часовая башня,	Thus did I erect this clock tower.
+MULTILINE_ID_CLOCK_TOWER_BELL#188	дабы возвещать утреннее пробуждение.	That its sound may awaken us, come the dawn.
+MULTILINE_ID_SACRIFICES_LIST#76	74-я живая печать — Кики	Seventy-fourth Pillar - Mori Kiki
+MULTILINE_ID_SACRIFICES_LIST#132	75-я живая печать — Кики Морико	Seventy-fifth Pillar - Moriko Kiki
+MULTILINE_ID_SACRIFICES_LIST#188	76-я живая печать — Кики Канэмори	Seventy-sixth Pillar - Kanemori Kiki
+MULTILINE_ID_SACRIFICES_LIST#244	77-я живая печать — Кики Ринносин	Seventy-seventh Pillar - Rinnosuke Kiki
+MULTILINE_ID_SACRIFICES_LIST#300	78-я живая печать — Кики Мориэ	Seventy-eighth Pillar - Morie Kiki
+MULTILINE_ID_SACRIFICES_LIST#356	79-я живая печать — —	Seventy-ninth Pillar - The name's crossed out...
+MULTILINE_ID_SACRIFICES_LIST#412	Кики Кодама	                                          Kodama Kiki
+MULTILINE_ID_SACRIFICES_LIST#468	80-я живая печать — —	Eightieth Pillar - The name's crossed out...
+MULTILINE_ID_OFFERINGS_LIST#76	Кики Рин — кровь, 300 мл	Rin Kiki: 300ml blood
+MULTILINE_ID_OFFERINGS_LIST#132	Кики Рин — кровь, 200 мл	Rin Kiki: 200ml blood
+MULTILINE_ID_OFFERINGS_LIST#188	Кики Рин — кровь, 300 мл	Rin Kiki: 300ml blood
+MULTILINE_ID_OFFERINGS_LIST#244	Кики Рин — кровь, 500 мл	Rin Kiki: 500ml blood
+MULTILINE_ID_OFFERINGS_LIST#300	Кики Рин — кровь, 300 мл	Rin Kiki: 300ml blood
+MULTILINE_ID_OFFERINGS_LIST#356	Кики Рин — кровь, 200 мл	Rin Kiki: 200ml blood
+MULTILINE_ID_OFFERINGS_LIST#412	Кики Рин — кровь, 300 мл	Rin Kiki: 300ml blood
