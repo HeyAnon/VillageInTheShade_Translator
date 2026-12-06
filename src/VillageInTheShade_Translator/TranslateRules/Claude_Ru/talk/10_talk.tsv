@@ -1333,7 +1333,8 @@ TALK_ID_10_0102_032_08#364	Теперь очередь <player>.	Okay, you're ne
 TALK_ID_10_0102_032_08#428	Попробуй свистнуть.	
 TALK_ID_10_0102_032_09#196	Ого! Здорово!	Wow, amazing!
 TALK_ID_10_0102_032_09#344	Получается.	It was so loud and clear.
-TALK_ID_10_0102_032_10#512	уже умеешь.	
+TALK_ID_10_0102_032_10#448	<player>, как быстро ты научилась!	You learned it so fast, <player>!
+TALK_ID_10_0102_032_10#512	Уже умеешь.
 TALK_ID_10_0102_032_10#828	Здорово, <player>!	That's incredible! Did you already know how to do it?
 TALK_ID_10_0102_032_10#892	Может, тебе это уже знакомо?	
 TALK_ID_10_0102_032_10#1124	А, тогда заодно	Oh, then while we're at it, maybe I should teach you
