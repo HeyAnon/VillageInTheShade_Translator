@@ -1,0 +1,224 @@
+# tips.dat: КЛЮЧ#смещение EN-пары<TAB>ru<TAB>оригинал EN
+@table tips
+@slot en
+TIPS_01_HARVEST_01#16	Сбор урожая	Harvesting
+TIPS_01_HARVEST_01#76	Нажми <cmd CMD_INTERACTION_HARVEST -offsetY -5> и собери	Press <cmd CMD_INTERACTION_HARVEST -offsetY -5> to harvest matured crops in front of you.
+TIPS_02_HARVEST_02#16	Непрерывный сбор	Persistent Harvesting
+TIPS_02_HARVEST_02#76	Удерживай <cmd CMD_INTERACTION_LONG -offsetY -5> и собирай	Hold <cmd CMD_INTERACTION_HARVEST -offsetY -5> in front of a crop to continuously harvest
+TIPS_02_HARVEST_02#132	подряд культуры того же вида,	crops of the same type.
+TIPS_03_JUMP#16	Прыжок	Jumping
+TIPS_03_JUMP#76	<cmd CMD_UNIT_JUMP -offsetY -5> — прыгнуть.	Press <cmd CMD_UNIT_JUMP -offsetY -5> while moving toward a fence with<cmd CMD_UNIT_MOVE_STICK -offsetY -5>
+TIPS_03_JUMP#132	<cmd CMD_UNIT_MOVE_STICK -offsetY -5> + <cmd CMD_UNIT_JUMP -offsetY -5> — прыгни к забору,	to jump over it.
+TIPS_05_MOVE_PARALLEL#16	Движение боком	Sidestepping
+TIPS_05_MOVE_PARALLEL#76	<cmd CMD_UNIT_MOVE_PARALLEL -offsetY -5> + <cmd CMD_UNIT_MOVE_STICK_PARALLEL -offsetY -5> — двигаться боком.	Hold <cmd CMD_UNIT_MOVE_PARALLEL -offsetY -5> to sidestep, allowing you to move slowly
+TIPS_05_MOVE_PARALLEL#132	Можно медленно двигаться,	with <cmd CMD_UNIT_MOVE_STICK_PARALLEL -offsetY -5> while facing one direction.
+TIPS_06_MOVE_ANGLE#16	Поворот	Rotating
+TIPS_06_MOVE_ANGLE#76	<cmd CMD_UNIT_MOVE_ANGLE -offsetY -5> + <cmd CMD_UNIT_MOVE_STICK_ANGLE -offsetY -5> — повернуться.	Hold <cmd CMD_UNIT_MOVE_ANGLE -offsetY -5> to rotate, allowing you to change direction
+TIPS_06_MOVE_ANGLE#132	Меняй направление взгляда,	with <cmd CMD_UNIT_MOVE_STICK_ANGLE -offsetY -5> while staying in place. 
+TIPS_07_ITEM_SELECT_01#16	Выбор предмета	Inventory Selection
+TIPS_07_ITEM_SELECT_01#76	<cmd CMD_CURSOR_R_STICK_LEFT CMD_CURSOR_R_STICK_RIGHT> — двигать курсор	Move the inventory bar cursor left and right
+TIPS_07_ITEM_SELECT_01#132	влево и вправо, выбирая предмет.	with <cmd CMD_CURSOR_R_STICK_LEFT CMD_CURSOR_R_STICK_RIGHT>.
+TIPS_08_ITEM_SELECT_02#16	Смена ряда предметов	Switching Inventory Rows
+TIPS_08_ITEM_SELECT_02#76	<cmd CMD_CURSOR_R_STICK_UP CMD_CURSOR_R_STICK_DOWN> — перейти	Switch the inventory bar to another row with <cmd CMD_CURSOR_R_STICK_UP CMD_CURSOR_R_STICK_DOWN>.
+TIPS_09_TOOL_USE#16	Работа инструментом	Farm Tools
+TIPS_09_TOOL_USE#76	<cmd CMD_UNIT_ACTION -offsetY -5> — использовать инструмент.	Press <cmd CMD_UNIT_ACTION -offsetY -5> to use the currently selected farming tool,
+TIPS_09_TOOL_USE#132	Используется выбранное орудие.	each of which has its own effects.
+TIPS_10_TOOL_USE_HOLD#16	Выбор места для работы	Farm Tool Positioning
+TIPS_10_TOOL_USE_HOLD#76	<cmd CMD_INTERACTION_LONG_SQUARE -offsetY -5> — подготовить инструмент.	Hold <cmd CMD_UNIT_ACTION -offsetY -5> to ready a farming tool while moving
+TIPS_10_TOOL_USE_HOLD#132	Удерживая кнопку, двигайся: <cmd CMD_UNIT_MOVE_STICK -offsetY -5>.	with <cmd CMD_UNIT_MOVE_STICK -offsetY -5>. Cancel with <cmd CMD_REF_CANCEL -offsetY -5>.
+TIPS_11_PRESENT#16	Подарки	Giving Gifts
+TIPS_11_PRESENT#76	<cmd CMD_INTERACTION_PRESENT -offsetY -5> — вручить подарок.	Press <cmd CMD_INTERACTION_PRESENT -offsetY -5> while facing a villager to present the
+TIPS_11_PRESENT#132	Дарится выбранный предмет	currently selected item to them as a gift.
+TIPS_12_FURNITURE_PLACED#16	Установка мебели	Placing Furniture
+TIPS_12_FURNITURE_PLACED#76	Выбери мебель и нажми <cmd CMD_UNIT_ITEM -offsetY -5>.	Press <cmd CMD_UNIT_ITEM -offsetY -5> to place a furniture item selected in the
+TIPS_12_FURNITURE_PLACED#132	Удерживай <cmd CMD_INTERACTION_LONG_TRIANGLE -offsetY -5>, чтобы выбрать место.	inventory bar, or hold <cmd CMD_UNIT_ITEM -offsetY -5> to adjust positioning.
+TIPS_13_FURNITURE_REMOVE#16	Убрать мебель	Retrieving Furniture
+TIPS_13_FURNITURE_REMOVE#76	Перед мебелью нажми <cmd CMD_INTERACTION_RETRIEVE -offsetY -5>.	<cmd CMD_INTERACTION_RETRIEVE -offsetY -5> while facing a furniture item to remove
+TIPS_13_FURNITURE_REMOVE#132	Так ты уберёшь её с места.	and retrieve it.
+TIPS_14_TOOL_SHORTCUT#16	Круг инструментов	Tool Wheel
+TIPS_14_TOOL_SHORTCUT#76	<cmd CMD_UNIT_SHORTCUT_TOOL -offsetY -5> — сменить инструмент.	Press <cmd CMD_UNIT_SHORTCUT_TOOL -offsetY -5> to open the farming tool wheel, where the
+TIPS_14_TOOL_SHORTCUT#132	В круге <cmd CMD_REF_OK -offsetY -5> — подтвердить.	currently selected tool can be changed. Confirm
+TIPS_15_MEMO_ADD#16	Добавить заметку	Adding Notes
+TIPS_15_MEMO_ADD#76	На экране с заметками нажми <cmd CMD_UNIT_SHORTCUT_MEMO -offsetY -5>	Press <cmd CMD_UNIT_SHORTCUT_MEMO -offsetY -5> on applicable screens to note a selected
+TIPS_15_MEMO_ADD#132	и добавь выбранный пункт в список.	item. Noted items can be viewed in the notebook.
+TIPS_16_MEMO_OPEN#16	Открыть заметки	Viewing Notes
+TIPS_16_MEMO_OPEN#76	<cmd CMD_UNIT_SHORTCUT_MEMO -offsetY -5> — показать список заметок.	Press <cmd CMD_UNIT_SHORTCUT_MEMO -offsetY -5> to display the notebook, where all noted
+TIPS_16_MEMO_OPEN#132	В списке доступны все записи.	items will be listed.
+TIPS_17_MENU_OPEN#16	Открыть меню	Opening the Menu
+TIPS_17_MENU_OPEN#76	<cmd CMD_UNIT_MAIN_MENU -offsetY -5> — открыть меню.	Press <cmd CMD_UNIT_MAIN_MENU -offsetY -5> to open the menu, where you can view the
+TIPS_17_MENU_OPEN#132	В меню можно посмотреть карту,	map, items on hand, and more.
+TIPS_18_HOW_TO_VEGGIE_01#16	Выращивание растений	Raising Crops
+TIPS_18_HOW_TO_VEGGIE_01#76	Мотыгой вскопай землю	Use the hoe to turn a patch of soil into tillage where
+TIPS_18_HOW_TO_VEGGIE_01#132	и устрой на ней грядки.	crop seeds can be planted.
+TIPS_19_HOW_TO_VEGGIE_02#16	Выращивание растений — 2	Raising Crops 2
+TIPS_19_HOW_TO_VEGGIE_02#76	Поливай лейкой сухие грядки,	Use the watering can daily on dry soil where crop seeds
+TIPS_19_HOW_TO_VEGGIE_02#132	на которых посеяны семена.	are planted, and they will grow.
+TIPS_20_HOW_TO_VEGGIE_03#16	Выращивание растений — 3	Raising Crops 3
+TIPS_20_HOW_TO_VEGGIE_03#76	Когда семена на грядке прорастут	Once seeds planted in soil have grown and produced
+TIPS_20_HOW_TO_VEGGIE_03#132	и урожай созреет,	crops, you can finally harvest them.
+TIPS_21_SOWING#16	Посев семян	Sowing Seeds
+TIPS_21_SOWING#76	Выбери семена среди предметов.	Move the inventory cursor to the seeds you want to
+TIPS_21_SOWING#132	<cmd CMD_INTERACTION_TRIANGLE -offsetY -5> — посеять семена на грядке.	plant and press<cmd CMD_INTERACTION_TRIANGLE -offsetY -5> to plant them. Hold <cmd CMD_INTERACTION_TRIANGLE -offsetY -5> to plant
+TIPS_21_SOWING#188	Держи <cmd CMD_INTERACTION_LONG_TRIANGLE -offsetY -5> для посева подряд.	continuously.
+TIPS_22_MILK#16	Продукция животных	Animal Products
+TIPS_22_MILK#76	Перед животным нажми <cmd CMD_INTERACTION_OBTAIN -offsetY -5>.	Face one of your livestock and hold <cmd CMD_INTERACTION_HARVEST -offsetY -5> to get an
+TIPS_22_MILK#132	Сбор продукции заодно	animal product from it. You can also pet them to
+TIPS_22_MILK#188	укрепляет дружбу с животным.	increase their friendship.
+TIPS_23_HOW_TO_LIVESTOCK#16	Уход за животными	Raising Animals
+TIPS_23_HOW_TO_LIVESTOCK#76	Гладь животных каждый день.	Pet your livestock daily. This raises their affection,
+TIPS_23_HOW_TO_LIVESTOCK#132	Это укрепит вашу дружбу	resulting in better-quality animal products. 
+TIPS_24_CHICKEN#16	Куриные яйца	Chicken Products
+TIPS_24_CHICKEN#76	Курицы несут яйца каждый день.	Chickens lay eggs every day. The higher their affection,
+TIPS_24_CHICKEN#132	Чем дружнее ты с курицей,	the better the quality of their eggs.
+TIPS_25_FISHING#16	Рыбалка	Fishing
+TIPS_25_FISHING#76	Подойди к месту для рыбалки.	Press <cmd CMD_INTERACTION_FISHING> to fish at suitable bodies of water.
+TIPS_26_ITEM_USE#16	Использование предметов	Using Items
+TIPS_26_ITEM_USE#76	Выбранный предмет	Press <cmd CMD_UNIT_ITEM> to use the currently selected item.
+TIPS_27_WORKBENCH_PLACED#16	Установка верстака	Workbench Placement
+TIPS_27_WORKBENCH_PLACED#76	<cmd CMD_UNIT_ITEM_PRESS -offsetY -5> — поставить верстак.	Press <cmd CMD_UNIT_ITEM_PRESS -offsetY -5> to place a workbench selected in the
+TIPS_27_WORKBENCH_PLACED#132	Выбери верстак среди предметов.	inventory bar, or hold <cmd CMD_UNIT_ITEM_PRESS -offsetY -5> to adjust its
+TIPS_27_WORKBENCH_PLACED#188	Удерживай <cmd CMD_INTERACTION_LONG_TRIANGLE -offsetY -5>, чтобы выбрать место.	positioning.
+TIPS_28_WORKBENCH_OPEN#16	Верстак	Workbench
+TIPS_28_WORKBENCH_OPEN#76	Собери материалы и создай вещь.	Gather materials to craft items. The materials required
+TIPS_28_WORKBENCH_OPEN#132	Материалы зависят от вещи.	will differ for each item.
+TIPS_29_DOG_WHISTLE#16	Свист для собаки	Dog Whistle
+TIPS_29_DOG_WHISTLE#76	Свистни, чтобы позвать собаку.	The Dog Whistle will summon your dog from anywhere
+TIPS_29_DOG_WHISTLE#132	Она прибежит в любую точку деревни.	in the village. Access finger whistles with <cmd CMD_UNIT_SHORTCUT_TOOL -offsetY -5>.
+TIPS_30_FURROW#16	Гребни на грядках	Furrows
+TIPS_30_FURROW#76	Ещё раз вспаши грядку мотыгой.	Hoe already-tilled soil again to furrow it. Crops suited to
+TIPS_30_FURROW#132	На гребнях подходящие культуры	furrows mature quicker when planted in them.
+TIPS_31_MOVE#16	Передвижение	Moving
+TIPS_31_MOVE#76	<cmd CMD_UNIT_MOVE_STICK -offsetY -5> — бежать.	Run with <cmd CMD_UNIT_MOVE_STICK -offsetY -5>. Walk with<cmd CMD_UNIT_WALK_STICK -offsetY -5>, or <cmd CMD_UNIT_WALK_KEY -offsetY -5>.
+TIPS_32_FLASHLIGHT#16	Фонарик	Flashlight
+TIPS_32_FLASHLIGHT#76	<cmd CMD_UNIT_ACTION -offsetY -5> — включить фонарик.	Press <cmd CMD_UNIT_ACTION -offsetY -5> to turn on the flashlight. Press again to turn
+TIPS_32_FLASHLIGHT#132	Ещё одно нажатие выключит его.	it off.
+TIPS_32_FLASHLIGHT_HORROR_OFF#16	Фонарик	Flashlight
+TIPS_32_FLASHLIGHT_HORROR_OFF#76	<cmd CMD_UNIT_ACTION -offsetY -5> — включить фонарик.	Press <cmd CMD_UNIT_ACTION -offsetY -5> to turn on the flashlight. Press again to turn
+TIPS_32_FLASHLIGHT_HORROR_OFF#132	Ещё одно нажатие выключит его.	it off.
+TIPS_33_WHISTLE_READY#16	Подготовиться к свисту	Preparing to Whistle
+TIPS_33_WHISTLE_READY#76	<cmd CMD_UNIT_SHORTCUT_TOOL -offsetY -5> — круг инструментов.	Press <cmd CMD_UNIT_SHORTCUT_TOOL -offsetY -5> to open the farming tool wheel, then <cmd CMD_TOOL_CIRCLE_WHISTLE -offsetY -5>
+TIPS_33_WHISTLE_READY#132	<cmd CMD_TOOL_CIRCLE_WHISTLE -offsetY -5> — приготовиться свистеть.	to ready a finger whistle.
+TIPS_34_WHISTLE_SELECT#16	Выбор мелодии	Selecting a Whistle
+TIPS_34_WHISTLE_SELECT#76	Приготовься свистеть.	While ready to whistle, press <cmd CMD_WHISTLE_CHANGE_SONG -offsetY -5> to change the guide.
+TIPS_34_WHISTLE_SELECT#132	<cmd CMD_WHISTLE_CHANGE_SONG -offsetY -5> — показать схему мелодии.	Press <cmd CMD_WHISTLE_NOTE_INPUT_1 -offsetY -5> to whistle in time with the guide.
+TIPS_35_WHISTLE#16	Свист	Whistling
+TIPS_35_WHISTLE#76	Приготовься свистеть,	While ready to whistle, press <cmd CMD_WHISTLE_NOTE_INPUT_1> to blow.
+TIPS_36_HUNTING_CERTIFICATE#16	Подтверждения охоты	Hunting Certificates
+TIPS_36_HUNTING_CERTIFICATE#76	Относи подтверждения охоты	Obtained hunting certificates can be delivered to the
+TIPS_36_HUNTING_CERTIFICATE#132	в ящик в Охотничьем домике.	box at the hunting lodge for rewards.
+TIPS_37_SAVE#16	Сохранение	Saving
+TIPS_37_SAVE#76	Игра сохраняется во время сна.	When you sleep, your progress is saved. If you exit the
+TIPS_37_SAVE#132	Если прервать игру, начнёшь	game, it will resume from the last day you woke up.
+TIPS_38_RECIPE#16	Изучение рецептов	Learning Recipes
+TIPS_38_RECIPE#76	Заказывай блюдо несколько раз	By ordering the same dish multiple times, or by having
+TIPS_38_RECIPE#132	или учись готовить у жителей.	a villager teach you, you can learn cooking recipes.
+TIPS_39_PLOW#16	Плуг	Spade
+TIPS_39_PLOW#76	Плугом можно устроить заливное поле.	The spade allows you to create paddies. Select it from
+TIPS_39_PLOW#132	Выбери его в круге инструментов	the farming tool wheel and use it with <cmd CMD_UNIT_ACTION>.
+TIPS_40_BREWING_BARREL#16	Бродильная бочка	Brewing Barrel
+TIPS_40_BREWING_BARREL#76	Один из садовых переработчиков.	A processor that can be placed on your farm. Given time,
+TIPS_40_BREWING_BARREL#132	Положи овощи или фрукты: позже	it turns veggies and fruits into broth and liqueur
+TIPS_40_BREWING_BARREL#188	получишь бульон или ликёр.	respectively.
+TIPS_41_CALENDAR#16	Календарь	Calendar
+TIPS_41_CALENDAR#76	Показывает даты событий.	A furniture item for checking event dates. Once placed,
+TIPS_41_CALENDAR#132	Установи его и нажми <cmd CMD_INTERACTION_CALENDAR -offsetY -5>	you can view it with <cmd CMD_INTERACTION_CALENDAR -offsetY -5>.
+TIPS_42_BOW#16	Лук	Bow
+TIPS_42_BOW#76	Стреляй из лука по зверям.	Can be used to shoot game. Hold <cmd CMD_UNIT_ACTION_PRESS> to determine
+TIPS_42_BOW#132	Дальность: удерживай <cmd CMD_INTERACTION_LONG_SQUARE -offsetY -5>.	the distance, then release to shoot an arrow.
+TIPS_43_SHRINE#16	Святилище на перепутье	Crossroads Hokora
+TIPS_43_SHRINE#76	Трать магатамы на способности.	Here, magatamas can be offered to unlock upgrades. Unlocking
+TIPS_43_SHRINE#132	Открывай нижние способности,	an upgrade may open up paths leading to further upgrades.
+TIPS_44_CONSTRUCTION#16	Строительство	Building
+TIPS_44_CONSTRUCTION#76	Закажи новые постройки для сада	At Kisuke's workshop, money and materials can be spent
+TIPS_44_CONSTRUCTION#132	в мастерской плотника.	to build new structures on your farm.
+TIPS_45_TALISMANIC_TREE#16	Обережная нандина	Warding Nandina
+TIPS_45_TALISMANIC_TREE#76	Обережная нандина укроет	Warding Nandinas can be used to hide from spirits, but only
+TIPS_45_TALISMANIC_TREE#132	тебя от нечисти. Но сперва	after their saplings have grown.
+TIPS_46_CONTINUS_PLACEMENT#16	Установка подряд	Mass Furniture Placing
+TIPS_46_CONTINUS_PLACEMENT#76	При установке нажми <cmd CMD_UNIT_ACTION_CONTINUS_PLACEMENT_HELP -offsetY -5>:	Hold <cmd CMD_UNIT_MOVE_PARALLEL -offsetY -5>+<cmd CMD_UNIT_ITEM -offsetY -5> while placing furniture to continuously
+TIPS_46_CONTINUS_PLACEMENT#132	двигайся и ставь мебель подряд.	place the same item while moving.
+TIPS_47_WEED_INVASION#16	Разрастание сорняков	Weed Encroachment
+TIPS_47_WEED_INVASION#76	Без ухода сорняки разрастаются	Be sure to eliminate weeds regularly, or they will spread
+TIPS_47_WEED_INVASION#132	и вытесняют посевы.	to their surroundings and crowd out crops.
+TIPS_48_INFO_TREE#16	Информация о деревьях	Tree Details
+TIPS_48_INFO_TREE#76	<cmd CMD_UNIT_MOVE_PARALLEL -offsetY -5> или <cmd CMD_UNIT_MOVE_ANGLE -offsetY -5> — осмотреть.	By focusing on a tree with <cmd CMD_UNIT_MOVE_PARALLEL -offsetY -5> or <cmd CMD_UNIT_MOVE_ANGLE -offsetY -5>, you can
+TIPS_48_INFO_TREE#132	Ты увидишь название дерева	check its name and other details.
+TIPS_49_INFO_CROPS#16	Информация о растениях	Crop Details
+TIPS_49_INFO_CROPS#76	<cmd CMD_UNIT_MOVE_PARALLEL -offsetY -5> или <cmd CMD_UNIT_MOVE_ANGLE -offsetY -5> — осмотреть.	By focusing on a crop with <cmd CMD_UNIT_MOVE_PARALLEL -offsetY -5> or <cmd CMD_UNIT_MOVE_ANGLE -offsetY -5>, you can
+TIPS_49_INFO_CROPS#132	Ты увидишь название растения	check its name and how many days it has been
+TIPS_49_INFO_CROPS#188	и срок созревания.	growing.
+TIPS_50_INFO_LIVESTOCK#16	Информация о животных	Livestock Details
+TIPS_50_INFO_LIVESTOCK#76	<cmd CMD_UNIT_MOVE_PARALLEL -offsetY -5> или <cmd CMD_UNIT_MOVE_ANGLE -offsetY -5> — осмотреть.	By focusing on livestock with <cmd CMD_UNIT_MOVE_PARALLEL -offsetY -5> or <cmd CMD_UNIT_MOVE_ANGLE -offsetY -5>, you can
+TIPS_50_INFO_LIVESTOCK#132	Ты увидишь имя, сытость	check its name, feeding status, and affection
+TIPS_50_INFO_LIVESTOCK#188	и привязанность к тебе.	level.
+TIPS_51_INFO_VILLAGER#16	Информация о жителях	Villager Information
+TIPS_51_INFO_VILLAGER#76	<cmd CMD_UNIT_MOVE_PARALLEL -offsetY -5> или <cmd CMD_UNIT_MOVE_ANGLE -offsetY -5> — осмотреть.	By focusing on a resident with <cmd CMD_UNIT_MOVE_PARALLEL -offsetY -5> or <cmd CMD_UNIT_MOVE_ANGLE -offsetY -5>, you can
+TIPS_51_INFO_VILLAGER#132	Ты узнаешь имя, ваши отношения	check their name, affection level, what gifts
+TIPS_51_INFO_VILLAGER#188	и предпочтения в подарках.	they like, and other details.
+TIPS_52_PADDY_FIELD#16	Заливные поля	Paddies
+TIPS_52_PADDY_FIELD#76	Заливные поля не надо поливать.	Paddy crops do not need watering, but be careful—
+TIPS_52_PADDY_FIELD#132	Но сорняки рядом с растениями	if weeds sprout near them, their growth will stop.
+TIPS_53_LIVING_TANK#16	Садок	Fish Tanks
+TIPS_53_LIVING_TANK#76	Две и более рыбы одного вида	Adding fish of the same kind may lead them to multiply.
+TIPS_53_LIVING_TANK#132	в садке могут дать потомство.	The more there are, the higher the chance.
+TIPS_54_WHISTLE_LIVESTOCK#16	Свист для скота	Livestock Whistle
+TIPS_54_WHISTLE_LIVESTOCK#76	Свистни, чтобы позвать скот:	Blowing the Livestock Whistle will cause any livestock
+TIPS_54_WHISTLE_LIVESTOCK#132	твои животные поблизости	you own in the area to gather near you.
+TIPS_55_WHISTLE_RETURN#16	Песнь чуда	Miracle Whistle
+TIPS_55_WHISTLE_RETURN#76	Исполни «Песнь чуда»,	Blowing the Miracle Whistle stops time in the village.
+TIPS_55_WHISTLE_RETURN#132	чтобы остановить время в деревне.	This effect only applies while on your farm.
+TIPS_56_WHISTLE_RAINMAKING#16	Свист дождя	Rain Whistle
+TIPS_56_WHISTLE_RAINMAKING#76	Свистни мелодию дождя,	Blowing the Rain Whistle will increase the chances of
+TIPS_56_WHISTLE_RAINMAKING#132	и завтра дождь станет вероятнее.	rain the following day.
+TIPS_57_STUMP_REMOVE#16	Удаление пней	Removing Stumps
+TIPS_57_STUMP_REMOVE#76	Срубив дерево, ты оставишь пень.	Chopping down a tree will leave a stump. These will not
+TIPS_57_STUMP_REMOVE#132	Его можно убрать топором.	regrow, so use an axe to remove them.
+TIPS_58_FURNITURE_REMOVE_02#16	Убрать мебель подряд	Mass Furniture Retrieval 
+TIPS_58_FURNITURE_REMOVE_02#76	<cmd CMD_INTERACTION_RETRIEVE -offsetY -5> — забрать мебель.	<cmd CMD_INTERACTION_RETRIEVE -offsetY -5> in front of a furniture item to continuously
+TIPS_58_FURNITURE_REMOVE_02#132	Держи кнопку: забирай подряд	retrieve furniture of the same type.
+TIPS_59_CONSTRUCTION_ITEM#16	Предметы на стройплощадке	Collection Box
+TIPS_59_CONSTRUCTION_ITEM#76	Мебель, посевы, переработчики	Furniture, crops, processing machines, and other items
+TIPS_59_CONSTRUCTION_ITEM#132	и прочее со стройплощадки	in a planned construction area will be moved into a
+TIPS_59_CONSTRUCTION_ITEM#188	попадут в ящик возврата.	collection box.
+TIPS_60_ROCK_CUT_MACHETE#16	Камнерезный тесак	Rockrending Machete
+TIPS_60_ROCK_CUT_MACHETE#76	Острый тесак режет что угодно.	Sharp and capable of cutting through anything including
+TIPS_60_ROCK_CUT_MACHETE#132	Рубит деревья, траву и камни.	wood, grass, and boulders. Its strength is equal to
+TIPS_60_ROCK_CUT_MACHETE#188	Сила зависит от уровня орудий.	your current axe and pickaxe upgrades.
+TIPS_61_NUE_LEATHER#16	Шкура нуэ	Nue Pelt
+TIPS_61_NUE_LEATHER#76	<cmd CMD_INTERACTION_LONG_CANCEL -offsetY -5> — использовать шкуру нуэ.	Press and hold <cmd CMD_UNIT_JUMP -offsetY -5> to use the nue pelt, which allows you
+TIPS_61_NUE_LEATHER#132	Удерживай <cmd CMD_INTERACTION_LONG_CANCEL -offsetY -5> для движения	to move much faster than usual.
+TIPS_62_COOKING#16	Готовка	Cooking
+TIPS_62_COOKING#76	Бери продукты одной категории:	There are a number of different types of ingredients you
+TIPS_62_COOKING#132	например любые яйца или мясо.	can use to cook meals, such as meat or eggs. Try all
+TIPS_62_COOKING#188	Разные продукты можно сочетать.	sorts of different combinations.
+TIPS_FAIR_NOTICE_CROPS#16	Выставка урожая	evaluation/crops
+TIPS_FAIR_NOTICE_CROPS#76	Сегодня в 10:00 выставка урожая.	The Crop Evaluation starts at 10 AM today.
+TIPS_FAIR_NOTICE_LIVESTOCK#16	Выставка скота	evaluation/livestock
+TIPS_FAIR_NOTICE_LIVESTOCK#76	Сегодня в 10:00 — выставка скота.	The Livestock Evaluation starts at 10 AM today.
+TIPS_FAIR_NOTICE_HORSE#16	Выставка лошадей	evaluation/horse
+TIPS_FAIR_NOTICE_HORSE#76	Смотр лошадей сегодня в 10:00.	The Horse Evaluation starts at 10 AM today.
+TIPS_FAIR_NOTICE_UNKNOWN#16	Выставка	evaluation
+TIPS_FAIR_NOTICE_UNKNOWN#76	Сегодня в 10:00 — выставка.	The evaluation starts at 10 AM today.
+TIPS_HOLIDAY_SPR_NOTICE#16	Весенний праздник	festival/spring
+TIPS_HOLIDAY_SPR_NOTICE#76	Праздник сакуры сегодня в 10:00.	The Cherry Blossom Festival starts at 10 AM today.
+TIPS_HOLIDAY_SUM_NOTICE#16	Летний праздник	festival/summer
+TIPS_HOLIDAY_SUM_NOTICE#76	Сегодня, 16:00: летнее гулянье.	The festival starts at 4 PM today.
+TIPS_HOLIDAY_AUT_NOTICE#16	Осенний праздник	festival/autumn
+TIPS_HOLIDAY_AUT_NOTICE#76	Сегодня в 10:00 праздник урожая.	The Harvest Festival starts at 10 AM today.
+TIPS_HOLIDAY_WIN_NOTICE#16	Зимний праздник	festival/winter
+TIPS_HOLIDAY_WIN_NOTICE#76	Новый год: сегодня в 16:00.	The New Year's Eve celebration starts at 4 PM today.
+TIPS_HOLIDAY_SPR_GAME#16	Бадминтон	Badminton
+TIPS_HOLIDAY_SPR_GAME#76	<cmd CMD_OK -offsetY -5> — взмахнуть ракеткой.	Swing your racket with <cmd CMD_OK -offsetY -5> at the right time to hit
+TIPS_HOLIDAY_SPR_GAME#132	Вовремя отбивай волан	the shuttlecock back to Komako. Try for a long rally!
+TIPS_HOLIDAY_AUT_GAME#16	Печёный батат	Sweet Potato Roasting
+TIPS_HOLIDAY_AUT_GAME#76	Когда батат хорошо пропечётся,	Once it's roasted to perfection, take the sweet potato
+TIPS_HOLIDAY_AUT_GAME#132	вынь его нажатием <cmd CMD_OK -offsetY -5>.	out with<cmd CMD_OK -offsetY -5>.
+TIPS_HOLIDAY_WIN_GAME#16	Приготовление моти	Mochi Pounding
+TIPS_HOLIDAY_WIN_GAME#76	<cmd CMD_OK -offsetY -5> — толочь моти.	Press <cmd CMD_OK -offsetY -5> to pound the rice cakes before time runs out.
+TIPS_HOLIDAY_WIN_GAME#132	Успей вовремя. Не ударь Кисукэ!	Be careful not to hit Kisuke!
+TIPS_63_TOOL_UPDATE#16	Выбор площади обработки	Tool Range
+TIPS_63_TOOL_UPDATE#76	Для лейки, мотыги и других орудий:	Change the range of certain gardening tools like the hoe and watering
+TIPS_63_TOOL_UPDATE#132	удерживай <cmd CMD_INTERACTION_LONG_SQUARE -offsetY -5> и меняй площадь	can by holding the <cmd CMD_INTERACTION_LONG_SQUARE -offsetY -5> button and pressing <cmd CMD_UNIT_ACTION_LEFT CMD_UNIT_ACTION_RIGHT>.
+TIPS_64_TOOL_RESET_PICKAXE#16	Убрать поле или грядку	Removing Paddies or Tilled Soil
+TIPS_64_TOOL_RESET_PICKAXE#76	Используй кирку,	Use the pickaxe to revert tiles of paddies or tilled soil back to
+TIPS_64_TOOL_RESET_PICKAXE#132	чтобы превратить поле в землю	their normal state and retrieve any seeds that were planted there.

@@ -1,0 +1,13 @@
+# Автогенерация из черновика; 3-я колонка — ожидаемый английский оригинал.
+@slot en
+STR_ID_SEASON_SPRING	Весна	Spring
+STR_ID_SEASON_SUMMER	Лето	Summer
+STR_ID_SEASON_AUTUMN	Осень	Autumn
+STR_ID_SEASON_WINTER	Зима	Winter
+STR_ID_WEEK_MONDAY	Пн	Mon
+STR_ID_WEEK_TUESDAY	Вт	Tue
+STR_ID_WEEK_WEDNESDAY	Ср	Wed
+STR_ID_WEEK_THURSDAY	Чт	Thu
+STR_ID_WEEK_FRIDAY	Пт	Fri
+STR_ID_WEEK_SATURDAY	<c blue>Сб</c>	<c blue>Sat</c>
+STR_ID_WEEK_SUNDAY	<c red>Вс</c>	<c red>Sun</c>

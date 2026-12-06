@@ -1,0 +1,134 @@
+# construction.dat: КЛЮЧ#смещение EN-пары<TAB>ru<TAB>оригинал EN
+@table construction
+@slot en
+CONSTRUCTION_ID_RENOVATION_MY_HOUSE_LV2#16	Обновлённый дом	Modest House
+CONSTRUCTION_ID_RENOVATION_MY_HOUSE_LV2#76	Небольшой дом после ремонта.	A small, newly renovated house.
+CONSTRUCTION_ID_RENOVATION_MY_HOUSE_LV2#132	Появится кухня, а комната станет немного просторнее.	Installs a kitchen, and increases the size of the interior.
+CONSTRUCTION_ID_RENOVATION_MY_HOUSE_LV2#188	Можно будет менять обои и напольное покрытие.	Wallpaper and flooring can be changed.
+CONSTRUCTION_ID_RENOVATION_MY_HOUSE_LV3#16	Двухэтажный дом	Two-Story House
+CONSTRUCTION_ID_RENOVATION_MY_HOUSE_LV3#76	Дом с надстроенным вторым этажом.	A house with an additional floor.
+CONSTRUCTION_ID_RENOVATION_MY_HOUSE_LV3#132	Комнат станет больше, а земляные сени немного расширятся.	Adds rooms, and increases the size of the central living space.
+CONSTRUCTION_ID_RENOVATION_MY_HOUSE_LV3#188	Можно будет разместить больше мебели.	Its spaciousness allows for the placement of more furniture.
+CONSTRUCTION_ID_RENOVATION_MY_HOUSE_LV4#16	Большой дом	Large House
+CONSTRUCTION_ID_RENOVATION_MY_HOUSE_LV4#76	Очень просторный деревянный дом.	A very sizeable wooden house.
+CONSTRUCTION_ID_RENOVATION_MY_HOUSE_LV4#132	Комната на втором этаже станет просторнее.	Its second story has ample amounts of room.
+CONSTRUCTION_ID_RENOVATION_MY_HOUSE_LV4#188	Можно будет менять внешний вид дома.	Its exterior appearance can be changed.
+CONSTRUCTION_ID_RENOVATION_MY_HOUSE_JAPANESE_STYLE#16	Японский фасад	Japanese-Style Exterior
+CONSTRUCTION_ID_RENOVATION_MY_HOUSE_JAPANESE_STYLE#76	Сдержанный облик старого японского дома.	A serene-looking exterior patterned after a traditional Japanese house.
+CONSTRUCTION_ID_RENOVATION_MY_HOUSE_JAPANESE_STYLE#132	Меняет только внешний вид дома.	Will only change the house's exterior appearance.
+CONSTRUCTION_ID_RENOVATION_MY_HOUSE_LOG_HOUSE#16	Бревенчатый фасад	Log Exterior
+CONSTRUCTION_ID_RENOVATION_MY_HOUSE_LOG_HOUSE#76	Облик дома, гармонирующий с природой.	An exterior that blends in seamlessly with the surrounding nature.
+CONSTRUCTION_ID_RENOVATION_MY_HOUSE_LOG_HOUSE#132	Меняет только внешний вид дома.	Will only change the house's exterior appearance.
+CONSTRUCTION_ID_RENOVATION_MY_HOUSE_BRICK#16	Кирпичный фасад	Brick Exterior
+CONSTRUCTION_ID_RENOVATION_MY_HOUSE_BRICK#76	Уютный облик кирпичного дома.	A warm, brick exterior.
+CONSTRUCTION_ID_RENOVATION_MY_HOUSE_BRICK#132	Меняет только внешний вид дома.	Will only change the house's exterior appearance.
+CONSTRUCTION_ID_MAKEOVER_BASEMENT#16	Подвал	Basement
+CONSTRUCTION_ID_MAKEOVER_BASEMENT#76	Небольшая комната под домом.	A small room below the house's living space.
+CONSTRUCTION_ID_MAKEOVER_BASEMENT#132	Как тайное убежище — так и хочется туда заглянуть.	Gives one the sense of having their own secret base.
+CONSTRUCTION_ID_BUILD_ANVIL#16	Наковальня	Anvil
+CONSTRUCTION_ID_BUILD_ANVIL#76	Рабочее место для обработки материалов и улучшения инструментов.	A tool for processing materials and strengthening equipment.
+CONSTRUCTION_ID_BUILD_ANVIL#132	В саду можно установить не больше 3.	Maximum of 3 to a farm.
+CONSTRUCTION_ID_BUILD_ANVIL#188	Для строительства нужен участок 3 × 2 клетки.	Requires 3×2 squares of construction space.
+CONSTRUCTION_ID_RENOVATION_AVIARY_LV2#16	Курятник	Coop
+CONSTRUCTION_ID_RENOVATION_AVIARY_LV2#76	Здесь можно содержать до 8 домашних птиц.	A coop that can house up to 8 fowl.
+CONSTRUCTION_ID_RENOVATION_AVIARY_LV2#132	В саду можно построить не больше 4.	Maximum of 4 to a farm.
+CONSTRUCTION_ID_RENOVATION_AVIARY_LV2#188	Для строительства нужен участок 6 × 7 клеток.	Requires 6×7 squares of construction space.
+CONSTRUCTION_ID_RENOVATION_AVIARY_LV3#16	Большой курятник	Large Coop
+CONSTRUCTION_ID_RENOVATION_AVIARY_LV3#76	Просторный курятник, где всем хватит места.	A spacious and comfortable chicken coop.
+CONSTRUCTION_ID_RENOVATION_AVIARY_LV3#132	Здесь можно содержать до 12 домашних птиц.	Can house up to 12 fowl.
+CONSTRUCTION_ID_RENOVATION_AVIARY_LV3#188	Автоматическая кормушка подаёт траву из кормового бункера.	Comes with an automatic feeder.
+CONSTRUCTION_ID_BUILD_AVIARY_LV2#16	Курятник	Coop
+CONSTRUCTION_ID_BUILD_AVIARY_LV2#76	Здесь можно содержать до 8 домашних птиц.	A coop that can house up to 8 fowl.
+CONSTRUCTION_ID_BUILD_AVIARY_LV2#132	В саду можно построить не больше 4.	Maximum of 4 to a farm.
+CONSTRUCTION_ID_BUILD_AVIARY_LV2#188	Для строительства нужен участок 6 × 7 клеток.	Requires 6×7 squares of construction space.
+CONSTRUCTION_ID_BUILD_LIVESTOCK_HOUSE_LV1#16	Маленький хлев	Small Barn
+CONSTRUCTION_ID_BUILD_LIVESTOCK_HOUSE_LV1#76	Здесь можно содержать до 4 коров, овец и других животных.	A barn that can house up to 4 cows or sheep.
+CONSTRUCTION_ID_BUILD_LIVESTOCK_HOUSE_LV1#132	В саду можно построить не больше 4.	Maximum of 4 to a farm.
+CONSTRUCTION_ID_BUILD_LIVESTOCK_HOUSE_LV1#188	Для строительства нужен участок 12 × 9 клеток.	Requires 12×9 squares of construction space.
+CONSTRUCTION_ID_RENOVATION_LIVESTOCK_HOUSE_LV2#16	Хлев	Barn
+CONSTRUCTION_ID_RENOVATION_LIVESTOCK_HOUSE_LV2#76	Вместительный хлев для большого хозяйства.	A barn large enough to raise plenty of animals in.
+CONSTRUCTION_ID_RENOVATION_LIVESTOCK_HOUSE_LV2#132	Здесь можно содержать до 8 крупных домашних животных.	Can house up to 8 large livestock.
+CONSTRUCTION_ID_RENOVATION_LIVESTOCK_HOUSE_LV3#16	Большой хлев	Large Barn
+CONSTRUCTION_ID_RENOVATION_LIVESTOCK_HOUSE_LV3#76	Просторный хлев, где всем хватит места.	A spacious and comfortable barn.
+CONSTRUCTION_ID_RENOVATION_LIVESTOCK_HOUSE_LV3#132	Здесь можно содержать до 12 крупных домашних животных.	Can house up to 12 large livestock.
+CONSTRUCTION_ID_RENOVATION_LIVESTOCK_HOUSE_LV3#188	Автоматическая кормушка подаёт траву из кормового бункера.	Comes with an automatic feeder.
+CONSTRUCTION_ID_BUILD_SILO#16	Силосная башня	Silo
+CONSTRUCTION_ID_BUILD_SILO#76	Увеличивает максимальный запас кормовой травы до 999.	A facility that increases the hay stockpile capacity to 999 units.
+CONSTRUCTION_ID_BUILD_SILO#132	В саду можно построить только одно такое здание.	Maximum of 1 to a farm.
+CONSTRUCTION_ID_BUILD_SILO#188	Для строительства нужен участок 3 × 3 клетки.	Requires 3×3 squares of construction space.
+CONSTRUCTION_ID_BUILD_STABLE#16	Конюшня	Stable
+CONSTRUCTION_ID_BUILD_STABLE#76	Здесь можно содержать до 3 лошадей.	A stable that can house up to 3 horses.
+CONSTRUCTION_ID_BUILD_STABLE#132	В саду можно построить только одно такое здание.	Maximum of 1 to a farm.
+CONSTRUCTION_ID_BUILD_STABLE#188	Для строительства нужен участок 8 × 4 клетки.	Requires 8×4 squares of construction space.
+CONSTRUCTION_ID_BUILD_BARN#16	Сарай	Storage Shed
+CONSTRUCTION_ID_BUILD_BARN#76	Внутри можно размещать самые разные вещи.	A building in which various items can be stored.
+CONSTRUCTION_ID_BUILD_BARN#132	В саду можно построить не больше 2.	Maximum of 2 to a farm.
+CONSTRUCTION_ID_BUILD_BARN#188	Для строительства нужен участок 5 × 4 клетки.	Requires 5×4 squares of construction space.
+CONSTRUCTION_ID_BUILD_BIRD_BATH#16	Купальня для птиц	Bird Bath
+CONSTRUCTION_ID_BUILD_BIRD_BATH#76	Привлекает птиц, которые оставляют семена растений.	A water-filled basin that attracts seed-dropping birds.
+CONSTRUCTION_ID_BUILD_BIRD_BATH#132	В саду можно установить не больше 3.	Maximum of 3 to a farm.
+CONSTRUCTION_ID_BUILD_BIRD_BATH#188	Для строительства нужен участок 2 × 2 клетки.	Requires 2×2 squares of construction space.
+CONSTRUCTION_ID_BUILD_WELL#16	Колодец	Water Well
+CONSTRUCTION_ID_BUILD_WELL#76	Здесь можно наполнить лейку водой.	A structure from which one can fill a watering can.
+CONSTRUCTION_ID_BUILD_WELL#132	В саду можно установить не больше 3.	Maximum of 3 to a farm.
+CONSTRUCTION_ID_BUILD_WELL#188	Для строительства нужен участок 2 × 2 клетки.	Requires 2×2 squares of construction space.
+CONSTRUCTION_ID_BUILD_FISH_TANK_LV1#16	Садок	Fish Tank
+CONSTRUCTION_ID_BUILD_FISH_TANK_LV1#76	Садок, в котором можно держать до 10 рыб.	A tank that can house up to 10 fish.
+CONSTRUCTION_ID_BUILD_FISH_TANK_LV1#132	В саду можно установить не больше 3.	Maximum of 3 to a farm.
+CONSTRUCTION_ID_BUILD_FISH_TANK_LV1#188	Для строительства нужен участок 3 × 3 клетки.	Requires 3×3 squares of construction space.
+CONSTRUCTION_ID_RENOVATION_FISH_TANK_LV2#16	Большой садок	Large Fish Tank
+CONSTRUCTION_ID_RENOVATION_FISH_TANK_LV2#76	Большой садок для выращивания рыбы.	A large fish tank, which can be used to farm fish.
+CONSTRUCTION_ID_RENOVATION_FISH_TANK_LV2#132	В нём можно будет держать до 30 рыб.	Can house up to 30 fish.
+CONSTRUCTION_ID_DOG_HOUSE#16	Собачья будка	Doghouse
+CONSTRUCTION_ID_DOG_HOUSE#76	Маленький дом для собаки.	A small house for a dog.
+CONSTRUCTION_ID_DOG_HOUSE#132	В саду можно построить только одно такое здание.	Maximum of 1 to a farm.
+CONSTRUCTION_ID_DOG_HOUSE#188	Для строительства нужен участок 2 × 3 клетки.	Requires 2×3 squares of construction space.
+CONSTRUCTION_ID_GREENHOUSE#16	Теплица	Greenhouse
+CONSTRUCTION_ID_GREENHOUSE#76	Позволяет выращивать урожай в любое время года.	A facility that will enable you to grow crops regardless of season.
+CONSTRUCTION_ID_GREENHOUSE#132	В саду можно построить только одно такое здание.	Maximum of 1 to a farm.
+CONSTRUCTION_ID_GREENHOUSE#188	Для строительства нужен участок 9 × 7 клеток.	Requires 9×7 squares of construction space.
+CONSTRUCTION_ID_MAKEOVER_NORMAL_WALL#16	Обычные стены (по умолчанию)	Ordinary Wallpaper (Default)
+CONSTRUCTION_ID_MAKEOVER_NORMAL_WALL#76	Обои для обновления комнаты.	Wallpaper intended for remodeling purposes.
+CONSTRUCTION_ID_MAKEOVER_NORMAL_WALL#132	Такими стены были изначально.	This is what the house's walls actually look like.
+CONSTRUCTION_ID_MAKEOVER_BRIGHT_WALL#16	Светлые стены	Cheery Wallpaper
+CONSTRUCTION_ID_MAKEOVER_BRIGHT_WALL#76	Обои для обновления комнаты.	Wallpaper intended for remodeling purposes.
+CONSTRUCTION_ID_MAKEOVER_BRIGHT_WALL#132	Белые стены легко сочетать с любой мебелью.	Its vibrant ivory goes well with any furniture.
+CONSTRUCTION_ID_MAKEOVER_STYLISH_WALL#16	Стильные стены	Stylish Wallpaper
+CONSTRUCTION_ID_MAKEOVER_STYLISH_WALL#76	Обои для обновления комнаты.	Wallpaper intended for remodeling purposes.
+CONSTRUCTION_ID_MAKEOVER_STYLISH_WALL#132	Выразительный красный цвет сделает стены главным украшением.	Its impactful red turns any wall it adorns into a main attraction.
+CONSTRUCTION_ID_MAKEOVER_COLD_WALL#16	Стены холодного тона	Cool Wallpaper
+CONSTRUCTION_ID_MAKEOVER_COLD_WALL#76	Обои для обновления комнаты.	Wallpaper intended for remodeling purposes.
+CONSTRUCTION_ID_MAKEOVER_COLD_WALL#132	Позволят придать комнате свой характер.	Any room decorated with this wallpaper is sure to have a strong personality.
+CONSTRUCTION_ID_ORDINARY_FLOORBOARD#16	Обычный пол (по умолчанию)	Ordinary Flooring (Default)
+CONSTRUCTION_ID_ORDINARY_FLOORBOARD#76	Напольное покрытие для обновления комнаты.	Flooring intended for remodeling purposes.
+CONSTRUCTION_ID_ORDINARY_FLOORBOARD#132	Таким пол был изначально.	This is what the house's floors actually look like.
+CONSTRUCTION_ID_AUSTERE_FLOORBOARD#16	Сдержанный деревянный пол	Austere Wood Flooring
+CONSTRUCTION_ID_AUSTERE_FLOORBOARD#76	Напольное покрытие для обновления комнаты.	Flooring intended for remodeling purposes.
+CONSTRUCTION_ID_AUSTERE_FLOORBOARD#132	Придаст комнате спокойную атмосферу.	Likely to create an atmosphere of utmost tranquility.
+CONSTRUCTION_ID_RELOCATION_ANVIL#16	Наковальня	Anvil
+CONSTRUCTION_ID_RELOCATION_AVIARY#16	Курятник	Coop
+CONSTRUCTION_ID_RELOCATION_LIVESTOCK_HOUSE#16	Хлев	Barn
+CONSTRUCTION_ID_RELOCATION_SILO#16	Силосная башня	Silo
+CONSTRUCTION_ID_RELOCATION_STABLE#16	Конюшня	Stable
+CONSTRUCTION_ID_RELOCATION_BARN#16	Сарай	Storage Shed
+CONSTRUCTION_ID_RELOCATION_BIRD_BATH#16	Купальня для птиц	Bird Bath
+CONSTRUCTION_ID_RELOCATION_WELL#16	Колодец	Water Well
+CONSTRUCTION_ID_RELOCATION_FISH_TANK#16	Садок	Fish Tank
+CONSTRUCTION_ID_RELOCATION_DOG_HOUSE#16	Собачья будка	Doghouse
+CONSTRUCTION_ID_RELOCATION_GREENHOUSE#16	Теплица	Greenhouse
+CONSTRUCTION_ID_RENOVATION_MY_HOUSE_WESTERN#16	Европейский фасад	Western-Style Exterior
+CONSTRUCTION_ID_RENOVATION_MY_HOUSE_WESTERN#76	Изящный облик дома.	An exterior with a stylish vibe.
+CONSTRUCTION_ID_RENOVATION_MY_HOUSE_WESTERN#132	Меняет только внешний вид дома.	Will only change the house's exterior appearance.
+CONSTRUCTION_ID_RENOVATION_MY_HOUSE_THATCHED#16	Фасад с соломенной крышей	Thatched Roof Exterior
+CONSTRUCTION_ID_RENOVATION_MY_HOUSE_THATCHED#76	Облик дома, сохранивший очарование старины.	A pleasantly old-fashioned exterior.
+CONSTRUCTION_ID_RENOVATION_MY_HOUSE_THATCHED#132	Меняет только внешний вид дома.	Will only change the house's exterior appearance.
+CONSTRUCTION_ID_RENOVATION_MY_HOUSE_PLASTER#16	Оштукатуренный фасад	Stucco Exterior
+CONSTRUCTION_ID_RENOVATION_MY_HOUSE_PLASTER#76	Выразительный облик дома с известковой штукатуркой.	An exterior whose stucco walls give it a subtle charm.
+CONSTRUCTION_ID_RENOVATION_MY_HOUSE_PLASTER#132	Меняет только внешний вид дома.	Will only change the house's exterior appearance.
+CONSTRUCTION_ID_REMOVE_RUBBLE_BEHIND_RANCH#16	Открыть заднюю дорожку сада	Clear the Farm's Back Road
+CONSTRUCTION_ID_REMOVE_RUBBLE_BEHIND_RANCH#76	Убрать завал на задней дорожке сада.	Removing the debris from behind the farm will allow
+CONSTRUCTION_ID_REMOVE_RUBBLE_BEHIND_RANCH#132	Откроется путь из сада к каменоломне.	for travel from between the farm to the quarry.
+CONSTRUCTION_ID_EXPANTION_ADDITIONAL_FARMLAND#16	Расширить поля	Farmland Expansion
+CONSTRUCTION_ID_EXPANTION_ADDITIONAL_FARMLAND#76	Убрать завал с южной стороны сада,	Kisuke Construction will remove the debris on the
+CONSTRUCTION_ID_EXPANTION_ADDITIONAL_FARMLAND#132	чтобы обрабатывать землю за дорожкой.	south side of the farm, rendering the land usable for farming.
+CONSTRUCTION_ID_EXPANTION_ADDITIONAL_FARMLAND#188	В стоимость входит плата Рин за землю.	Cost includes Rin's property fees.

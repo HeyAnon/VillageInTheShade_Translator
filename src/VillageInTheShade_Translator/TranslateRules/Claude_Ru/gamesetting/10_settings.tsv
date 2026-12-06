@@ -1,0 +1,92 @@
+# Экран настроек (data/database/gamesetting.dat). Идентификатор: КЛЮЧ#номер группы; третья колонка — ожидаемый оригинал.
+@table gamesetting
+@slot en
+SETTING_CAMERA_FOCUS_ANGLE#0	Камера по направлению взгляда	Orient Camera to Player Direction
+SETTING_CAMERA_FOCUS_ANGLE#1	Выкл	Off
+SETTING_CAMERA_FOCUS_ANGLE#2	Камера слегка смещается в ту сторону, куда смотрит персонаж.	The camera will pan slightly ahead of where the player is facing.
+SETTING_CAMERA_FOCUS_ANGLE#3	Вкл	On
+SETTING_PAD_VIB#0	Вибрация	Vibration
+SETTING_PAD_VIB#1	Выкл	Off
+SETTING_PAD_VIB#2	Включает или отключает вибрацию геймпада.	Set whether controller vibration is enabled.
+SETTING_PAD_VIB#3	Вкл	On
+SETTING_MESSAGE_TEXT_SPEED#0	Скорость текста	Text Speed
+SETTING_MESSAGE_TEXT_SPEED#1	Медленная	Slow
+SETTING_MESSAGE_TEXT_SPEED#2	Задаёт скорость вывода текста.	Set the speed at which text is displayed.
+SETTING_MESSAGE_TEXT_SPEED#3	Обычная	Normal
+SETTING_MESSAGE_TEXT_SPEED#5	Быстрая	Fast
+SETTING_MESSAGE_TEXT_SPEED#7	Максимальная	Fastest
+SETTING_BGM_VOLUME#0	Громкость музыки	BGM Volume
+SETTING_SE_VOLUME#0	Громкость эффектов	Effects Volume
+SETTING_AMBIENT_VOLUME#0	Громкость окружения	Ambient Sound Volume
+SETTING_DISPLAY_LANGUAGE#0	Язык интерфейса	Display Language
+SETTING_DISPLAY_LANGUAGE#4	Меняет язык отображаемого текста.	Switch the language used for displayed text.
+SETTING_KEY_CONFIG#0	Управление	Key Config
+SETTING_BUTTON_ADJUST#0	Назначение кнопок геймпада	Map Gamepad Buttons
+SETTING_BUTTON_GUIDE_TYPE#0	Подсказки кнопок	Guide Display
+SETTING_BUTTON_GUIDE_TYPE#1	[Авто]	[Automatic]
+SETTING_BUTTON_GUIDE_TYPE#2	Задаёт вид подсказок кнопок.	Set the format button guides are displayed in.
+SETTING_BUTTON_GUIDE_TYPE#4	Задаёт вид подсказок кнопок.	Set the format button guides are displayed in.
+SETTING_BUTTON_GUIDE_TYPE#6	Задаёт вид подсказок кнопок.	Set the format button guides are displayed in.
+SETTING_BUTTON_GUIDE_TYPE#8	Задаёт вид подсказок кнопок.	Set the format button guides are displayed in.
+SETTING_BUTTON_GUIDE_TYPE#10	Задаёт вид подсказок кнопок.	Set the format button guides are displayed in.
+SETTING_BUTTON_GUIDE_TYPE#11	[Клавиатура]	[Keyboard]
+SETTING_BUTTON_GUIDE_TYPE#12	Задаёт вид подсказок кнопок.	Set the format button guides are displayed in.
+SETTING_MOUSE_ENABLE#0	Управление мышью	Mouse Controls
+SETTING_MOUSE_ENABLE#1	[Выкл]	[Off]
+SETTING_MOUSE_ENABLE#2	Включает или отключает управление мышью.	Toggle mouse control usage.
+SETTING_MOUSE_ENABLE#3	[Вкл]	[On]
+SETTING_MOUSE_ENABLE#4	Включает или отключает управление мышью.	Toggle mouse control usage.
+SETTING_WINDOW_TYPE#0	Режим экрана	Display Mode
+SETTING_WINDOW_TYPE#1	[В окне]	[Windowed]
+SETTING_WINDOW_TYPE#2	Задаёт режим отображения окна.	Set the window display mode.
+SETTING_WINDOW_TYPE#3	[Без рамки]	[Borderless]
+SETTING_WINDOW_TYPE#4	Задаёт режим отображения окна.	Set the window display mode.
+SETTING_WINDOW_TYPE#5	[Полный экран]	[Fullscreen]
+SETTING_WINDOW_TYPE#6	Задаёт режим отображения окна.	Set the window display mode.
+SETTING_MONITOR#0	Основной монитор	Primary Monitor
+SETTING_FULLSCREEN_RESOLUTION#0	Разрешение (полный экран)	Fullscreen Resolution
+SETTING_FULLSCREEN_RESOLUTION_WIDTH#0	Ширина (полный экран)	Fullscreen Width
+SETTING_FULLSCREEN_RESOLUTION_HEIGHT#0	Высота (полный экран)	Fullscreen Height
+SETTING_WINDOW_ASPECT#0	Фикс. пропорции в окне	Fix Aspect Ratio in Windowed Mode
+SETTING_WINDOW_ASPECT#1	[Выкл]	[Off]
+SETTING_WINDOW_ASPECT#2	При значении [Вкл] в оконном режиме пропорции фиксируются на 16:9.	When set to [On], aspect ratio will be locked to 16:9 in Windowed Mode.
+SETTING_WINDOW_ASPECT#3	[Вкл]	[On]
+SETTING_WINDOW_ASPECT#4	При значении [Выкл] размер окна можно менять свободно.	When set to [Off], window size can be freely changed in Windowed Mode.
+SETTING_VSYNC#0	Вертикальная синхронизация	VSync
+SETTING_VSYNC#1	[Выкл]	[Off]
+SETTING_VSYNC#2	Включает или отключает вертикальную синхронизацию.	Set whether to use vertical synchronization.
+SETTING_VSYNC#3	[Вкл]	[On]
+SETTING_VSYNC#4	Включает или отключает вертикальную синхронизацию.	Set whether to use vertical synchronization.
+SETTING_FPS_LIMIT#0	Ограничение FPS	FPS Limit
+SETTING_FPS_LIMIT#2	Задаёт максимальную частоту кадров.	Set the maximum frame rate.
+SETTING_FPS_LIMIT#4	Задаёт максимальную частоту кадров.	Set the maximum frame rate.
+SETTING_FPS_LIMIT#5	[Экран]	[Display]
+SETTING_FPS_LIMIT#6	Задаёт максимальную частоту кадров.	Set the maximum frame rate.
+SETTING_FPS_LIMIT#7	[Нет]	[None]
+SETTING_FPS_LIMIT#8	Задаёт максимальную частоту кадров.	Set the maximum frame rate.
+SETTING_FPS_LIMIT_BACKGROUND#0	FPS в фоне	Background FPS Limit
+SETTING_FPS_LIMIT_BACKGROUND#2	Ограничивает частоту кадров, когда игра работает в фоне.	Limit the frame rate when running in the background.
+SETTING_FPS_LIMIT_BACKGROUND#4	Ограничивает частоту кадров, когда игра работает в фоне.	Limit the frame rate when running in the background.
+SETTING_FPS_LIMIT_BACKGROUND#5	[Нет]	[None]
+SETTING_FPS_LIMIT_BACKGROUND#6	Ограничивает частоту кадров, когда игра работает в фоне.	Limit the frame rate when running in the background.
+SETTING_WINDOW_MODE_SIZE#0	Размер окна	Windowed Mode Size
+SETTING_WINDOW_MODE_SIZE_WIDTH#0	Ширина окна	Windowed Width
+SETTING_WINDOW_MODE_SIZE_HEIGHT#0	Высота окна	Windowed Height
+SETTING_DEACTIVE_MUTE#0	Звук в неактивном окне	Mute While Inactive
+SETTING_DEACTIVE_MUTE#1	[Выкл]	[Off]
+SETTING_DEACTIVE_MUTE#2	Остановить звук, когда окно неактивно.	Stop audio playback when the window is inactive.
+SETTING_DEACTIVE_MUTE#3	[Вкл]	[On]
+SETTING_DEACTIVE_MUTE#4	Остановить звук, когда окно неактивно.	Stop audio playback when the window is inactive.
+SETTING_PC_USE_IME#0	Использовать IME	Use IME
+SETTING_PC_USE_IME#1	[Выкл]	[Off]
+SETTING_PC_USE_IME#2	Ввод японского текста поддерживаться не будет.	Japanese text language input will not be supported.
+SETTING_PC_USE_IME#3	[Вкл]	[On]
+SETTING_PC_USE_IME#4	Ввод японского текста будет поддерживаться.	Japanese text language input will be supported.
+SETTING_ETC_ONLINE_MANUAL#0	Онлайн-руководство	Online Manual
+SETTINC_ETC_GAME_END#0	Выход из игры	Exit Game
+SETTINC_ETC_GAME_END#1	[Выйти]	[Exit]
+SETTINC_ETC_GAME_END#2	Завершает игру.	Exits the game.
+SETTING_DEACTIVE_PAUSE#0	Пауза в неактивном окне	Pause While Inactive
+SETTING_DEACTIVE_PAUSE#1	[Выкл]	[Off]
+SETTING_DEACTIVE_PAUSE#2	Ставит игру на паузу, когда окно неактивно.	Pause the game when the window is inactive.
+SETTING_DEACTIVE_PAUSE#3	[Вкл]	[On]

@@ -1,0 +1,7 @@
+# Автогенерация из черновика; 3-я колонка — ожидаемый английский оригинал.
+@slot en
+STR_ID_OPTION_KEYCONFIG_CATEGORY_PAD	Геймпад	Gamepad
+STR_ID_OPTION_KEYCONFIG_CATEGORY_KEYBOARD	Клавиатура	Keyboard
+STR_ID_OPTION_KEYCONFIG_CATEGORY_MOUSE	Мышь	Mouse
+STR_ID_OPTION_PRIORITYMONITOR_TITLE	Основной монитор	Primary Monitor
+STR_ID_OPTION_WINDOWMODESIZE_TITLE	Размер окна	Windowed Mode Size

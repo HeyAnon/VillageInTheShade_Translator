@@ -1,0 +1,6 @@
+# Стартовый набор: окна сохранения/загрузки. Третья колонка — ожидаемый оригинал (страховка от смены версии).
+@slot en
+STR_ID_COMMON_001	Да	Yes
+STR_ID_COMMON_002	Нет	No
+STR_ID_SAVE_TITLE	Деревня в тени — сохранение	Village in the Shade - Save Data
+STR_ID_SAVE_MSG_001	Сохранить игру?	Would you like to save?

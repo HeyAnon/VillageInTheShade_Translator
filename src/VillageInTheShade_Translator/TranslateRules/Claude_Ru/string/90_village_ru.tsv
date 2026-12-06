@@ -1,0 +1,280 @@
+# Перевод из пакета Village_RU (слот KO); название игры: Деревня в тени.
+# Третья колонка — английский оригинал из чистой версии игры.
+@table string
+@slot en
+STR_ID_COMMON_003	Нет	None
+STR_ID_SAVE_SYSTEM_SAVE_TITLE	Деревня в тени — системные данные	Village in the Shade - System Save Data
+STR_ID_SAVE_NEW_SLOT_NAME	Пусто	Empty
+STR_ID_SAVE_MSG_002	Загрузить это сохранение?	Would you like to load the selected data?
+STR_ID_SAVE_MSG_003	Это сохранение будет удалено.<br>Продолжить?	This data will be deleted.<br>Are you sure you would like to proceed?
+STR_ID_SAVE_MSG_004	Игра будет сохранена в эту ячейку.	Data will be saved in the selected save data slot.
+STR_ID_SAVE_MSG_005	Продолжить?	Are you sure you would like to proceed?
+STR_ID_SAVE_MSG_006	Текущее сохранение будет перезаписано.	Any existing save data will be overwritten.
+STR_ID_SAVE_MSG_007	Вы уверены?	Are you sure you would like to proceed?
+STR_ID_SAVE_MSG_008	Какое сохранение загрузить?	Which save data would you like to use?
+STR_ID_SAVE_MSG_010	Продолжить?	Are you sure you would like to proceed?
+STR_ID_SAVE_MSG_011	Вы уверены, что хотите удалить сохранение?	Are you absolutely certain?
+STR_ID_SAVE_MSG_013	После начала игры язык изменить нельзя.	Text language cannot be altered upon start of a new game.
+STR_ID_SAVE_MSG_014	Учтите это при выборе.	Have you chosen wisely?
+STR_ID_GAMECLEAR_001	Сохранить данные о прохождении игры?	Save clear data?
+STR_ID_GAMECLEAR_002	Иначе игра вернётся к состоянию на момент пробуждения.	Refusing to do so will return you to the start of the day.
+STR_ID_GAMECLEAR_003	Данные о прохождении сохранены.	Clear data saved.
+STR_ID_GAMECLEAR_004	Вы вернётесь в главное меню без сохранения.	If you return to the title screen now,
+STR_ID_GAMECLEAR_005	Продолжить?	you will lose unsaved progress.
+STR_ID_GAMEMODE_SELECT_001	Выберите режим игры	Please select a game mode.
+STR_ID_GAMEMODE_SELECT_002	Жизнь в сумерках	Village in the Shade
+STR_ID_GAMEMODE_SELECT_003	Спокойная жизнь	Village in the Sunshine
+STR_ID_GAMEMODE_SELECT_004	[Жизнь в сумерках]	[Village in the Shade Mode]
+STR_ID_GAMEMODE_SELECT_005	Игра в её первоначальном виде.	Experience both day and night in Kagatsu, and uncover the village's myriad secrets.
+STR_ID_GAMEMODE_SELECT_006	Можно действовать днём и ночью и пройти весь сюжет.	Enjoy the full story, and play the game as it was meant to be played.
+STR_ID_GAMEMODE_SELECT_007	(Во время игры режим изменить нельзя.)	(Upon starting the game, your mode of choice cannot be altered.)
+STR_ID_GAMEMODE_SELECT_008	[Спокойная жизнь]	[Village in the Sunshine Mode]
+STR_ID_GAMEMODE_SELECT_009	Режим без пугающих событий.	Enjoy a peace found only in the countryside, and a life free of creatures that go bump in the night.
+STR_ID_GAMEMODE_SELECT_010	Некоторые функции ограничены, но деревенская жизнь доступна.	Some functionality may be unavailable.
+STR_ID_GAMEMODE_SELECT_011	(Во время игры режим изменить нельзя.)	(Upon starting the game, your mode of choice cannot be altered.)
+STR_ID_POPUP_SELECT_NO	Не хочу	Nah
+STR_ID_SYSTEM_SAVEDATA_NOT_FOUND	Системные данные не найдены. Будут созданы новые.	No system save found. A new one will be created.
+STR_ID_SYSTEM_SAVEDATA_BROKEN	Системные данные повреждены. Будут созданы новые.	System save corrupted. A new one will be created.
+STR_ID_SAVE_ERROR_NOT_FOUND	Сохранение не найдено.	No save data found.
+STR_ID_SAVE_RETRY_LOAD	<cmd CMD_OK> — продолжить	Press <cmd CMD_OK> to proceed.
+STR_ID_SAVE_RETRY	<cmd CMD_OK> — загрузить ещё раз	Press <cmd CMD_OK> to reload.
+STR_ID_SAVE_ERROR_UNKNOWN	Неизвестная ошибка	Unspecified error.
+STR_ID_SAVE_ERROR_SLOT_NOT_FOUND	Ячейка сохранения не найдена.	No save data slot found.
+STR_ID_SAVE_ERROR_INVALID_USER_ID	Неверный идентификатор пользователя.	User ID invalid.
+STR_ID_AUTOSAVE_NOTICE_01	Игра автоматически сохраняется в конце каждого дня,	This game features an auto-save system.
+STR_ID_AUTOSAVE_NOTICE_02	перезаписывая последнее сохранение.	When the icon above is displayed on-screen, please do not exit the game or power down the console.
+STR_ID_AUTOSAVE_NOTICE_03	Пока отображается значок сохранения,	The game will auto save at the end of every day.
+STR_ID_AUTOSAVE_NOTICE_04	не выходите из игры и не выключайте устройство.	This will overwrite the save slot's most recent save. 
+STR_ID_SAVE_CONVERT_MSG_001	Преобразовать сохранение	Would you like to convert your
+STR_ID_SAVE_CONVERT_MSG_002	с Nintendo Switch™?	Nintendo Switch™ save data?
+STR_ID_DATE_FORMAT	Год <value 1>, <value 2>, день <value 3>	Year <value 1> - <value 2> <value 3>
+STR_ID_DATE_LATENIGHT	 Глубокая ночь	 (Late Night)
+STR_ID_MEMO_DYEING	Красильный стол	Dye Station
+STR_ID_MEMO_COOK	Готовка	Cookery
+STR_ID_MEMO_SHRINE	Святилище	Hokora
+STR_ID_MEMO_GENERAL_STORE	Лавка «Тагами»	Tagami General Store
+STR_ID_MEMO_PEDDLER	Торговка вразнос	Street Vendor
+STR_ID_MEMO_CONSTRUCTION	Мастерская «Кики»	Kiki Construction
+STR_ID_MEMO_CLINIC	Клиника «Кусуноки»	Kusunoki Clinic
+STR_ID_MEMO_RESTAURANT	Закусочная «Тявантэй»	Chawantei
+STR_ID_MEMO_MAYOR_HOUSE	Дом старосты	Kiki Manor
+STR_ID_MEMO_MOUNTAIN	Гора	In the Mountains
+STR_ID_MEMO_BUNDLE1	Ремонт святилища	Repair the Hokora
+STR_ID_MEMO_BUNDLE3	Заказы на поставки	Delivery Request Catalog
+STR_ID_MEMO_BUNDLE4	Набор 4	Bundle 4
+STR_ID_MEMO_SKILL_RELEASED	Необходимый навык открыт	Prereq. Skill Unlocked
+STR_ID_MEMO_SKILL_NO_RELEASED	Необходимый навык не открыт	Prereq. Skill Not Unlocked
+STR_ID_LIVESTOCK_LIST_EMPTY	Можно добавить	—Vacancy—
+STR_ID_LIVESTOCK_MOVE	В другой хлев	Relocate
+STR_ID_LIVESTOCK_REPLACE	Поменять местами	Swap
+STR_ID_LIVESTOCK_BARN_NAME	Хлев <value 1>	Barn <value 1>
+STR_ID_LIVESTOCK_AVIARY_NAME	Курятник <value 1>	Coop <value 1>
+STR_ID_CHEST_NAME_SETTING	Название сундука	Name the chest
+STR_ID_CHEST_SHARED_BOX_NAME	Общий сундук	Shared Storage
+STR_ID_MINIMAP_STAMP	Метка	Stamp
+STR_ID_MINIMAP_FACILITY	Постройки	Places
+STR_ID_MINIMAP_OUT_AREA	Похоже, это место не отмечено на карте	It doesn't look like this<br>place is on the map.
+STR_ID_CROPS_HARVEST_SEASON_1	Сезон сбора: <value 1>	Harvest Season: <value 1>
+STR_ID_CROPS_HARVEST_SEASON_2	Сезон сбора: <value 1>, <value 2>	Harvest Seasons: <value 1> - <value 2>
+STR_ID_CROPS_HARVEST_SEASON_3	Сезон сбора: <value 1>, <value 2>, <value 3>	Harvest Seasons: <value 1> - <value 2> - <value 3>
+STR_ID_VILLAGER_BIRTHDAY	День рождения: <value 1>, день <value 2>	Birthday: <value 1> <value 2>
+STR_ID_VILLAGER_LIKE_ITEM	Любит	Likes
+STR_ID_VILLAGER_DISLIKE_ITEM	Не любит	Dislikes
+STR_ID_STRING_INPUT_BACK	Стереть букву	Backspace
+STR_ID_STRING_INPUT_INVALID_CHAR	Использованы недопустимые символы.<br><value 1>	The text contains invalid characters.<br><value 1>
+STR_ID_STRING_INPUT_EMPTY	Имя должно содержать хотя бы один символ.	Please enter more than one character for your name.
+STR_ID_STRING_INPUT_TITLE_DOG	Имя собаки	Dog's Name
+STR_ID_STRING_INPUT_TITLE_BRAND_CROPS	Название марки урожая	Crop Brand Name
+STR_ID_STRING_INPUT_TITLE_BRAND_LIVESTOCK	Название марки продукции	Animal Product Brand Name
+STR_ID_CHARACTER_MAKE_CATEGORY_2	Причёска сзади	Hair
+STR_ID_CHARACTER_MAKE_CATEGORY_5	На шею	Neck
+STR_ID_CHARACTER_MAKE_CATEGORY_6	Аксессуары	Accessory
+STR_ID_CHARACTER_MAKE_CATEGORY_7	На спину	Back
+STR_ID_CHARACTER_MAKE_COLOR_PRESET	Готовые цвета	Preset
+STR_ID_CHARACTER_MAKE_SELECT	Выбрать такую внешность?	Proceed with your current appearance?
+STR_ID_CRAFT_UI_NAME_CRAFT	Изготовление	Crafting
+STR_ID_SELECT_QUANTITY_UI_MONEY	Итоговая цена	Total Price
+STR_ID_SELECT_QUANTITY_UI_MATERIAL	Нужные материалы	Materials Required: 
+STR_ID_SELECT_QUANTITY_UI_DECIDE_CRAFT	Сделать	Craft
+STR_ID_TOOL_NAME_PLOW	Плуг	Spade
+STR_ID_TOOL_NAME_WHISTLE	Свист	Whistle
+STR_ID_TOOL_NAME_HATCHET	Тесак	Machete
+STR_ID_CONSTRUCTION_TAB_BUILD	Постройка	New Constructions
+STR_ID_CONSTRUCTION_TAB_RENOVATION	Улучшение	Renovations
+STR_ID_CONSTRUCTION_TAB_RELOCATION	Перенос и снос	Relocate/Remove
+STR_ID_CONSTRUCTION_MESSAGE_BUILD	Построить здесь?	Are you sure you would like to build here?
+STR_ID_CONSTRUCTION_MESSAGE_RENOVATION	Подтвердить выбор?	Are you sure you would like to proceed with renovations?
+STR_ID_CONSTRUCTION_MESSAGE_REMOVE	Снести эту постройку?	Are you sure you would like to remove this structure?
+STR_ID_CONSTRUCTION_MESSAGE_RELOCATION	Перенести постройку сюда?	Are you sure you would like to relocate this structure?
+STR_ID_CONSTRUCTION_SELECT_RELOCATION	Перенести	Relocation
+STR_ID_CONSTRUCTION_SELECT_REMOVAL	Снести	Removal
+STR_ID_CONSTRUCTION_MESSAGE_REMOVE_RUBBLE	Попросить убрать обломки?	Would you like Kiki Construction to handle the removal?
+STR_ID_LIVING_TANK_NAME	Садок	Fish Tank
+STR_ID_LIVING_TANK_BAIT	Корм	Bait
+STR_ID_OPTION_KEYCONFIG_TITLE	Управление	Key Config
+STR_ID_OPTION_KEYCONFIG_WAIT_MESSAGE	Нажмите кнопку, которую хотите назначить	Enter the key you would like to use.
+STR_ID_OPTION_RESET_MESSAGE_1	Настройки вернутся к исходным значениям.	Settings will return to their default configurations.
+STR_ID_OPTION_RESET_MESSAGE_2	Продолжить?	Are you sure you would like to proceed?
+STR_ID_OPTION_KEYCONFIG_CAPTION	<cmd CMD_OK> — настроить	Press <cmd CMD_OK> to set configurations
+STR_ID_OPTION_PADBUTTONSETTING_TITLE	Кнопки геймпада	Map Gamepad Buttons
+STR_ID_OPTION_FULLSCREANRESOLUTION_TITLE	Разрешение полного экрана	Fullscreen Resolution
+STR_ID_HOLIDAY_MINIGAME_HELP	<cmd CMD_OK> — начать	Press <cmd CMD_OK> to start
+STR_ID_SHIPPINGBOX_NAME	Отправка товаров	 Shipping Station
+STR_ID_SUBQUEST_TITLE	Доставка: <value 1> ×<value 2>	Deliver <value 2> <value 1>
+STR_ID_SUBQUEST_DETAIL_NAME	Заказчик: <value 1>	Requester: <value 1>
+STR_ID_SUBQUEST_DETAIL_LIMIT	Срок: <value 1>, день <value 2>	Deadline: <value 1> <value 2>
+STR_ID_SUBQUEST_DETAIL_ITEM	Предмет: <value 1>	Item: <value 1>
+STR_ID_SUBQUEST_DETAIL_COUNT	Количество: <value 1>	Quantity: <value 1>
+STR_ID_SUBQUEST_DETAIL_COMMENT	Примечание: <value 1>	Comment: <value 1>
+STR_ID_SUBQUEST_DETAIL_TEXT	До дня <value 2> (<value 1>)<br>доставить <value 3> ×<value 4>. Получатель: <value 5>.	<value 5> needs <value 3> ×<value 4> by <value 1> <value 2>.
+STR_ID_SUBQUEST_CHECKLIST_TEXT	Доставить: <value 1> ×<value 2>.\nПолучатель: <value 3>.	I need to deliver <value 1> ×<value 2> to <value 3>.
+STR_ID_CHECKLIST_TITLE	Список задач	Checklist
+STR_ID_BOARD_LIMIT	Срок: <value 1> дн.	Within <value 1> days
+STR_ID_BOARD_QUESTION	Взяться за этот заказ?	Accept this request?
+STR_ID_HARVEST_RANKUP	«<value 1>»: качество повысилось!	<value 1> quality increased!
+STR_ID_LIVESTOCK_RANKUP	<value 1>: привязанность выросла!	<value 1>'s affection level has increased!
+STR_ID_CALENDAR_BIRTHDAY	День рождения:<br><value 1>	<value 1>'s Birthday
+STR_ID_CALENDAR_FAIR	Выставка	Evaluation Day
+STR_ID_CALENDAR_SAKURA_VIEWING	Праздник<br>цветения	Cherry Blossom Festival
+STR_ID_CALENDAR_FESTIVAL	Ярмарка	Summer Festival
+STR_ID_CALENDAR_HARVEST	Праздник<br>урожая	Harvest Festival
+STR_ID_CALENDAR_NEW_YEARS_EVE	Праздник<br>конца года	New Year's Festival
+STR_ID_CALENDAR_FAIR_DETAIL	Урожай, лошади и<br>скот.<br>Приглашение придёт<br>за неделю до<br>выставки.<br>Начало: 10:00.<br>Окончание: 16:00.	Crops - Horses - Livestock<br>Notices mailed a week in advance.<br>10 AM - 4 PM
+STR_ID_CALENDAR_SAKURA_VIEWING_DETAIL	На площади<br>любуются<br>цветущими<br>деревьями.<br>Начало: 10:00.<br>Окончание: 19:00.	The village is going to gather in the plaza to look at cherry blossoms together.<br>10:00 AM - 7:00 PM
+STR_ID_CALENDAR_FESTIVAL_DETAIL	Вечером на площади<br>открываются<br>прилавки.<br>Что там продают?<br>Начало: 16:00.<br>Окончание: 20:00.	There's going to be a night market in the plaza.<br>I wonder what they'll have for sale.<br>4:00 PM - 8:00 PM
+STR_ID_CALENDAR_HARVEST_DETAIL	Готовим на площади.<br>Не забудь взять<br>с собой батат!<br>Начало: 10:00.<br>Окончание: 19:00.	The village is going to gather in the plaza to roast sweet potatoes together.<br>Maybe I should bring one too.<br>10:00 AM - 7:00 PM
+STR_ID_CALENDAR_NEW_YEARS_EVE_DETAIL	Праздник на<br>площади.<br>За помощь дадут<br>рисовые лепёшки<br>моти.<br>Начало: 20:00.<br>Окончание: 23:00.	The village is going to throw a New Year's Festival in the plaza.<br>If I help set up, I'll get mochi.<br>8 PM - 11 PM
+STR_ID_TALK_LOG_TITLE	История диалогов	Text Log
+STR_ID_DUNGEON_FLOOR_ITEM	Подземный этаж <value 1>	Floor <value 1>
+STR_ID_DUNGEON_SELECT_MESSAGE	Перейти на этот этаж?	Travel to the selected floor?
+STR_ID_TABLEPUT_TITLE_ALTAR	Подношения	Offering
+STR_ID_DAILY_RESULT_TODAY_SHIPPING_PRICE	Выручка сегодня	Today's Profits
+STR_ID_DAILY_RESULT_YESTERDAY_SHIPPING_PRICE	Выручка вчера	Yesterday's Profits
+STR_ID_DAILY_RESULT_BEFORE_YESTERDAY_SHIPPING_PRICE	Выручка позавчера	Day Before's Profits
+STR_ID_DAILY_RESULT_CURRENT_MONEY	Деньги сейчас	Current Funds
+STR_ID_DAILY_RESULT_YESTERDAY_MONEY	Деньги на вчерашний день	Yesterday's Funds
+STR_ID_DAILY_RESULT_SHIPPING_PRICE_TRANSITION	Выручка по дням	Sales Trend Chart
+STR_ID_DAILY_RESULT_TODAY_SHIPPING_ITEM	Товары, отправленные сегодня	Today's Shipped Items
+STR_ID_DYEING_MESSAGE_NO_ITEM	Нет предметов для окрашивания	I don't have any items that can be dyed right now.
+STR_ID_DYEING_MESSAGE_EXIST_ITEM	Выбери предмет для окрашивания	Please select an item to dye
+STR_ID_POPUP_MESSAGE_BED	Пора спать?	Go to sleep?
+STR_ID_POPUP_MESSAGE_BED_SHORT	Немного поспать?	Take a short nap?
+STR_ID_POPUP_HORROR_HAT_COVER	Надеть на него соломенную шляпу?	Offer a sedge hat to the Jizo statue?
+STR_ID_MESSAGE_DEAD	Проходивший мимо житель деревни помог и отнёс в клинику...	You were rescued by a passing villager and carried to the clinic...
+STR_ID_ENCYCLOPEDIA_MATERIAL	Материалы	Materials Used: 
+STR_ID_ENCYCLOPEDIA_MACHINE	Подходящий станок	Usable Processors
+STR_ID_ENCYCLOPEDIA_INPUT_MACHINE	Станок для обработки	Usable Processors
+STR_ID_ENCYCLOPEDIA_RANKUP_REMAIN	До нового ранга	Points to Next Rank:
+STR_ID_HUD_INVENTORY_DRAW_WATER	Набрать воду	Draw Water
+STR_ID_HUD_INVENTORY_RETURN	Вернуть	Return
+STR_ID_HUD_INVENTORY_HUNG_UP	Ответить	Exit
+STR_ID_HUD_INVENTORY_SPRINKLE	Рассыпать	Scatter
+STR_ID_HUD_INVENTORY_DELIVER_SUBQUEST_ITEM	Сдать заказ	Deliveries
+STR_ID_HUD_INTANGEBLE_POPUP_CURSOR	Получить	Accept
+STR_ID_INTANGEBLE_POPUP_GET_ITEM_00	Подарок: <value 1>	Received <value 1>
+STR_ID_INTANGEBLE_POPUP_GET_ITEM_01	Получено: <value 1>	Obtained <value 1>
+STR_ID_NPC_LIKABILITY_POPUP_01	<value 1>: отношения укрепились!	<value 1> and I have grown closer!
+STR_ID_NPC_LIKABILITY_POPUP_02	<value 1>: отношения укрепились!<br><value 1> разрешает заходить в комнату!	<value 1> and I have grown closer!<br>Now they'll let me into their room!
+STR_ID_CONTINUE_HEADER	Что делать?	What would you like to do?
+STR_ID_CONTINUE_SELECT_1	Повторить попытку	Try Again
+STR_ID_CONTINUE_SELECT_2	С момента пробуждения	Restart Day
+STR_ID_CONTINUE_SELECT_1_HELP_1	[Повторить попытку]	[Try Again]
+STR_ID_CONTINUE_SELECT_1_HELP_2	Игра вернётся к состоянию перед этим событием.	Return a few minutes into the past and try again.
+STR_ID_CONTINUE_SELECT_2_HELP_1	[С момента пробуждения]	[Restart Day]
+STR_ID_CONTINUE_SELECT_2_HELP_2	Игра вернётся к моменту последнего пробуждения.	Return to the beginning of the day and try again.
+STR_ID_STRING_INPUT_MESSAGE_01	Выбрать «<value 1>»?	Proceed with <value 1>?
+STR_ID_STRING_LETTER_MESSAGE_01	Выбрать этот ответ?	Are you certain of your answer?
+STR_ID_STRING_ANVIL_MESSAGE_01	Изготовить «<value 1>»?	Create <value 1>?
+STR_ID_GAME_END_MESSAGE_02	(Прогресс после пробуждения будет потерян.)	(All progress since you last woke up will be lost.)
+STR_ID_SYSTEM_PAUSE	ПАУЗА	Pause
+STR_ID_SAVE_ERROR_MSG_001	Сохранение другой версии игры. Загрузка невозможна.	Unable to load save data from different versions.
+STR_ID_SCARECROW_COUNT_DAYS	Осталось: <value 1> дн.	<value 1> day(s) left
+STR_ID_PLAYER_NO_NAME	Имени пока нет	???
+STR_ID_ITEM_UNKNOWN_HELP	??????	???
+STR_SEASON_DAY	<value 1>, день <value 2>	<value 1> <value 2>
+STR_ID_STRING_INPUT_HIRA	Хирагана	ひら
+STR_ID_STRING_INPUT_KATA	Катакана	カタ
+STR_ID_STRING_INPUT_KOREAN	Аа	한국어
+STR_ID_BOARD_NUMBER	<value 1> шт.	<value 1>
+STR_ID_01_092_01_01	Чтобы желание исполнилось,	If you want a wish granted, you must
+STR_ID_01_092_01_02	нужно потерять нечто дорогое.	first give up something precious.
+STR_ID_01_092_02_01	Если ты хочешь по-настоящему стать частью деревни,	If you intend to become a member of this village in the truest
+STR_ID_01_092_02_02	приготовься.	sense of the word, you need to prepare yourself for that.
+STR_ID_01_092_03_01	Однажды и тебе придётся потерять нечто дорогое.	For you, too, will lose something precious.
+STR_ID_01_093_01_01	Искупи свою вину. Непременно.	You got your compensation, so hold up your end.
+STR_ID_01_093_02_01	Ради тех,	For the sake of everyone who's died
+STR_ID_01_093_02_02	кто погиб по твоей вине.	in the time it's taken you to act.
+STR_ID_05_134_02_01	С ВОЗВРАЩЕНИЕМ, ЙО.	WELCOME HOME, YOH
+STR_ID_06_007_01_01	Ну вот. Теперь всё у тебя, да?	You accepted my offering.
+STR_ID_06_007_02_01	А теперь в обмен на это тело	Now in return for that body I gave you,
+STR_ID_06_007_02_02	исполни мою просьбу.	grant me my wish.
+STR_ID_06_007_03_01	...Нет... ты ведь не помнишь обещания,	...I can't forgive you. For forgetting our promise.
+STR_ID_06_007_03_02	и я не могу позволить тебе жить с этим телом в деревне.	For using my body to live a happy life in the village.
+STR_ID_06_007_04_01	Поэтому... вон там лежит тесак. Видишь?	So, that machete over there...
+STR_ID_06_007_05_01	Пожалуйста,	Go over to it.
+STR_ID_06_007_06_01	Пожалуйста,	Please...
+STR_ID_06_007_06_02	подними его.	Pick it up.
+STR_ID_06_007_07_01	А теперь... этим тесаком	And then...use it.
+STR_ID_06_007_07_02	перережь себе шею и умри.	Slice your throat with that machete and die.
+STR_ID_06_007_08_01	Я ведь подарила тебе тело.	I offered you that body, right?
+STR_ID_06_007_09_01	Пожалуйста...	Please grant my wish...
+STR_ID_06_007_09_02	перережь себе шею тесаком и умри.	Cut your throat...and die...
+STR_ID_06_014_01_01	Мне уже нечего принести в жертву...	I know... I have nothing left to offer...
+STR_ID_06_014_01_02	Но всё равно... прошу...	But, please...
+STR_ID_06_050_01_01	Ненавижу...	I'll never forgive you.
+STR_ID_06_050_01_02	Ненавижу, ненавижу...	Never... Never ever...
+STR_ID_06_050_02_01	Обещание забыто...	You forgot the promise we made.
+STR_ID_06_050_02_02	Почему именно тебе...	Why did you do it...?
+STR_ID_06_050_03_01	Это место...	That home of yours...
+STR_ID_06_050_03_02	Оно же не твоё.	It doesn't belong to you.
+STR_ID_06_050_04_01	Верни...	Give it back...
+STR_ID_06_050_05_01	Тело, сад, мой дом...	Give back my body, my farm, my home...
+STR_ID_06_050_05_02	Верни.	Give it all back.
+STR_ID_06_050_06_01	...Боже, помоги.	Save me, god...
+STR_ID_06_056_01_01	Боже... почему ты не помнишь обещания?..	Why'd you forget the promise we made...?
+STR_ID_06_056_02_01	Верни всё, что у меня отнято... <player>.	<player>... Give it back to me... Give me back everything you stole... 
+STR_ID_06_057_01_01	Нет!!	No!
+STR_ID_06_057_02_01	Мы ведь обещали...!	We made...a promise...!
+STR_ID_06_057_03_01	Я лишь хочу получить своё обратно!!	All I want...is what's mine...!
+STR_ID_06_057_04_01	Тот сад... тело...!!	My farm, my body...!
+STR_ID_06_057_05_01	Не вернёшь — убью!!	Give it all back or I'll kill you!
+STR_ID_06_057_06_01	А-а-а!!	AAAGH!
+STR_ID_06_057_07_01	Больно! Больно, больно!	It hurts! It hurts so much!
+STR_ID_06_057_08_01	Помогите! Кто-нибудь... помогите...	Help me... Help... Someb...ody help m   e...
+STR_ID_06_057_09_01	Хватит... я больше так не хочу...	No more... Please, no m   ore...
+STR_ID_06_057_10_01	Почему... почему ты мне ничего не возвращаешь?..	Why... Why won't you...just g   ive it back...?
+STR_ID_06_057_11_01	Мне больно... помогите... помогите...	It hurts... Help me... Ple...ase he  lp...
+STR_ID_06_057_12_01	...щу...	...BLE...
+STR_ID_06_057_13_01	Не... прощу...	...UN...BLE...
+STR_ID_06_057_14_01	Ни... за что... не... прощу...	...UN...GIV...BLE
+STR_ID_06_057_15_01	...щу...	...UN...FOR...GIV...A...BLE...
+STR_ID_06_057_16_01	Не... прощу...	UN  FOR  GIV  A  BLE
+STR_ID_06_057_17_01	Ни... за что... не... прощу...	AB  SO  LUTE  LY  UN  FOR  GIV  A  BLE
+STR_ID_06_057_18_01	ПРИНЕСЁННОЕ ОДНАЖДЫ В ЖЕРТВУ	TO  TRY  AND  WREST  BACK
+STR_ID_06_057_18_02	ОТНЯТЬ НАДУМАЛИ ОБРАТНО?..	AN   OF   FER   ING   FREE   LY   GIV   EN
+STR_ID_06_057_19_01	ТАК И ЛЮДИ КОГДА-ТО	SUCH   IS   THE   GREED   OF   MAN
+STR_ID_06_057_19_02	ОТНЯЛИ ЭТУ ЗЕМЛЮ...	THE   GREED   WHICH   STOLE   MY   LAND   FROM   ME
+STR_ID_06_058_01_01	НЕНАВИЖУ... НЕНАВИЖУ...	I   DES   PISE   THEE   I   HATE   THEE
+STR_ID_06_058_01_02	НЫНЕ НАСТАЛ ЧАС	HERE   AND   NOW   I   SHALL   NAY   I   MUST
+STR_ID_06_058_01_03	УТОЛИТЬ ЭТУ ЖАЖДУ МЕСТИ.	HAVE   MY   VEN   GEANCE   UP   ON   THEE
+STR_ID_06_058_02_01	МОЮ ЗЕМЛЮ	THAT   THOU   DOTH   SIT
+STR_ID_06_058_02_02	ОТНЯЛИ...	UP   ON   LAND   MINE   BY   RIGHT
+STR_ID_06_058_02_03	СЕГО НЕ ЗАБУДУ.	IS   A   TRUTH   I   SHALL   NOT   FOR   GET
+STR_ID_06_058_03_01	ОСКВЕРНЁННЫЕ ТВАРИ,	THY   TAINT   ED   SOULS
+STR_ID_06_058_03_02	СГИНЬТЕ... СГИНЬТЕ...	SHALL   PER   ISH   SHALL   PER   ISH
+STR_ID_06_058_04_01	МОЮ ЗЕМЛЮ	LET   ME   RE   CLAIM
+STR_ID_06_058_04_02	ВЕРНИ...	MY   RIGHT   FUL   LAND
+STR_ID_06_058_04_03	ПРИШЛЫЙ ПРОКЛЯТЫЙ.	AC   CUR   SED   IN   TER   LOP   ER
+STR_ID_06_063_01_01	НЕНАВИЖУ... НЕНАВИЖУ...	HOW   I   DE   SPISE   THEE
+STR_ID_06_063_01_02	ПРИШЛЫЙ, КАК Я ТЕБЯ НЕНАВИЖУ...	INTERLOPER FROM AFAR, HOW I DESPISE THEE...
+STR_ID_06_063_02_01	Пришлый, внемли мне.	Heed my words, interloper.
+STR_ID_06_063_03_01	Коль жаждешь моей смерти,	If thy wish be to slay me, know that it shall come at a price.
+STR_ID_06_063_03_02	придётся отдать нечто дорогое.	Thou must give up that which thou dost hold most precious.
+STR_ID_06_063_04_01	На такую цену ты идёшь осознанно?	Art thou prepared to suffer the consequence of thy actions?
+STR_ID_06_063_04_02	Таков ли конец, которого ты желаешь?	Is this truly the fate thou dost desire?
+STR_ID_06_063_05_01	Ах, как завидно мне... как горько...	O, how deep doth my envy run, how bitter my regret...
+STR_ID_06_063_06_01	Кому же поведать об этой скорби...	In whom might I confide mine lamentations...?
+STR_ID_06_066_01_01	Прощай.	Farewell.
+STR_ID_06_066_01_02	Позаботься о саде... и обо всех.	Take good care of the farm and the villagers.
+STR_ID_06_066_01_03	Мы ведь договорились.	It's our promise, okay?
+STR_ID_CATALOG_NUMBER	<value 1> шт.	<value 1>

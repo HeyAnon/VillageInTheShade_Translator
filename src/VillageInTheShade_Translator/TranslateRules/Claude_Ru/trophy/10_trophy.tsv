@@ -1,0 +1,105 @@
+# trophy.dat: КЛЮЧ#смещение EN-пары<TAB>ru<TAB>оригинал EN
+@table trophy
+@slot en
+TROPHY_ID_COMPLETE#36	Садовник	Home on the Mountain Range
+TROPHY_ID_COMPLETE#100	Получить все трофеи.	Collected all trophies in the game.
+TROPHY_ID_001#36	Нулевое воспоминание	Zero Memories
+TROPHY_ID_001#100	«Жизнь в сумерках»: увидеть воспоминание.	Viewed a Flashback in Village in the Shade Mode.
+TROPHY_ID_002#36	Правило 1	Rule 1
+TROPHY_ID_002#100	«Жизнь в сумерках»: раскрыть тайну правила 1.	Unraveled the first rule of the code in Village in the Shade Mode.
+TROPHY_ID_003#36	Правило 2	Rule 2
+TROPHY_ID_003#100	«Жизнь в сумерках»: раскрыть тайну правила 2.	Unraveled the second rule of the code in Village in the Shade Mode.
+TROPHY_ID_004#36	Правило 3	Rule 3
+TROPHY_ID_004#100	«Жизнь в сумерках»: раскрыть тайну правила 3.	Unraveled the third rule of the code in Village in the Shade Mode.
+TROPHY_ID_005#36	Правило 4	Rule 4
+TROPHY_ID_005#100	«Жизнь в сумерках»: раскрыть тайну правила 4.	Unraveled the fourth rule of the code in Village in the Shade Mode.
+TROPHY_ID_006#36	Правило 5	Rule 5
+TROPHY_ID_006#100	«Жизнь в сумерках»: раскрыть тайну правила 5.	Unraveled the fifth rule of the code in Village in the Shade Mode.
+TROPHY_ID_007#36	Правило 6	Rule 6
+TROPHY_ID_007#100	«Жизнь в сумерках»: раскрыть тайну правила 6.	Unraveled the sixth rule of the code in Village in the Shade Mode.
+TROPHY_ID_008#36	Правило 7	Rule 7
+TROPHY_ID_008#100	«Жизнь в сумерках»: раскрыть тайну правила 7.	Unraveled the seventh rule of the code in Village in the Shade Mode.
+TROPHY_ID_009#100	«Жизнь в сумерках»: раскрыть тайну правила 8.	Unraveled the eighth rule of the code in Village in the Shade Mode.
+TROPHY_ID_010#36	Сад в сумерках	Made in the Shade
+TROPHY_ID_010#100	«Жизнь в сумерках»: защитить сад.	Protected your farm in Village in the Shade Mode.
+TROPHY_ID_012#36	Путь к богатству	Liquid Assets
+TROPHY_ID_012#100	«Жизнь в сумерках»: обнаружить горячий источник.	Dug up a hot spring in Village in the Shade Mode.
+TROPHY_ID_013#36	Собрание книг	Imagine the Late Fees...
+TROPHY_ID_013#100	«Жизнь в сумерках»: собрать все потерянные книги.	Collected all Lost Books in Village in the Shade Mode.
+TROPHY_ID_014#36	Звукозапись	Music to My Ears
+TROPHY_ID_014#100	«Жизнь в сумерках»: починить щебечущий механизм.	Fixed the strange machine in Village in the Shade Mode.
+TROPHY_ID_015#36	За добро добром	A Rat in a Well
+TROPHY_ID_015#100	«Жизнь в сумерках»: получить серую крысу.	Obtained the Well Rat in Village in the Shade Mode.
+TROPHY_ID_016#36	Зов дождя	Rain Supreme
+TROPHY_ID_016#100	«Жизнь в сумерках»: выучить свист дождя.	Learned the Rain Whistle in Village in the Shade Mode.
+TROPHY_ID_017#36	Благословение	Divinely Blessed
+TROPHY_ID_017#100	«Жизнь в сумерках»: завершить все подношения в святилище.	Completed all shrine offerings in Village in the Shade Mode.
+TROPHY_ID_018#36	Процветание	Kiki Delivery Service
+TROPHY_ID_018#100	«Жизнь в сумерках»: сдать всё необходимое в доме старосты.	Filled all of the village head's deliveries in Village in the Shade Mode.
+TROPHY_ID_019#36	Лесоруб	Chop Till you Drop
+TROPHY_ID_019#100	«Жизнь в сумерках»: срубить 1000 деревьев.	Chopped down 1,000 trees or logs in Village in the Shade Mode.
+TROPHY_ID_020#36	Каменотёс	Yours, Mine, and Ores
+TROPHY_ID_020#100	«Жизнь в сумерках»: разбить 1000 камней.	Broke 1,000 boulders in Village in the Shade Mode.
+TROPHY_ID_021#36	Под корень	Lawn and Order
+TROPHY_ID_021#100	«Жизнь в сумерках»: скосить 10 000 пучков травы.	Cut 10,000 bushels of grass in Village in the Shade Mode.
+TROPHY_ID_022#36	Глубокая пахота	Plowman
+TROPHY_ID_022#100	«Жизнь в сумерках»: вспахать 1000 клеток земли.	Tilled 1,000 squares of land in Village in the Shade Mode.
+TROPHY_ID_023#36	Рисовые поля	Pastorale
+TROPHY_ID_023#100	«Жизнь в сумерках»: вспахать 1000 клеток рисовых полей.	Dug 1,000 squares of paddies in Village in the Shade Mode.
+TROPHY_ID_024#36	Рыболов	Angler Devil
+TROPHY_ID_024#100	«Жизнь в сумерках»: поймать 300 рыб.	Caught 300 fish in Village in the Shade Mode.
+TROPHY_ID_025#36	Лучник	Put a Bow on It
+TROPHY_ID_025#100	«Жизнь в сумерках»: добыть 100 животных с помощью лука.	Hunted 100 animals with a bow in Village in the Shade Mode.
+TROPHY_ID_026#36	Зверолов	Catch Them All
+TROPHY_ID_026#100	«Жизнь в сумерках»: поймать 100 животных с помощью ловушек.	Trapped 100 animals in Village in the Shade Mode.
+TROPHY_ID_027#36	Собиратель дикоросов	Living off the Land
+TROPHY_ID_027#100	«Жизнь в сумерках»: собрать 500 съедобных дикоросов.	Gathered 500 forageables in Village in the Shade Mode.
+TROPHY_ID_028#36	Земледелец	Produce Producer
+TROPHY_ID_028#100	«Жизнь в сумерках»: собрать 10 000 единиц урожая.	Harvested 10,000 crops in Village in the Shade Mode.
+TROPHY_ID_029#36	Животновод	Greatest of Animal Tenders
+TROPHY_ID_029#100	«Жизнь в сумерках»: собрать 1000 продуктов животноводства.	Collected 1,000 animal products in Village in the Shade Mode.
+TROPHY_ID_030#36	Забота	Petting Zoo
+TROPHY_ID_030#100	«Жизнь в сумерках»: пообщаться с животными 500 раз.	Interacted with animals 500 times in Village in the Shade Mode.
+TROPHY_ID_031#36	Мастеровой	Dr. DIY
+TROPHY_ID_031#100	«Жизнь в сумерках»: изготовить что-либо на верстаке 500 раз.	Crafted at a workbench 500 times in Village in the Shade Mode.
+TROPHY_ID_032#36	Любитель птиц	For the Birds
+TROPHY_ID_032#100	«Жизнь в сумерках»: подобрать 100 предметов, оставленных дикими птицами.	Picked up 100 items dropped by wild birds in Village in the Shade Mode.
+TROPHY_ID_033#36	Осколки звезды	Gifts From Above
+TROPHY_ID_033#100	«Жизнь в сумерках»: изготовить все инструменты из метеоритного железа.	Upgraded all tools with meteoric iron in Village in the Shade Mode.
+TROPHY_ID_034#36	Кулинар	Kitchen Duty
+TROPHY_ID_034#100	«Жизнь в сумерках»: приготовить еду 100 раз.	Cooked 100 times in Village in the Shade Mode.
+TROPHY_ID_035#36	Брожение	Do Process
+TROPHY_ID_035#100	«Жизнь в сумерках»: переработать сырьё в перерабатывающих устройствах 100 раз.	Used a processer 100 times in Village in the Shade Mode.
+TROPHY_ID_036#36	Слабость	ER Regular
+TROPHY_ID_036#100	«Жизнь в сумерках»: попасть в клинику 10 раз.	Carried to the clinic 10 times in Village in the Shade Mode.
+TROPHY_ID_037#36	Глубокой ночью	Magatama Magnate
+TROPHY_ID_037#100	«Жизнь в сумерках»: подобрать 500 магатам.	Picked up 500 magatamas in Village in the Shade Mode.
+TROPHY_ID_038#36	Односельчанин	Countryside Socialite
+TROPHY_ID_038#100	«Жизнь в сумерках»: подружиться со всеми жителями.	Befriended all villagers in Village in the Shade Mode.
+TROPHY_ID_039#36	Строитель	Barnraiser
+TROPHY_ID_039#100	«Жизнь в сумерках»: возвести 50 построек.	Built 50 structures in Village in the Shade Mode.
+TROPHY_ID_040#100	«Жизнь в сумерках»: выполнить 100 просьб жителей.	Granted 100 villager requests in Village in the Shade Mode.
+TROPHY_ID_041#36	Весенние игры	More Like Goodminton
+TROPHY_ID_041#100	«Жизнь в сумерках»: перекинуть волан без падения 15 раз подряд.	Successfully return 15 shots in a single badminton rally in Village in the Shade Mode.
+TROPHY_ID_042#36	Летний праздник	Summertime Spender
+TROPHY_ID_042#100	«Жизнь в сумерках»: купить в общей сложности 10 товаров на летнем празднике.	Made a total of 10 purchases at the Summer Festival in Village in the Shade Mode.
+TROPHY_ID_043#36	Осенний батат	Tater Toaster
+TROPHY_ID_043#100	«Жизнь в сумерках»: испечь батат.	Successfully roasted a sweet potato in Village in the Shade Mode.
+TROPHY_ID_044#36	Зимние моти	Mochi to be Desired
+TROPHY_ID_044#100	«Жизнь в сумерках»: приготовить моти.	Successfully made mochi in Village in the Shade Mode.
+TROPHY_ID_045#36	Пять мер риса	Five Pecks of Rice
+TROPHY_ID_045#100	«Жизнь в сумерках»: отгрузить товары на 10 000 иен.	Shipped 10,000 yen worth of products in Village in the Shade Mode.
+TROPHY_ID_046#36	Дела идут в гору	Doing Good Business
+TROPHY_ID_046#100	«Жизнь в сумерках»: отгрузить товары на 100 000 иен.	Shipped 100,000 yen worth of products in Village in the Shade Mode.
+TROPHY_ID_047#36	Богатство	Well-to-Do
+TROPHY_ID_047#100	«Жизнь в сумерках»: отгрузить товары на 1 000 000 иен.	Shipped 1,000,000 yen worth of products in Village in the Shade Mode.
+TROPHY_ID_048#36	Богач	Filthy Rich
+TROPHY_ID_048#100	«Жизнь в сумерках»: отгрузить товары на 10 000 000 иен.	Shipped 10,000,000 yen worth of products in Village in the Shade Mode.
+TROPHY_ID_049#36	Триста записей	Field Guide Greenhorn
+TROPHY_ID_049#100	«Жизнь в сумерках»: зарегистрировать 300 видов предметов в энциклопедии.	Added 300 item entries to the field guide in Village in the Shade Mode.
+TROPHY_ID_050#36	Пятьсот записей	Field Guide Genius
+TROPHY_ID_050#100	«Жизнь в сумерках»: зарегистрировать 500 видов предметов в энциклопедии.	Added 500 item entries to the field guide in Village in the Shade Mode.
+TROPHY_ID_051#36	Тысяча записей	Field Guide Guru
+TROPHY_ID_051#100	«Жизнь в сумерках»: зарегистрировать 1000 видов предметов в энциклопедии.	Added 1,000 item entries to the field guide in Village in the Shade Mode.
+TROPHY_ID_052#36	Энциклопедия	Field Guide Grandmaster
+TROPHY_ID_052#100	«Жизнь в сумерках»: заполнить всю энциклопедию.	Completed the entire field guide in Village in the Shade Mode.

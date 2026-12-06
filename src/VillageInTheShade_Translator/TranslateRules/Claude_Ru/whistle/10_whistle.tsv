@@ -1,0 +1,14 @@
+# whistle.dat: КЛЮЧ#смещение EN-пары<TAB>ru<TAB>оригинал EN
+@table whistle
+@slot en
+WHISTLE_ID_CALL_DOG#16	Позвать собаку	Dog Whistle
+WHISTLE_ID_CALL_LIVESTOCK#16	Позвать скот	Livestock Whistle
+WHISTLE_ID_CALL_MOUNTAIN_GUARD#16	Свист хранителей гор	Ranger Whistle
+WHISTLE_ID_LULLABY#16	Колыбельная	Lullaby Song
+WHISTLE_ID_RETURN#16	Песнь чуда	Miracle Whistle
+WHISTLE_ID_REVERSAL#16	Песнь перемены	Reversal Song
+WHISTLE_ID_VISION#16	Песнь видений	Illusion Song
+WHISTLE_ID_ARMOR#16	Песнь брони	Armor Song
+WHISTLE_ID_SWORD#16	Песнь меча	Sword Song
+WHISTLE_ID_RAINMAKING#16	Свист дождя	Rain Whistle
+WHISTLE_ID_RETURN_FALSE#16	Песнь чуда?	Miracle Whistle?
